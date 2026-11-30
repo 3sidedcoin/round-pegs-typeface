@@ -23,7 +23,6 @@ Designed by Tejas at [3 Sided Coin](https://3sided.co.in). Originally made for t
 - **Contextual spacing** (on by default through `calt`): an I with a letter on both sides takes the slim 1-cell I (PIXEL, BIG, MILLION) while a standalone I and the I at the start or end of a word (I, INK, IN, IT'S) keep their bars; in LL, LLL and LLY every L except the last becomes a 3-cell short L, one cell from the next L; every O in a run of two or more Os (OO, BOOK, MOON) takes the narrow O; the L in LV, LT and LY also sits flush against its neighbour, a period or comma tucks under the arm of a Y or V (Y. Y, V. V,), and the T's bar tucks over the S in ST, through `kern`. Turn the `calt` rules off with `font-feature-settings: "calt" 0;`.
 - **Proportional figures** (`pnum`): figures are tabular by default, so columns of numbers line up. `pnum` gives the 1 a 4-cell advance instead of 5, so runs like 11 and 2019 close up; it combines with the `ss02` alternate 1. `tnum` turns it back off.
 - Stacked accents (Lithuanian Ė́, Ū́ and similar) rise to 1.25 em above the baseline, above the 1.0 em ascender; very tight line-heights may clip them. A few tall glyphs (∑ ∏ ∫ ℓ ↕ and the fractions) run 1 cell below the baseline to 6 above, so use a line-height of at least 1.4.
-- Not yet drawn: Vietnamese and non-Latin scripts.
 
 ## Download
 
