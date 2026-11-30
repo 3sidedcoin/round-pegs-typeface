@@ -11,13 +11,13 @@ Designed by Tejas at [3 Sided Coin](https://3sided.co.in). Originally made for t
 
 ## Coverage
 
-**Version 1.034: 390 glyphs, 495 characters.** Latin Core and Latin Kernel in full, and 76 of the 110 glyphs in Google Fonts' optional Latin Plus set. The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
+**Version 1.035: 391 glyphs, 497 characters.** Latin Core and Latin Kernel in full, and 76 of the 110 glyphs in Google Fonts' optional Latin Plus set. The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
 
 - **Latin:** the Google Fonts Latin Core and Latin Kernel sets in full, and all of Windows-1252. Accented capitals are composed from consistent marks, with combining marks positioned through OpenType `mark`. Covers about 350 Latin-script languages (shaperglot), including Finnish, Norwegian, Northern Sami and Lithuanian (with tone-mark stacking).
 - **Letters:** ẞ Æ Œ Ø Ł Ħ Þ Ð Ŋ Ŧ Ǥ Ʒ Ǯ and the rest of the European Latin range.
 - **Numbers:** lining, tabular figures, fractions ¼ ½ ¾ ⅓ ⅔, superscripts ⁰–⁹ and subscripts ₀–₉.
 - **Math and science:** + − × ÷ = ≠ ≈ ± ∫ ∞ ∂ ∏ ∑ √ ∆ π Ω ℓ ℮ ℃ ℉ № ⟨ ⟩, with the degree sign, primes ′ ″ and the fraction slash ⁄.
-- **Arrows and shapes:** ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙, ■ □ ▲ ▼ ▶ ◀ ◆ ◇ ◊ ▪ Ⓓ and ✓.
+- **Arrows and shapes:** ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙, ■ □ ▲ ▼ ▶ ◀ ◆ ◇ ◊ ▪ Ⓓ ♥ ❤ and ✓.
 - **Punctuation and currency:** typographic quotes and guillemets, dashes, bullets, daggers, and $ ¢ £ ¤ ¥ € ₹.
 - **Stylistic alternates**, each in its own set so you can mix them: `ss01` alternate R, `ss02` alternate 1, `ss03` alternate B, `ss04` alternate P (all three with a square top-left and a notched right side), `ss05` slim I (one cell wide), `ss06` narrow Y, `ss07` narrow X, `ss08` narrow N, `ss09` slashed zero, `ss10` closed four and `ss11` narrow O. The accented forms of R, I, Y, N and O have alternates too. In CSS: `font-feature-settings: "ss01", "ss05";`.
 - **Contextual spacing** (on by default through `calt`): an I with a letter on both sides takes the slim 1-cell I (PIXEL, BIG, MILLION) while a standalone I and the I at the start or end of a word (I, INK, IN, IT'S) keep their bars; in LL, LLL and LLY every L except the last becomes a 3-cell short L, one cell from the next L; every O in a run of two or more Os (OO, BOOK, MOON) takes the narrow O; the L in LV, LT and LY also sits flush against its neighbour, a period or comma tucks under the arm of a Y or V (Y. Y, V. V,), and the T's bar tucks over the S in ST, through `kern`. Turn the `calt` rules off with `font-feature-settings: "calt" 0;`.

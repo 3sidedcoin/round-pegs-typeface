@@ -149,6 +149,7 @@ def snap(v):
 
 MAP.update({
     'copyright': ('copyright', [0xA9]), 'circle-p': ('soundrecording', [0x2117]), 'registered': ('registered', [0xAE]),
+    'heart': ('heart', [0x2665, 0x2764]),
     'ordfeminine': ('ordfeminine', [0xAA]), 'ordmasculine': ('ordmasculine', [0xBA]),
     'degree': ('degree', [0xB0]), 'section': ('section', [0xA7]), 'pilcrow': ('paragraph', [0xB6]),
     'guillemet-left': ('guillemotleft', [0xAB]), 'guillemet-right': ('guillemotright', [0xBB]),
