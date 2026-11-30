@@ -472,6 +472,8 @@
     <string>guilsinglleft.glif</string>
     <key>guilsinglright</key>
     <string>guilsinglright.glif</string>
+    <key>heart</key>
+    <string>heart.glif</string>
     <key>hungarumlaut</key>
     <string>hungarumlaut.glif</string>
     <key>hyphen</key>

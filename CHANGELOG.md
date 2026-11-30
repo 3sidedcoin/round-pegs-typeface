@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.035
+- Added the heart, drawn 5 cells tall on the baseline (0 to 5, 5 cells wide), mapped to both ♥ (U+2665) and ❤ (U+2764)
+- 391 glyphs, 497 characters
+- Version bumped so installed copies are replaced
+
 ## 1.034
 - Redrew Ⓓ at 6 cells tall (−0.5 to 5.5) to match © ® ℗; it was 7 cells tall
 - 390 glyphs, 495 characters
