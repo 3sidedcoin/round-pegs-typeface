@@ -63,6 +63,7 @@
       <string>zero.ss09</string>
       <string>four.ss10</string>
       <string>O.ss11</string>
+      <string>U.ss12</string>
       <string>L.short</string>
       <string>at</string>
       <string>ampersand</string>
@@ -340,6 +341,10 @@
       <string>Ocircumflex.ss11</string>
       <string>Otilde.ss11</string>
       <string>Odieresis.ss11</string>
+      <string>Ugrave.ss12</string>
+      <string>Uacute.ss12</string>
+      <string>Ucircumflex.ss12</string>
+      <string>Udieresis.ss12</string>
       <string>Yacute.ss06</string>
       <string>Itilde.ss05</string>
       <string>Imacron.ss05</string>
@@ -355,10 +360,17 @@
       <string>Racute.ss01</string>
       <string>uni0156.ss01</string>
       <string>Rcaron.ss01</string>
+      <string>Utilde.ss12</string>
+      <string>Umacron.ss12</string>
+      <string>Ubreve.ss12</string>
+      <string>Uring.ss12</string>
+      <string>Uhungarumlaut.ss12</string>
+      <string>Uogonek.ss12</string>
       <string>Ycircumflex.ss06</string>
       <string>Ydieresis.ss06</string>
       <string>uni01CF.ss05</string>
       <string>uni01D1.ss11</string>
+      <string>uni01D3.ss12</string>
       <string>uni01EA.ss11</string>
       <string>uni01F8.ss08</string>
       <string>uni022E.ss11</string>
