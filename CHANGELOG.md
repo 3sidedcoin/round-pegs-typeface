@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.036
+- Added `ss12` narrow U (4 cells wide, drawn by hand), with alternates for the accented forms of U (12 glyphs in all). The default U is unchanged
+- 403 glyphs, 497 characters
+- Version bumped so installed copies are replaced
+
 ## 1.035
 - Added the heart, drawn 5 cells tall on the baseline (0 to 5, 5 cells wide), mapped to both ♥ (U+2665) and ❤ (U+2764)
 - 391 glyphs, 497 characters

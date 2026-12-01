@@ -256,26 +256,48 @@
     <string>T_horn.glif</string>
     <key>U</key>
     <string>U_.glif</string>
+    <key>U.ss12</key>
+    <string>U_.ss12.glif</string>
     <key>Uacute</key>
     <string>U_acute.glif</string>
+    <key>Uacute.ss12</key>
+    <string>U_acute.ss12.glif</string>
     <key>Ubreve</key>
     <string>U_breve.glif</string>
+    <key>Ubreve.ss12</key>
+    <string>U_breve.ss12.glif</string>
     <key>Ucircumflex</key>
     <string>U_circumflex.glif</string>
+    <key>Ucircumflex.ss12</key>
+    <string>U_circumflex.ss12.glif</string>
     <key>Udieresis</key>
     <string>U_dieresis.glif</string>
+    <key>Udieresis.ss12</key>
+    <string>U_dieresis.ss12.glif</string>
     <key>Ugrave</key>
     <string>U_grave.glif</string>
+    <key>Ugrave.ss12</key>
+    <string>U_grave.ss12.glif</string>
     <key>Uhungarumlaut</key>
     <string>U_hungarumlaut.glif</string>
+    <key>Uhungarumlaut.ss12</key>
+    <string>U_hungarumlaut.ss12.glif</string>
     <key>Umacron</key>
     <string>U_macron.glif</string>
+    <key>Umacron.ss12</key>
+    <string>U_macron.ss12.glif</string>
     <key>Uogonek</key>
     <string>U_ogonek.glif</string>
+    <key>Uogonek.ss12</key>
+    <string>U_ogonek.ss12.glif</string>
     <key>Uring</key>
     <string>U_ring.glif</string>
+    <key>Uring.ss12</key>
+    <string>U_ring.ss12.glif</string>
     <key>Utilde</key>
     <string>U_tilde.glif</string>
+    <key>Utilde.ss12</key>
+    <string>U_tilde.ss12.glif</string>
     <key>V</key>
     <string>V_.glif</string>
     <key>W</key>
@@ -680,6 +702,8 @@
     <string>uni01D_1.ss11.glif</string>
     <key>uni01D3</key>
     <string>uni01D_3.glif</string>
+    <key>uni01D3.ss12</key>
+    <string>uni01D_3.ss12.glif</string>
     <key>uni01E8</key>
     <string>uni01E_8.glif</string>
     <key>uni01EA</key>

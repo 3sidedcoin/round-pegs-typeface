@@ -31,7 +31,7 @@ MAP.update({
     'zero': ('0', []), 'one': ('1', []), 'two': ('2', []), 'three': ('3', []), 'four': ('4', []), 'six': ('6', []), 'seven': ('7', []), 'eight': ('8', []), 'nine': ('9', []),  # designer-drawn digits (stars included)
     'R-alt': ('R.ss01', []), 'one-alt': ('one.ss02', []),  # stylistic sets: ss01 alternate R, ss02 alternate 1
     'b-alt': ('B.ss03', []), 'P-alt': ('P.ss04', []), 'I-alt': ('I.ss05', []), 'y-alt': ('Y.ss06', []), 'X-alt': ('X.ss07', []), 'N-alt': ('N.ss08', []),
-    'zero-alt': ('zero.ss09', []), 'four-alt': ('four.ss10', []), 'O-alt': ('O.ss11', []),  # ss03 B, ss04 P, ss05 slim I, ss06 narrow Y, ss07 narrow X, ss08 narrow N, ss09 slashed zero, ss10 closed four, ss11 narrow O
+    'zero-alt': ('zero.ss09', []), 'four-alt': ('four.ss10', []), 'O-alt': ('O.ss11', []), 'U-alt': ('U.ss12', []),  # ss03 B, ss04 P, ss05 slim I, ss06 narrow Y, ss07 narrow X, ss08 narrow N, ss09 slashed zero, ss10 closed four, ss11 narrow O, ss12 narrow U
     'L-short': ('L.short', []),  # calt: L before L (3 cells, normal 1-cell gap); the narrow O (O.ss11) is also the calt form in O runs
     'five': ('5', []),  # designer-drawn 5 replaces the source digit (it already carries its own fillets)
     'colon': ('colon', []), 'comma': ('comma', []), 'period': ('period', []),

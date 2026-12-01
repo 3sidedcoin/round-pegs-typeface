@@ -149,11 +149,11 @@ for cp in list(range(0xC0, 0x250)) + [0x1E80, 0x1E82, 0x1E84, 0x1EF2, 0x1EBC]:
         if len(lc) == 1: t.cmap[ord(lc)] = gname
     composed.append((ch, dx))
 # --- stylistic sets: accented capitals rebuilt on the alternate bases (R = ss01); reached through GSUB, no cmap entries ----
-ALT_BASE = {'R': ('R.ss01', 'ss01'), 'B': ('B.ss03', 'ss03'), 'P': ('P.ss04', 'ss04'), 'I': ('I.ss05', 'ss05'), 'Y': ('Y.ss06', 'ss06'), 'X': ('X.ss07', 'ss07'), 'N': ('N.ss08', 'ss08'), 'O': ('O.ss11', 'ss11')}
+ALT_BASE = {'R': ('R.ss01', 'ss01'), 'B': ('B.ss03', 'ss03'), 'P': ('P.ss04', 'ss04'), 'I': ('I.ss05', 'ss05'), 'Y': ('Y.ss06', 'ss06'), 'X': ('X.ss07', 'ss07'), 'N': ('N.ss08', 'ss08'), 'O': ('O.ss11', 'ss11'), 'U': ('U.ss12', 'ss12')}
 SS_PAIRS = {'ss01': [('R', 'R.ss01')], 'ss02': [('one', 'one.ss02')], 'ss03': [('B', 'B.ss03')], 'ss04': [('P', 'P.ss04')], 'ss05': [('I', 'I.ss05')],
-            'ss06': [('Y', 'Y.ss06')], 'ss07': [('X', 'X.ss07')], 'ss08': [('N', 'N.ss08')], 'ss09': [('zero', 'zero.ss09')], 'ss10': [('four', 'four.ss10')], 'ss11': [('O', 'O.ss11')]}
+            'ss06': [('Y', 'Y.ss06')], 'ss07': [('X', 'X.ss07')], 'ss08': [('N', 'N.ss08')], 'ss09': [('zero', 'zero.ss09')], 'ss10': [('four', 'four.ss10')], 'ss11': [('O', 'O.ss11')], 'ss12': [('U', 'U.ss12')]}
 SS_NAMES = {'ss01': 'Alternate R', 'ss02': 'Alternate 1', 'ss03': 'Alternate B', 'ss04': 'Alternate P', 'ss05': 'Slim I', 'ss06': 'Narrow Y', 'ss07': 'Narrow X',
-            'ss08': 'Narrow N', 'ss09': 'Slashed zero', 'ss10': 'Closed four', 'ss11': 'Narrow O'}
+            'ss08': 'Narrow N', 'ss09': 'Slashed zero', 'ss10': 'Closed four', 'ss11': 'Narrow O', 'ss12': 'Narrow U'}
 for cp in list(range(0xC0, 0x250)) + [0x1E80, 0x1E82, 0x1E84, 0x1EF2, 0x1EBC]:
     ch = chr(cp)
     if not ch.isupper(): continue
