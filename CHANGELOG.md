@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.037
+- Redrew the trademark sign (™) 3 cells tall and moved it onto the superscript line, bottom on line 4 and top on line 7, level with the degree sign
+- 403 glyphs, 497 characters
+- Version bumped so installed copies are replaced
+
 ## 1.036
 - Added `ss12` narrow U (4 cells wide, drawn by hand), with alternates for the accented forms of U (12 glyphs in all). The default U is unchanged
 - 403 glyphs, 497 characters
