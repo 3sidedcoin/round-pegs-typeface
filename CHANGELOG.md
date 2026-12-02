@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.040
+- Kerning: spacing of the period and comma after Y, V, F, P and 7 now follows the drawn layout, the same rule for all five letters. A period moves in 1 cell and a comma 2 cells, so the mark starts at the letter's box edge (period) or 1 cell inside it (comma). F. P. and 7. are 1 cell looser than before, and V, and Y, 1 cell tighter. The pairs before 4 are unchanged
+- 403 glyphs, 497 characters
+- Version bumped so installed copies are replaced
+
 ## 1.039
 - Kerning: a period or comma after Y and V now moves in by 1 cell instead of 2, so the gap is 2 cells for a period and 3 for a comma, the same as after F and P
 - 403 glyphs, 497 characters
