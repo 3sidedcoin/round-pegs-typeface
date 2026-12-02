@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.039
+- Kerning: a period or comma after Y and V now moves in by 1 cell instead of 2, so the gap is 2 cells for a period and 3 for a comma, the same as after F and P
+- 403 glyphs, 497 characters
+- Version bumped so installed copies are replaced
+
 ## 1.038
 - Kerning: a period or comma after F, P and 7 now tucks in by 2 cells, like Y and V, and a period or comma before 4 moves in by 1 cell (F. F, P. P, 7. 7, .4 ,4; eight new pairs, sixteen in all)
 - 403 glyphs, 497 characters
