@@ -5,7 +5,7 @@ Usage: python3 -I kern_rules.py RoundPegs-Regular.otf kern.fea
 For each rule, the closest row between the two letters is set to a target gap (in cells):
   * 0 cells (letters touch): LV LT LY
   * S before T moves in 1 cell (the S top row and lower bulge both stop short of its outer edge, so every row is 2 cells from T; tucked, every row is 1)
-  * Y and V before a period or comma move in 2 cells (only the 1-cell stem is left at the baseline, so the mark tucks under the arm)
+  * Y and V before a period or comma move in 1 cell (only the 1-cell stem is left at the baseline, so the mark tucks under the arm; the period ends 2 cells from the stem and the comma 3)
   * F, P and 7 before a period or comma move in 2 cells like Y and V, and a period or comma before 4 moves in 1 cell
   * 1 cell: L+{C E J L O Q U W}, F/C/Z + any capital, E+Y, C+V, C+Y
 Pairs already at the target are left alone. All other pairs are unkerned.
@@ -18,7 +18,7 @@ import kern as K
 
 TOUCH = ['LV', 'LT', 'LY']
 UNDER = []   # no pairs currently slide under a neighbour (LY used to, at -1 cell; it now touches like LV and LT)
-PUNCT = [(l, g) for l in 'YV' for g in ('period', 'comma')]   # fixed -2 cells
+PUNCT = [(l, g) for l in 'YV' for g in ('period', 'comma')]   # fixed -1 cell
 # (left, right, cells): F and P are open on the right, 7 is open below its arm, 4 is open to its left; all -2 cells like Y and V
 PUNCT2 = [('@K_F', 'period', -2), ('@K_F', 'comma', -2), ('@K_P', 'period', -2), ('@K_P', 'comma', -2),
           ('seven', 'period', -2), ('seven', 'comma', -2), ('period', 'four', -1), ('comma', 'four', -1)]
@@ -50,7 +50,7 @@ def main(otf, out):
     for l, g in ROWWISE:
         fea += f'  pos @K_{l} @K_{g} -128;\n'
     for l, g in PUNCT:
-        fea += f'  pos @K_{l} {g} -256;\n'
+        fea += f'  pos @K_{l} {g} -128;\n'
     for l, r, n in PUNCT2:
         fea += f'  pos {l} {r} {n*128};\n'
     fea += '} kern;\n'
