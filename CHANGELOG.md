@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.038
+- Kerning: a period or comma after F, P and 7 now tucks in by 2 cells, like Y and V, and a period or comma before 4 moves in by 1 cell (F. F, P. P, 7. 7, .4 ,4; eight new pairs, sixteen in all)
+- 403 glyphs, 497 characters
+- Version bumped so installed copies are replaced
+
 ## 1.037
 - Redrew the trademark sign (™) 3 cells tall and moved it onto the superscript line, bottom on line 4 and top on line 7, level with the degree sign
 - 403 glyphs, 497 characters
