@@ -6,7 +6,7 @@ For each rule, the closest row between the two letters is set to a target gap (i
   * 0 cells (letters touch): LV LT LY
   * S before T moves in 1 cell (the S top row and lower bulge both stop short of its outer edge, so every row is 2 cells from T; tucked, every row is 1)
   * Y and V before a period or comma move in 2 cells (only the 1-cell stem is left at the baseline, so the mark tucks under the arm)
-  * F, P and 7 before a period or comma move in 2 or 3 cells, and a period or comma before 4 moves in 2 or 3 cells, so the mark sits where Y. and Y, put it (gap 1 for a period, 2 for a comma)
+  * F, P and 7 before a period or comma move in 2 cells like Y and V, and a period or comma before 4 moves in 1 cell
   * 1 cell: L+{C E J L O Q U W}, F/C/Z + any capital, E+Y, C+V, C+Y
 Pairs already at the target are left alone. All other pairs are unkerned.
 Accented capitals share their base letter's class; lowercase maps to the same glyphs.
@@ -19,8 +19,8 @@ import kern as K
 TOUCH = ['LV', 'LT', 'LY']
 UNDER = []   # no pairs currently slide under a neighbour (LY used to, at -1 cell; it now touches like LV and LT)
 PUNCT = [(l, g) for l in 'YV' for g in ('period', 'comma')]   # fixed -2 cells
-# (left, right, cells): F and P are open on the right, 7 is open below its arm, 4 is open to its left; same targets as Y and V (period gap 1, comma gap 2)
-PUNCT2 = [('@K_F', 'period', -3), ('@K_F', 'comma', -3), ('@K_P', 'period', -3), ('@K_P', 'comma', -3),
+# (left, right, cells): F and P are open on the right, 7 is open below its arm, 4 is open to its left; all -2 cells like Y and V
+PUNCT2 = [('@K_F', 'period', -2), ('@K_F', 'comma', -2), ('@K_P', 'period', -2), ('@K_P', 'comma', -2),
           ('seven', 'period', -2), ('seven', 'comma', -2), ('period', 'four', -1), ('comma', 'four', -1)]
 ROWWISE = [('S', 'T')]   # fixed -1 cell: the outer-edge gap is already 1 but every row is 2 cells away
 ONE = [('L', r) for r in 'CEJLOQUW'] + [(l, r) for l in 'FCZ' for r in string.ascii_uppercase] + [('E', 'Y'), ('C', 'V'), ('C', 'Y')]
