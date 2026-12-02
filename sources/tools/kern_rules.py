@@ -21,7 +21,7 @@ UNDER = []   # no pairs currently slide under a neighbour (LY used to, at -1 cel
 PUNCT = [(l, g) for l in 'YV' for g in ('period', 'comma')]   # fixed -2 cells
 # (left, right, cells): F and P are open on the right, 7 is open below its arm, 4 is open to its left; same targets as Y and V (period gap 1, comma gap 2)
 PUNCT2 = [('@K_F', 'period', -3), ('@K_F', 'comma', -3), ('@K_P', 'period', -3), ('@K_P', 'comma', -3),
-          ('seven', 'period', -2), ('seven', 'comma', -2), ('period', 'four', -2), ('comma', 'four', -1)]
+          ('seven', 'period', -2), ('seven', 'comma', -2), ('period', 'four', -1), ('comma', 'four', -1)]
 ROWWISE = [('S', 'T')]   # fixed -1 cell: the outer-edge gap is already 1 but every row is 2 cells away
 ONE = [('L', r) for r in 'CEJLOQUW'] + [(l, r) for l in 'FCZ' for r in string.ascii_uppercase] + [('E', 'Y'), ('C', 'V'), ('C', 'Y')]
 

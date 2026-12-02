@@ -42,6 +42,6 @@ feature kern {
   pos @K_P comma -384;
   pos seven period -256;
   pos seven comma -256;
-  pos period four -256;
+  pos period four -128;
   pos comma four -128;
 } kern;
