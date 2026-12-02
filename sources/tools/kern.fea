@@ -28,9 +28,11 @@
 @K_Z = [Z Zacute Zdotaccent Zcaron];
 
 feature kern {
+  pos @K_G @K_T -128;
   pos @K_L @K_T -128;
   pos @K_L @K_V -128;
   pos @K_L @K_Y -128;
+  pos @K_S @K_Y -128;
   pos @K_S @K_T -128;
   pos @K_Y period -128;
   pos @K_Y comma -256;
@@ -44,4 +46,12 @@ feature kern {
   pos seven comma -256;
   pos period four -128;
   pos comma four -128;
+  pos period seven -128;
+  pos comma seven -128;
+  pos period nine -128;
+  pos comma nine -128;
+  pos @K_T period -128;
+  pos @K_T comma -128;
+  pos @K_J period -128;
+  pos @K_J comma -128;
 } kern;

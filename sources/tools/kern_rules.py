@@ -3,10 +3,11 @@
 Usage: python3 -I kern_rules.py RoundPegs-Regular.otf kern.fea
 
 For each rule, the closest row between the two letters is set to a target gap (in cells):
-  * 0 cells (letters touch): LV LT LY
+  * 0 cells (boxes meet): LV LT LY SY GT
   * S before T moves in 1 cell (the S top row and lower bulge both stop short of its outer edge, so every row is 2 cells from T; tucked, every row is 1)
   * Y V F P and 7 before a period move in 1 cell and before a comma 2 cells, so the left edge of the period, or of the comma's dot, meets the right edge of the letter (the comma's tail hangs 1 cell further left, under the letter)
-  * a period or comma before the default 4 moves in 1 cell, so its right edge meets the 4's left edge (the closed 4 alternate is not kerned, so a 1-cell space stays)
+  * T and J before a period or comma move in 1 cell (the comma's dot sits 1 cell past the letter's edge, its tail clear of it)
+  * a period or comma before the default 4, 7 or 9 moves in 1 cell, so its right edge meets the 4's left edge (the closed 4 alternate is not kerned, so a 1-cell space stays)
   * 1 cell: L+{C E J L O Q U W}, F/C/Z + any capital, E+Y, C+V, C+Y
 Pairs already at the target are left alone. All other pairs are unkerned.
 Accented capitals share their base letter's class; lowercase maps to the same glyphs.
@@ -16,12 +17,14 @@ from fontTools.ttLib import TTFont
 sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import kern as K
 
-TOUCH = ['LV', 'LT', 'LY']
+TOUCH = ['LV', 'LT', 'LY', 'SY', 'GT']
 UNDER = []   # no pairs currently slide under a neighbour (LY used to, at -1 cell; it now touches like LV and LT)
 PUNCT = [(l, g, -1 if g == 'period' else -2) for l in 'YV' for g in ('period', 'comma')]   # period -1, comma -2
-# (left, right, cells): the mark follows the letter's box: the left edge of a period (-1 cell) or of a comma's dot (-2 cells, the tail hangs 1 cell under the letter) meets the letter's right edge, the same for Y V F P 7; before the default 4 the mark's right edge meets the 4's left edge (-1 cell)
+# (left, right, cells): the left edge of a period (-1 cell) or of a comma's dot (-2 cells, the tail hangs 1 cell under the letter) meets the letter's right edge, the same for Y V F P 7; before the default 4, 7 or 9 the mark's right edge meets the digit's left edge (-1 cell); T and J take the period at -1 and the comma at -1 too (-2 would jam it into the T stem or J corner)
 PUNCT2 = [('@K_F', 'period', -1), ('@K_F', 'comma', -2), ('@K_P', 'period', -1), ('@K_P', 'comma', -2),
-          ('seven', 'period', -1), ('seven', 'comma', -2), ('period', 'four', -1), ('comma', 'four', -1)]
+          ('seven', 'period', -1), ('seven', 'comma', -2), ('period', 'four', -1), ('comma', 'four', -1),
+          ('period', 'seven', -1), ('comma', 'seven', -1), ('period', 'nine', -1), ('comma', 'nine', -1),
+          ('@K_T', 'period', -1), ('@K_T', 'comma', -1), ('@K_J', 'period', -1), ('@K_J', 'comma', -1)]
 ROWWISE = [('S', 'T')]   # fixed -1 cell: the outer-edge gap is already 1 but every row is 2 cells away
 ONE = [('L', r) for r in 'CEJLOQUW'] + [(l, r) for l in 'FCZ' for r in string.ascii_uppercase] + [('E', 'Y'), ('C', 'V'), ('C', 'Y')]
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.041
+- Kerning: boxes now meet in SY and GT (1 cell tighter), the period and comma before 7 and 9 move in 1 cell like the 4 (.7 ,7 .9 ,9), and T and J move in 1 cell before a period or comma (T. T, J. J,). The comma after T and J sits 1 cell past the letter's edge, because 2 cells would jam it into the stem
+- 403 glyphs, 497 characters
+- Version bumped so installed copies are replaced
+
 ## 1.040
 - Kerning: spacing of the period and comma after Y, V, F, P and 7 now follows the drawn layout, the same rule for all five letters. A period moves in 1 cell and a comma 2 cells, so the left edge of the period, or of the comma's dot, meets the right edge of the letter and the comma's tail hangs 1 cell under it. F. P. and 7. are 1 cell looser than before, and V, and Y, 1 cell tighter. The pairs before 4 are unchanged
 - 403 glyphs, 497 characters
