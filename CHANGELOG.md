@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.042
+- Kerning: SY and GT go back to the normal 1-cell gap. Tightened in 1.041, they paired up with the pairs around them and broke the rhythm of words like SYSTEM and LENGTH
+- 403 glyphs, 497 characters
+- Version bumped so installed copies are replaced
+
 ## 1.041
 - Kerning: boxes now meet in SY and GT (1 cell tighter), the period and comma before 7 and 9 move in 1 cell like the 4 (.7 ,7 .9 ,9), and T and J move in 1 cell before a period or comma (T. T, J. J,). The comma after T and J sits 1 cell past the letter's edge, because 2 cells would jam it into the stem
 - 403 glyphs, 497 characters
