@@ -198,6 +198,22 @@ feature ss11 {
   sub uni022E by uni022E.ss11;
 } ss11;
 
+feature ss12 {
+  featureNames { name "Narrow U"; };
+  sub U by U.ss12;
+  sub Ugrave by Ugrave.ss12;
+  sub Uacute by Uacute.ss12;
+  sub Ucircumflex by Ucircumflex.ss12;
+  sub Udieresis by Udieresis.ss12;
+  sub Utilde by Utilde.ss12;
+  sub Umacron by Umacron.ss12;
+  sub Ubreve by Ubreve.ss12;
+  sub Uring by Uring.ss12;
+  sub Uhungarumlaut by Uhungarumlaut.ss12;
+  sub Uogonek by Uogonek.ss12;
+  sub uni01D3 by uni01D3.ss12;
+} ss12;
+
 feature pnum {
   sub one by one.pnum;
   sub one.ss02 by one.ss02.pnum;
@@ -257,5 +273,71 @@ feature kern {
   pos @K_L @K_T -128;
   pos @K_L @K_V -128;
   pos @K_L @K_Y -128;
+  # S before T: the T's bar tucks over the S (ST)
+  pos S T -128;
+  pos S Tcaron -128;
+  pos S uni0162 -128;
+  pos S uni021A -128;
+  pos Sacute T -128;
+  pos Sacute Tcaron -128;
+  pos Sacute uni0162 -128;
+  pos Sacute uni021A -128;
+  pos Scaron T -128;
+  pos Scaron Tcaron -128;
+  pos Scaron uni0162 -128;
+  pos Scaron uni021A -128;
+  pos Scedilla T -128;
+  pos Scedilla Tcaron -128;
+  pos Scedilla uni0162 -128;
+  pos Scedilla uni021A -128;
+  pos Scircumflex T -128;
+  pos Scircumflex Tcaron -128;
+  pos Scircumflex uni0162 -128;
+  pos Scircumflex uni021A -128;
+  pos uni0218 T -128;
+  pos uni0218 Tcaron -128;
+  pos uni0218 uni0162 -128;
+  pos uni0218 uni021A -128;
+  # T and J: period and comma move in 1 cell (1.041)
+  pos J comma -128;
+  pos J period -128;
+  pos Jcircumflex comma -128;
+  pos Jcircumflex period -128;
+  pos T comma -128;
+  pos T period -128;
+  pos Tcaron comma -128;
+  pos Tcaron period -128;
+  pos uni0162 comma -128;
+  pos uni0162 period -128;
+  pos uni021A comma -128;
+  pos uni021A period -128;
+  # Y, V, F, P and 7: period moves in 1 cell, comma 2 (1.040)
+  pos F comma -256;
+  pos F period -128;
+  pos P comma -256;
+  pos P period -128;
+  pos V comma -256;
+  pos V period -128;
+  pos Y comma -256;
+  pos Y period -128;
+  pos Yacute comma -256;
+  pos Yacute period -128;
+  pos Ycircumflex comma -256;
+  pos Ycircumflex period -128;
+  pos Ydieresis comma -256;
+  pos Ydieresis period -128;
+  pos Ygrave comma -256;
+  pos Ygrave period -128;
+  pos seven comma -256;
+  pos seven period -128;
+  pos uni0232 comma -256;
+  pos uni0232 period -128;
+  # period and comma before 4, 7 and 9 move in 1 cell (1.038, 1.041)
+  pos comma four -128;
+  pos comma nine -128;
+  pos comma seven -128;
+  pos period four -128;
+  pos period nine -128;
+  pos period seven -128;
 } kern;
 

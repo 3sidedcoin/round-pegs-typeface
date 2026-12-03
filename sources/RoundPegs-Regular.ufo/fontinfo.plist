@@ -26,6 +26,8 @@
         <integer>65535</integer>
       </dict>
     </array>
+    <key>openTypeHeadLowestRecPPEM</key>
+    <integer>8</integer>
     <key>openTypeHheaAscender</key>
     <integer>1024</integer>
     <key>openTypeHheaDescender</key>
@@ -77,7 +79,7 @@
     <key>versionMajor</key>
     <integer>1</integer>
     <key>versionMinor</key>
-    <integer>42</integer>
+    <integer>100</integer>
     <key>xHeight</key>
     <integer>640</integer>
   </dict>

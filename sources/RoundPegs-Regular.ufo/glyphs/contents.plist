@@ -442,6 +442,8 @@
     <string>downarrowhead.glif</string>
     <key>eight</key>
     <string>eight.glif</string>
+    <key>eight-gujarati</key>
+    <string>eight-gujarati.glif</string>
     <key>eightinferior</key>
     <string>eightinferior.glif</string>
     <key>eightsuperior</key>
@@ -464,6 +466,8 @@
     <string>filledbox.glif</string>
     <key>five</key>
     <string>five.glif</string>
+    <key>five-gujarati</key>
+    <string>five-gujarati.glif</string>
     <key>fiveinferior</key>
     <string>fiveinferior.glif</string>
     <key>fivesuperior</key>
@@ -472,6 +476,8 @@
     <string>florin.glif</string>
     <key>four</key>
     <string>four.glif</string>
+    <key>four-gujarati</key>
+    <string>four-gujarati.glif</string>
     <key>four.ss10</key>
     <string>four.ss10.glif</string>
     <key>fourinferior</key>
@@ -528,6 +534,8 @@
     <string>nbspace.glif</string>
     <key>nine</key>
     <string>nine.glif</string>
+    <key>nine-gujarati</key>
+    <string>nine-gujarati.glif</string>
     <key>nineinferior</key>
     <string>nineinferior.glif</string>
     <key>ninesuperior</key>
@@ -542,6 +550,8 @@
     <string>ogonek.glif</string>
     <key>one</key>
     <string>one.glif</string>
+    <key>one-gujarati</key>
+    <string>one-gujarati.glif</string>
     <key>one.pnum</key>
     <string>one.pnum.glif</string>
     <key>one.ss02</key>
@@ -622,12 +632,16 @@
     <string>semicolon.glif</string>
     <key>seven</key>
     <string>seven.glif</string>
+    <key>seven-gujarati</key>
+    <string>seven-gujarati.glif</string>
     <key>seveninferior</key>
     <string>seveninferior.glif</string>
     <key>sevensuperior</key>
     <string>sevensuperior.glif</string>
     <key>six</key>
     <string>six.glif</string>
+    <key>six-gujarati</key>
+    <string>six-gujarati.glif</string>
     <key>sixinferior</key>
     <string>sixinferior.glif</string>
     <key>sixsuperior</key>
@@ -646,6 +660,8 @@
     <string>sun.glif</string>
     <key>three</key>
     <string>three.glif</string>
+    <key>three-gujarati</key>
+    <string>three-gujarati.glif</string>
     <key>threeinferior</key>
     <string>threeinferior.glif</string>
     <key>threequarters</key>
@@ -664,6 +680,8 @@
     <string>triagup.glif</string>
     <key>two</key>
     <string>two.glif</string>
+    <key>two-gujarati</key>
+    <string>two-gujarati.glif</string>
     <key>twoinferior</key>
     <string>twoinferior.glif</string>
     <key>twosuperior</key>
@@ -802,6 +820,8 @@
     <string>yen.glif</string>
     <key>zero</key>
     <string>zero.glif</string>
+    <key>zero-gujarati</key>
+    <string>zero-gujarati.glif</string>
     <key>zero.ss09</key>
     <string>zero.ss09.glif</string>
     <key>zeroinferior</key>
