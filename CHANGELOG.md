@@ -2,7 +2,9 @@
 
 ## 1.100
 - Added the Gujarati digits ૦ ૧ ૨ ૩ ૪ ૫ ૬ ૭ ૮ ૯ (U+0AE6 to U+0AEF), the first characters outside Latin. Each is drawn 4 cells wide on the 5-cell frame with the same 5-cell advance as the Latin digits, so they line up in columns. ૦ is a short 4-cell ring, so it stays distinct from the narrow O (`ss11`)
-- `sources/tools/import_svg.py` imports drawn SVGs into the UFO, and `sources/tools/merge_glyphs.py` adds new glyphs from a UFO build into the shipped fonts without touching their kerning and features
+- The UFO source is in step with the fonts again: `features.fea` now has `ss12` (narrow U) and the 62 kerning pairs added in 1.038 to 1.042 (ST, the period and comma after T, J, Y, V, F, P and 7, and before 4, 7 and 9), plus the `meta` table and lowest recommended size of 8 ppem. The fonts in `fonts/` are built from it with `sources/build.sh`, which now writes the WOFF and WOFF2 files too. Shaping is identical to 1.042 for every Latin pair and feature tested
+- The rebuild also fills OS/2 values that were zero (subscript, superscript and strikeout sizes) and lists every code page the font covers, not only Latin 1
+- `sources/tools/import_svg.py` imports drawn SVGs into the UFO
 - 413 glyphs, 507 characters
 - Version moved to 1.100 to mark the first non-Latin script
 

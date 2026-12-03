@@ -4,3 +4,4 @@ uharfbuzz
 Pillow
 fontmake
 ufoLib2
+brotli

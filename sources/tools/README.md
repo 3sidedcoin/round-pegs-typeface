@@ -2,6 +2,8 @@
 
 `RoundPegs-Regular.ufo` in the parent folder is the editable source of truth. Build it with `sources/build.sh`.
 
+`import_svg.py` imports newly drawn SVGs from `../svg` into the UFO (one SVG unit = 32 font units, 1-cell right sidebearing).
+
 The scripts here are history, kept for transparency, not part of the normal build:
 
 - `build.py` imports the glyph SVGs in `../svg` into a copy of the earlier game-version OTF of this typeface. That file is **not** in this repository; set `ROUND_PEGS_BASE_OTF` to a copy if you have one.

@@ -26,6 +26,8 @@
         <integer>65535</integer>
       </dict>
     </array>
+    <key>openTypeHeadLowestRecPPEM</key>
+    <integer>8</integer>
     <key>openTypeHheaAscender</key>
     <integer>1024</integer>
     <key>openTypeHheaDescender</key>

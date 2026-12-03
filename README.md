@@ -51,7 +51,7 @@ pip install -r requirements.txt
 sh sources/build.sh
 ```
 
-Output goes to `build-out/`. See [`sources/tools/README.md`](sources/tools/README.md) for the older SVG import scripts and [`documentation/DESIGN.md`](documentation/DESIGN.md) for the drawing rules.
+Output goes to `build-out/` (TTF, OTF, WOFF and WOFF2); copy it into `fonts/` to release. New glyphs drawn as SVGs go in with `python3 -I sources/tools/import_svg.py NAME:U+XXXX`. See [`sources/tools/README.md`](sources/tools/README.md) for the older SVG import scripts and [`documentation/DESIGN.md`](documentation/DESIGN.md) for the drawing rules.
 
 ## Contributing
 
