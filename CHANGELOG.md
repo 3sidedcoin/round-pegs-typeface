@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.101
+- Redrew the Gujarati ૩ (U+0AE9) without its bottom-left cell, so the hook joins the base on a diagonal and curls like the tail of ૨. It also sits further from the Latin 3
+- 413 glyphs, 507 characters
+- Version bumped so installed copies are replaced
+
 ## 1.100
 - Added the Gujarati digits ૦ ૧ ૨ ૩ ૪ ૫ ૬ ૭ ૮ ૯ (U+0AE6 to U+0AEF), the first characters outside Latin. Each is drawn 4 cells wide on the 5-cell frame with the same 5-cell advance as the Latin digits, so they line up in columns. ૦ is a short 4-cell ring, so it stays distinct from the narrow O (`ss11`)
 - The UFO source is in step with the fonts again: `features.fea` now has `ss12` (narrow U) and the 62 kerning pairs added in 1.038 to 1.042 (ST, the period and comma after T, J, Y, V, F, P and 7, and before 4, 7 and 9), plus the `meta` table and lowest recommended size of 8 ppem. The fonts in `fonts/` are built from it with `sources/build.sh`, which now writes the WOFF and WOFF2 files too. Shaping is identical to 1.042 for every Latin pair and feature tested
