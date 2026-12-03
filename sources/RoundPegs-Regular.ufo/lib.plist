@@ -407,6 +407,16 @@
       <string>IJ</string>
       <string>Ldot</string>
       <string>uni25CC</string>
+      <string>zero-gujarati</string>
+      <string>one-gujarati</string>
+      <string>two-gujarati</string>
+      <string>three-gujarati</string>
+      <string>four-gujarati</string>
+      <string>five-gujarati</string>
+      <string>six-gujarati</string>
+      <string>seven-gujarati</string>
+      <string>eight-gujarati</string>
+      <string>nine-gujarati</string>
     </array>
   </dict>
 </plist>
