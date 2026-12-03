@@ -1,7 +1,7 @@
 # Changelog
 
 ## 1.103
-- Redrew the Gujarati ૨ and ૩ (U+0AE8, U+0AE9) without their top-right cell, so the top bar turns down on a rounded shoulder like ૭. It is closer to the written forms, saves a cell in each, and brings their ink in line with the rest of the set
+- Redrew the Gujarati ૨ and ૩ (U+0AE8, U+0AE9) so the top bar turns down on a rounded shoulder like ૭, closer to the written forms. ૨ drops its top-right cell, and ૩ drops both top corners, so it starts with a short stroke and sits further from the Latin 3
 - 413 glyphs, 507 characters
 - Version bumped so installed copies are replaced
 
