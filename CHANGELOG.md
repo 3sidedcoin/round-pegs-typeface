@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.102
+- Redrew the Gujarati ૭ (U+0AED) with a rounded top-right shoulder, closer to the written form and in step with the loops of ૧ and ૯
+- 413 glyphs, 507 characters
+- Version bumped so installed copies are replaced
+
 ## 1.101
 - Redrew the Gujarati ૩ (U+0AE9) without its bottom-left cell, so the hook joins the base on a diagonal and curls like the tail of ૨. It also sits further from the Latin 3
 - 413 glyphs, 507 characters
