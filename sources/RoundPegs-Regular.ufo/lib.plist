@@ -194,6 +194,7 @@
       <string>zerosuperior</string>
       <string>zeroinferior</string>
       <string>oneinferior</string>
+      <string>oneinferior.ss02</string>
       <string>twoinferior</string>
       <string>threeinferior</string>
       <string>foursuperior</string>
@@ -214,6 +215,7 @@
       <string>onequarter</string>
       <string>threequarters</string>
       <string>onesuperior</string>
+      <string>onesuperior.ss02</string>
       <string>twosuperior</string>
       <string>threesuperior</string>
       <string>Eng</string>
