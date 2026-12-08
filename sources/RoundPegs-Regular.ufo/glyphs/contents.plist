@@ -562,10 +562,14 @@
     <string>onehalf.glif</string>
     <key>oneinferior</key>
     <string>oneinferior.glif</string>
+    <key>oneinferior.ss02</key>
+    <string>oneinferior.ss02.glif</string>
     <key>onequarter</key>
     <string>onequarter.glif</string>
     <key>onesuperior</key>
     <string>onesuperior.glif</string>
+    <key>onesuperior.ss02</key>
+    <string>onesuperior.ss02.glif</string>
     <key>onethird</key>
     <string>onethird.glif</string>
     <key>option</key>

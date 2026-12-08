@@ -120,6 +120,8 @@ feature ss01 {
 feature ss02 {
   featureNames { name "Alternate 1"; };
   sub one by one.ss02;
+  sub onesuperior by onesuperior.ss02;
+  sub oneinferior by oneinferior.ss02;
 } ss02;
 
 feature ss03 {

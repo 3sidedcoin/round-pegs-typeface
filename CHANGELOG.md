@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.105
+- Redrew the `ss02` alternate 1 (and its proportional form): a 3-cell 1 with a single flag cell on the second row and a full foot, so it no longer shares a top bar with the barred I
+- Added matching `ss02` forms of the superscript and subscript 1 (¹ ₁), drawn with the same flag
+- 415 glyphs, 507 characters
+- Version bumped so installed copies are replaced
+
 ## 1.104
 - Redrew the 2 with a rounded top-left shoulder and a stepped diagonal, so it reads as a 2 at a glance and no longer shares the square top of the Z
 - 413 glyphs, 507 characters
