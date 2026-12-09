@@ -1,0 +1,6 @@
+fonttools
+uharfbuzz
+freetype-py
+numpy
+Pillow
+shaperglot
