@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.106
+- Moved the ogonek on Ǫ ǫ (U+01EA, U+01EB, and the `ss11` narrow form) to hang under the middle of the bowl, so Ǫ no longer matches Q. Ą Ę Į Ų keep their ogonek on the right
+- Fixed Ŀ ŀ (U+013F, U+0140): the middle dot now sits in the crook of the L, one cell from the stem and half a cell above mid-height, and the letter takes the L's own width. It used to be a separate middle dot set three cells away
+- 415 glyphs, 507 characters
+- Version bumped so installed copies are replaced
+
 ## 1.105
 - Redrew the `ss02` alternate 1 (and its proportional form): a 3-cell 1 with a single flag cell on the second row and a full foot, so it no longer shares a top bar with the barred I
 - Added matching `ss02` forms of the superscript and subscript 1 (¹ ₁), drawn with the same flag
