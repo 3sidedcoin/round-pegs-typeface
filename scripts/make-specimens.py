@@ -579,9 +579,9 @@ def make_charset(font, delta):
     for g, items in groups.items():
         if not items:
             continue
-        c.y += 4 * 4 + px(640, LABEL)
+        c.y += 8 * cell + px(640, LABEL)     # space above each group label
         c.label(MARGIN, c.y, f"{g} ({len(items)})")
-        c.y += 2 * 4
+        c.y += 4 * cell                       # space between the label and its glyphs
         for i, (n, cp) in enumerate(items):
             col, row = i % per_row, i // per_row
             if col == 0 and i:
