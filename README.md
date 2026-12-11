@@ -1,28 +1,141 @@
 # Round Pegs
 
-![Round Pegs specimen](documentation/specimen.png)
+<!-- auto:pic-header -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/header-dark.png">
+  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 1.107: the name set large in the font's rounded pixel capitals, then the alphabet, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
+</picture>
+<!-- /auto -->
 
 **Round Pegs** is a free, open-source pixel typeface with rounded cells and concave
-fillets where cells join diagonally. It is drawn on a grid of whole and half cells,
-so it stays crisp at 16px multiples. It is a capitals-only design: lowercase letters
-map to the same shapes.
+fillets where cells join diagonally. It is drawn on a grid of whole and half cells
+(8 cells to the em, capitals 5 cells tall), so it stays crisp at 16px multiples. It is a
+capitals-only design: lowercase letters map to the same shapes.
 
 Designed by Tejas at [3 Sided Coin](https://3sided.co.in). Originally made for the game *Shade, Shade, Hide!!!*, then extended and released as a free, open typeface.
 
+**Version <!-- auto:version -->1.107<!-- /auto -->: <!-- auto:glyphs -->416<!-- /auto --> glyphs, <!-- auto:chars -->507<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
+
+<!-- auto:pic-demo -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/demo-dark.gif">
+  <img src="documentation/specimens/demo-light.gif" width="800" alt="Animation cycling one line, PIXEL BALLOON, LYNX VOLT. 2011, through four states: kerning and contextual alternates off, kerning on, contextual alternates on (the default), and all 13 stylistic sets on. Letters that changed from the previous state are in colour.">
+</picture>
+<!-- /auto -->
+
+The animation above runs one line through kerning off and on, contextual alternates on, and all the stylistic sets.
+
+## What's new
+
+<!-- auto:pic-changes -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/changes-dark.png">
+  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 1.106 to 1.107: the new glyphs (& (ss13)), drawn on a baseline with the new drawing in colour.">
+</picture>
+<!-- /auto -->
+
+<!-- auto:new-count -->1<!-- /auto --> new and <!-- auto:redrawn-count -->0<!-- /auto --> redrawn glyphs since <!-- auto:since -->1.106<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
+
+## Features
+
+### Kerning
+
+<!-- auto:pic-kerning -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/kerning-dark.png">
+  <img src="documentation/specimens/kerning-light.png" width="800" alt="Kerning off and on, side by side, for the pairs LV, LY, LT, ST, Y., V,, F., P,, 7., .4, T., J,. With kerning on, the second shape of each pair moves in (shown in colour): V, Y and T sit flush against the foot of L, and a period or comma tucks under the arm of Y, V, F, P and 7.">
+</picture>
+<!-- /auto -->
+
+Every glyph has a 1-cell gap on its right, so most pairs need no kerning. The `kern` feature moves in the pairs that would otherwise gape: LV, LT and LY sit flush, the T's bar tucks over the S, and a period or comma tucks under the arm of Y, V, F, P and 7.
+
+### Contextual alternates
+
+<!-- auto:pic-contextual -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/contextual-dark.png">
+  <img src="documentation/specimens/contextual-light.png" width="800" alt="Contextual alternates: PIXEL, MILLION, BALLOON, ALLY, MOON set with calt off and then on. With calt on, an I between two letters becomes the slim one-cell I, an L before another L becomes the short L, and Os in a run take the narrow O; the changed letters are shown in colour.">
+</picture>
+<!-- /auto -->
+
+**Contextual spacing** (on by default through `calt`): an I with a letter on both sides takes the slim 1-cell I (PIXEL, BIG, MILLION) while a standalone I and the I at the start or end of a word (I, INK, IN, IT'S) keep their bars; in LL, LLL and LLY every L except the last becomes a 3-cell short L, one cell from the next L; every O in a run of two or more Os (OO, BOOK, MOON) takes the narrow O; the L in LV, LT and LY also sits flush against its neighbour, a period or comma tucks under the arm of a Y or V (Y. Y, V. V,), and the T's bar tucks over the S in ST, through `kern`. Turn the `calt` rules off with `font-feature-settings: "calt" 0;`.
+
+### Tabular and proportional figures
+
+<!-- auto:pic-figures -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/figures-dark.png">
+  <img src="documentation/specimens/figures-light.png" width="800" alt="Figures: the same column of numbers set right-aligned with the default tabular figures and with proportional figures (pnum). In the tabular column every digit sits in its own band; with pnum the narrower 1 (in colour) closes up and the columns drift.">
+</picture>
+<!-- /auto -->
+
+**Proportional figures** (`pnum`): figures are tabular by default, so columns of numbers line up. `pnum` gives the 1 a 4-cell advance instead of 5, so runs like 11 and 2019 close up; it combines with the `ss02` alternate 1. `tnum` turns it back off.
+
+### Accents and stacked marks
+
+<!-- auto:pic-marks -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/marks-dark.png">
+  <img src="documentation/specimens/marks-light.png" width="800" alt="Mark positioning. First row: capitals with a single combining accent placed by the font's mark feature (Q with acute accent, X with grave accent, M with circumflex accent, B with tilde, Z with diaeresis, H with ring above, J with caron, Q with breve, X with macron, Ẇ, M with double acute accent, B with cedilla). Second row: two accents stacked, a tone mark over Lithuanian capitals and accents placed on a dot above by mark-to-mark positioning (E with dot above and acute accent, U with macron and acute accent, I with dot above and acute accent, Q with dot above and acute accent, M with dot above and tilde, X with dot above and grave accent, W with dot above and macron, K with dot above and caron). Accents are shown in colour.">
+</picture>
+<!-- /auto -->
+
+Combining accents attach to any capital through OpenType `mark`, and a second accent stacks on a dot above through `mkmk`, as Lithuanian needs.
+
+Stacked accents (Lithuanian Ė́, Ū́ and similar) rise to 1.25 em above the baseline, above the 1.0 em ascender; very tight line-heights may clip them. A few tall glyphs (∑ ∏ ∫ ℓ ↕ and the fractions) run 1 cell below the baseline to 6 above, so use a line-height of at least 1.4.
+
+### <!-- auto:sets -->13<!-- /auto --> stylistic sets
+
+<!-- auto:pic-stylistic-sets -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/stylistic-sets-dark.png">
+  <img src="documentation/specimens/stylistic-sets-light.png" width="800" alt="Stylistic sets ss01 to ss12, one per row: the set's name, the default and the alternate shape, then a sample word with and without the set (ss01 Alternate R: RIVER; ss02 Alternate 1: 1111; ss03 Alternate B: BABY; ss04 Alternate P: PEPPER; ss05 Slim I: I, II; ss06 Narrow Y: YAY; ss07 Narrow X: TAXI; ss08 Narrow N: NINE; ss09 Slashed zero: 2000; ss10 Closed four: 44; ss11 Narrow O: ZONE; ss12 Narrow U: UNDO; ss13 Alternate ampersand: R&D). Alternate shapes are shown in colour.">
+</picture>
+<!-- /auto -->
+
+**Stylistic alternates**, each in its own set so you can mix them: `ss01` alternate R, `ss02` alternate 1 (with matching ¹ and ₁), `ss03` alternate B, `ss04` alternate P (all three with a square top-left and a notched right side), `ss05` slim I (one cell wide), `ss06` narrow Y, `ss07` narrow X, `ss08` narrow N, `ss09` slashed zero, `ss10` closed four, `ss11` narrow O, `ss12` narrow U and `ss13` alternate ampersand. The accented forms of R, I, Y, N, O and U have alternates too. In CSS: `font-feature-settings: "ss01", "ss05";`.
+
+### In use
+
+<!-- auto:pic-in-use -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/in-use-dark.png">
+  <img src="documentation/specimens/in-use-light.png" width="800" alt="Round Pegs in use: a departure board with times and gate numbers in Latin and Gujarati digits lined up in columns and arrows for directions, a sign reading 'Exit, Platform ૩, Lift' with arrows, and the same price in Gujarati and Latin digits.">
+</picture>
+<!-- /auto -->
+
+Latin letters, Latin and Gujarati digits and the arrows share one grid, so a board or a sign can mix them and keep its columns.
+
 ## Coverage
 
-**Version 1.107: 416 glyphs, 507 characters.** Latin Core and Latin Kernel in full, and 76 of the 110 glyphs in Google Fonts' optional Latin Plus set. The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
+<!-- auto:pic-languages -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/languages-dark.png">
+  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 349 languages fully supported, and 16 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 1.107.">
+</picture>
+<!-- /auto -->
 
-- **Latin:** the Google Fonts Latin Core and Latin Kernel sets in full, and all of Windows-1252. Accented capitals are composed from consistent marks, with combining marks positioned through OpenType `mark`. Covers about 350 Latin-script languages (shaperglot), including Finnish, Norwegian, Northern Sami and Lithuanian (with tone-mark stacking).
+<!-- auto:languages -->349<!-- /auto --> languages fully supported, plus <!-- auto:languages-more -->16<!-- /auto --> more with all main letters, checked with shaperglot.
+
+Latin Core and Latin Kernel in full, and 76 of the 110 glyphs in Google Fonts' optional Latin Plus set.
+
+- **Latin:** the Google Fonts Latin Core and Latin Kernel sets in full, and all of Windows-1252. Accented capitals are composed from consistent marks, with combining marks positioned through OpenType `mark`. Fully supports <!-- auto:languages -->349<!-- /auto --> languages (shaperglot), including Finnish, Norwegian, Northern Sami and Lithuanian (with tone-mark stacking).
 - **Letters:** ẞ Æ Œ Ø Ł Ħ Þ Ð Ŋ Ŧ Ǥ Ʒ Ǯ and the rest of the European Latin range.
 - **Numbers:** lining, tabular figures, fractions ¼ ½ ¾ ⅓ ⅔, superscripts ⁰–⁹ and subscripts ₀–₉, and Gujarati digits ૦–૯ (U+0AE6–U+0AEF) on the same tabular width.
 - **Math and science:** + − × ÷ = ≠ ≈ ± ∫ ∞ ∂ ∏ ∑ √ ∆ π Ω ℓ ℮ ℃ ℉ № ⟨ ⟩, with the degree sign, primes ′ ″ and the fraction slash ⁄.
 - **Arrows and shapes:** ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙, ■ □ ▲ ▼ ▶ ◀ ◆ ◇ ◊ ▪ Ⓓ ♥ ❤ and ✓.
 - **Punctuation and currency:** typographic quotes and guillemets, dashes, bullets, daggers, and $ ¢ £ ¤ ¥ € ₹.
-- **Stylistic alternates**, each in its own set so you can mix them: `ss01` alternate R, `ss02` alternate 1 (with matching ¹ and ₁), `ss03` alternate B, `ss04` alternate P (all three with a square top-left and a notched right side), `ss05` slim I (one cell wide), `ss06` narrow Y, `ss07` narrow X, `ss08` narrow N, `ss09` slashed zero, `ss10` closed four, `ss11` narrow O, `ss12` narrow U and `ss13` alternate ampersand. The accented forms of R, I, Y, N, O and U have alternates too. In CSS: `font-feature-settings: "ss01", "ss05";`.
-- **Contextual spacing** (on by default through `calt`): an I with a letter on both sides takes the slim 1-cell I (PIXEL, BIG, MILLION) while a standalone I and the I at the start or end of a word (I, INK, IN, IT'S) keep their bars; in LL, LLL and LLY every L except the last becomes a 3-cell short L, one cell from the next L; every O in a run of two or more Os (OO, BOOK, MOON) takes the narrow O; the L in LV, LT and LY also sits flush against its neighbour, a period or comma tucks under the arm of a Y or V (Y. Y, V. V,), and the T's bar tucks over the S in ST, through `kern`. Turn the `calt` rules off with `font-feature-settings: "calt" 0;`.
-- **Proportional figures** (`pnum`): figures are tabular by default, so columns of numbers line up. `pnum` gives the 1 a 4-cell advance instead of 5, so runs like 11 and 2019 close up; it combines with the `ss02` alternate 1. `tnum` turns it back off.
-- Stacked accents (Lithuanian Ė́, Ū́ and similar) rise to 1.25 em above the baseline, above the 1.0 em ascender; very tight line-heights may clip them. A few tall glyphs (∑ ∏ ∫ ℓ ↕ and the fractions) run 1 cell below the baseline to 6 above, so use a line-height of at least 1.4.
+
+## Character set
+
+<!-- auto:pic-charset -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/charset-dark.png">
+  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 1.107: every glyph with ink, 413 in all, grouped as letters (39), accented letters (107), figures (35), gujarati digits (10), punctuation (48), currency (7), maths (26), arrows (12), symbols (37), accents and marks (29), alternates (63). Glyphs added since 1.106 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 1 new, 0 redrawn.">
+</picture>
+<!-- /auto -->
+
+Every glyph in the font, grouped. Glyphs new or redrawn since the previous release are in colour.
 
 ## Download
 
@@ -52,6 +165,16 @@ sh sources/build.sh
 ```
 
 Output goes to `build-out/` (TTF, OTF, WOFF and WOFF2); copy it into `fonts/` to release. New glyphs drawn as SVGs go in with `python3 -I sources/tools/import_svg.py NAME:U+XXXX`. See [`sources/tools/README.md`](sources/tools/README.md) for the older SVG import scripts and [`documentation/DESIGN.md`](documentation/DESIGN.md) for the drawing rules.
+
+### Specimen images
+
+Every image in this README is rendered from `fonts/ttf/RoundPegs-Regular.ttf` by [`scripts/make-specimens.py`](scripts/make-specimens.py): text is shaped with HarfBuzz with each feature switched on and off, and drawn with FreeType at sizes that are multiples of 16px, with nothing scaled afterwards. The version, counts, language numbers and the new and redrawn markers are read from the font and from the font at the previous release tag. After updating the font, run:
+
+```sh
+pip install -r scripts/requirements.txt && python3 scripts/make-specimens.py
+```
+
+It rewrites `documentation/specimens/` (light and dark images, `specimen-sheet.png` and `release-notes.md` for the release) and the generated blocks in this README.
 
 ## Contributing
 
