@@ -348,6 +348,8 @@
     <string>acutecomb.glif</string>
     <key>ampersand</key>
     <string>ampersand.glif</string>
+    <key>ampersand.ss13</key>
+    <string>ampersand.ss13.glif</string>
     <key>approxequal</key>
     <string>approxequal.glif</string>
     <key>arrowbarleft</key>

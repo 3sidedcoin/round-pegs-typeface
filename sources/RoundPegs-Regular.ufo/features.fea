@@ -216,6 +216,11 @@ feature ss12 {
   sub uni01D3 by uni01D3.ss12;
 } ss12;
 
+feature ss13 {
+  featureNames { name "Alternate ampersand"; };
+  sub ampersand by ampersand.ss13;
+} ss13;
+
 feature pnum {
   sub one by one.pnum;
   sub one.ss02 by one.ss02.pnum;
