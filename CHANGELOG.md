@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+- Added `ss13` alternate ampersand: 3 cells wide and 7 tall, rising a cell above the caps and dropping a cell below the baseline like the dagger and the brackets. The default & is unchanged
+- 416 glyphs, 507 characters
+
 ## 1.106
 - Moved the ogonek on Ǫ ǫ (U+01EA, U+01EB, and the `ss11` narrow form) to hang under the middle of the bowl, so Ǫ no longer matches Q. Ą Ę Į Ų keep their ogonek on the right
 - Fixed Ŀ ŀ (U+013F, U+0140): the middle dot now sits in the crook of the L, one cell from the stem and half a cell above mid-height, and the letter takes the L's own width. It used to be a separate middle dot set three cells away

@@ -5,11 +5,18 @@ of a 5-cell (20-unit) frame and the bottom on the baseline.  One SVG unit is 32
 font units (cell = 128 = 1/8 em), and the advance is the drawn width plus one
 cell of right sidebearing, like the Latin digits.
 
-    python3 -I sources/tools/import_svg.py NAME:U+XXXX[:after] ...
+    python3 -I sources/tools/import_svg.py [--top N] NAME[=GLYPH]:U+XXXX[:after] ...
 
-NAME is the SVG basename in sources/svg (also the glyph name), U+XXXX its
-code point, and the optional third part a glyph to insert it after in the
-glyph order (defaults to the end).  An existing glyph of that name is replaced.
+NAME is the SVG basename in sources/svg (also the glyph name, unless =GLYPH
+gives another, e.g. ampersand-alt=ampersand.ss13), U+XXXX its code point (or -
+for an unencoded alternate), and the optional third part a glyph to insert it
+after in the glyph order (defaults to the end).  An existing glyph of that name
+is replaced.
+
+--top N sets the SVG units from the top of the drawing to the baseline for the
+names after it.  The default is 20 (5-cell caps on the baseline); use 24 for a
+7-cell drawing that rises 1 cell above the caps and drops 1 below the baseline,
+like the dagger, the brackets and the bar.
 """
 import re
 import sys
@@ -31,11 +38,11 @@ FRAME = 20  # SVG units from the top of the frame to the baseline
 CELL = 4 * SCALE
 
 
-def contours(svg_text):
+def contours(svg_text, top=FRAME):
     """Yield each closed contour of every path, scaled and flipped to font units."""
     for d in re.findall(r'\sd="([^"]+)"', svg_text):
         rec = RecordingPen()
-        tpen = TransformPen(RoundingPen(rec), (SCALE, 0, 0, -SCALE, 0, FRAME * SCALE))
+        tpen = TransformPen(RoundingPen(rec), (SCALE, 0, 0, -SCALE, 0, top * SCALE))
         parse_path(d, tpen)
         cur = []
         for op, args in rec.value:
@@ -73,8 +80,8 @@ def area(contour):
     return pen.value
 
 
-def draw(glyph, svg_text):
-    cs = [clean(c) for c in contours(svg_text)]
+def draw(glyph, svg_text, top=FRAME):
+    cs = [clean(c) for c in contours(svg_text, top)]
     # the outermost contour is the one with the largest absolute area
     outer = max(cs, key=lambda c: abs(area(c)))
     pen = glyph.getPen()
@@ -103,25 +110,33 @@ def _inside(c, outer):
 def main(specs):
     font = ufoLib2.Font.open(UFO)
     order = list(font.lib.get("public.glyphOrder", list(font.keys())))
+    top = FRAME
+    specs = iter(specs)
     for spec in specs:
+        if spec == "--top":
+            top = float(next(specs))
+            continue
         parts = spec.split(":")
-        name, cp = parts[0], int(parts[1].removeprefix("U+"), 16)
+        svgname, _, name = parts[0].partition("=")
+        name = name or svgname
+        cp = None if parts[1] == "-" else int(parts[1].removeprefix("U+"), 16)
         after = parts[2] if len(parts) > 2 else None
-        text = (SVG / f"{name}.svg").read_text()
+        text = (SVG / f"{svgname}.svg").read_text()
         width = float(re.search(r'<svg[^>]*\bwidth="([\d.]+)"', text).group(1))
         if name in font:
             del font[name]
         g = font.newGlyph(name)
-        g.unicodes = [cp]
+        g.unicodes = [cp] if cp is not None else []
         g.width = round(width * SCALE) + CELL
-        draw(g, text)
+        draw(g, text, top)
         if name in order:
             order.remove(name)
         if after and after in order:
             order.insert(order.index(after) + 1, name)
         else:
             order.append(name)
-        print(f"{name} U+{cp:04X} advance {g.width}, {len(g.contours)} contours")
+        code = f"U+{cp:04X}" if cp is not None else "unencoded"
+        print(f"{name} {code} advance {g.width}, {len(g.contours)} contours")
     font.lib["public.glyphOrder"] = order
     font.save()
 
