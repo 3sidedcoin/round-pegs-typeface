@@ -3,7 +3,7 @@
 <!-- auto:pic-header -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/header-dark.png">
-  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 1.106: the name set large in the font's rounded pixel capitals, then the alphabet, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
+  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 1.107: the name set large in the font's rounded pixel capitals, then the alphabet, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
 </picture>
 <!-- /auto -->
 
@@ -14,12 +14,12 @@ capitals-only design: lowercase letters map to the same shapes.
 
 Designed by Tejas at [3 Sided Coin](https://3sided.co.in). Originally made for the game *Shade, Shade, Hide!!!*, then extended and released as a free, open typeface.
 
-**Version <!-- auto:version -->1.106<!-- /auto -->: <!-- auto:glyphs -->415<!-- /auto --> glyphs, <!-- auto:chars -->507<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
+**Version <!-- auto:version -->1.107<!-- /auto -->: <!-- auto:glyphs -->416<!-- /auto --> glyphs, <!-- auto:chars -->507<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
 
 <!-- auto:pic-demo -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/demo-dark.gif">
-  <img src="documentation/specimens/demo-light.gif" width="800" alt="Animation cycling one line, PIXEL BALLOON, LYNX VOLT. 2011, through four states: kerning and contextual alternates off, kerning on, contextual alternates on (the default), and all 12 stylistic sets on. Letters that changed from the previous state are in colour.">
+  <img src="documentation/specimens/demo-light.gif" width="800" alt="Animation cycling one line, PIXEL BALLOON, LYNX VOLT. 2011, through four states: kerning and contextual alternates off, kerning on, contextual alternates on (the default), and all 13 stylistic sets on. Letters that changed from the previous state are in colour.">
 </picture>
 <!-- /auto -->
 
@@ -30,11 +30,11 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-changes -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/changes-dark.png">
-  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 1.100 to 1.106: each redrawn glyph before and after (2; 1 (ss02); 1 (ss02, pnum); Ǫ ǫ; Ǫ ǫ (ss11); Ŀ ŀ; ૨; ૩; ૭), and the new glyphs (₁ (ss02); ¹ (ss02)), drawn on a baseline with the new drawing in colour.">
+  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 1.106 to 1.107: the new glyphs (& (ss13)), drawn on a baseline with the new drawing in colour.">
 </picture>
 <!-- /auto -->
 
-<!-- auto:new-count -->2<!-- /auto --> new and <!-- auto:redrawn-count -->9<!-- /auto --> redrawn glyphs since <!-- auto:since -->1.100<!-- /auto -->, the previous release: the old drawing on the left, the new one in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
+<!-- auto:new-count -->1<!-- /auto --> new and <!-- auto:redrawn-count -->0<!-- /auto --> redrawn glyphs since <!-- auto:since -->1.106<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Features
 
@@ -84,12 +84,12 @@ Combining accents attach to any capital through OpenType `mark`, and a second ac
 
 Stacked accents (Lithuanian Ė́, Ū́ and similar) rise to 1.25 em above the baseline, above the 1.0 em ascender; very tight line-heights may clip them. A few tall glyphs (∑ ∏ ∫ ℓ ↕ and the fractions) run 1 cell below the baseline to 6 above, so use a line-height of at least 1.4.
 
-### <!-- auto:sets -->12<!-- /auto --> stylistic sets
+### <!-- auto:sets -->13<!-- /auto --> stylistic sets
 
 <!-- auto:pic-stylistic-sets -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/stylistic-sets-dark.png">
-  <img src="documentation/specimens/stylistic-sets-light.png" width="800" alt="Stylistic sets ss01 to ss12, one per row: the set's name, the default and the alternate shape, then a sample word with and without the set (ss01 Alternate R: RIVER; ss02 Alternate 1: 1111; ss03 Alternate B: BABY; ss04 Alternate P: PEPPER; ss05 Slim I: I, II; ss06 Narrow Y: YAY; ss07 Narrow X: TAXI; ss08 Narrow N: NINE; ss09 Slashed zero: 2000; ss10 Closed four: 44; ss11 Narrow O: ZONE; ss12 Narrow U: UNDO). Alternate shapes are shown in colour.">
+  <img src="documentation/specimens/stylistic-sets-light.png" width="800" alt="Stylistic sets ss01 to ss12, one per row: the set's name, the default and the alternate shape, then a sample word with and without the set (ss01 Alternate R: RIVER; ss02 Alternate 1: 1111; ss03 Alternate B: BABY; ss04 Alternate P: PEPPER; ss05 Slim I: I, II; ss06 Narrow Y: YAY; ss07 Narrow X: TAXI; ss08 Narrow N: NINE; ss09 Slashed zero: 2000; ss10 Closed four: 44; ss11 Narrow O: ZONE; ss12 Narrow U: UNDO; ss13 Alternate ampersand: R&D). Alternate shapes are shown in colour.">
 </picture>
 <!-- /auto -->
 
@@ -111,7 +111,7 @@ Latin letters, Latin and Gujarati digits and the arrows share one grid, so a boa
 <!-- auto:pic-languages -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/languages-dark.png">
-  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 349 languages fully supported, and 16 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 1.106.">
+  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 349 languages fully supported, and 16 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 1.107.">
 </picture>
 <!-- /auto -->
 
@@ -131,7 +131,7 @@ Latin Core and Latin Kernel in full, and 76 of the 110 glyphs in Google Fonts' o
 <!-- auto:pic-charset -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/charset-dark.png">
-  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 1.106: every glyph with ink, 412 in all, grouped as letters (39), accented letters (107), figures (35), gujarati digits (10), punctuation (48), currency (7), maths (26), arrows (12), symbols (37), accents and marks (29), alternates (62). Glyphs added since 1.100 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 2 new, 9 redrawn.">
+  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 1.107: every glyph with ink, 413 in all, grouped as letters (39), accented letters (107), figures (35), gujarati digits (10), punctuation (48), currency (7), maths (26), arrows (12), symbols (37), accents and marks (29), alternates (63). Glyphs added since 1.106 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 1 new, 0 redrawn.">
 </picture>
 <!-- /auto -->
 

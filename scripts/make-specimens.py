@@ -434,7 +434,9 @@ def make_sets(font):
     cell = 8
     c = Canvas(font)
     sets = stylistic_sets(font)
-    xs = [MARGIN, MARGIN + 50 * cell, MARGIN + 72 * cell, MARGIN + 96 * cell, MARGIN + 140 * cell]
+    namew = max(c.width(f"{t} {n}".upper(), LABEL) + 4 * 4 for t, n in sets)
+    x1 = MARGIN + -(-(namew + 4 * cell) // cell) * cell     # first glyph column clears the longest set name
+    xs = [MARGIN, x1, x1 + 22 * cell, x1 + 46 * cell, x1 + 90 * cell]
     c.y += px(640, LABEL)
     for x, t in zip(xs, ["set", "default", "alternate", "word", "with the set"]):
         c.label(x, c.y, t, "accent" if t in ("alternate", "with the set") else "muted")
@@ -638,6 +640,7 @@ def make_changes(font, prev, delta):
     items = [(n, "redrawn") for n in delta["redrawn"]] + [(n, "new") for n in delta["new"]]
     widest = max([prev.advance(n) for n, k in items if k == "redrawn"] + [font.advance(n) for n, _ in items])
     gw = px(widest, size) + 2 * cell            # one glyph column
+    gw = max(gw, max(c.width(v.upper(), LABEL) for v in (delta["prev"], font.version)) + 2 * cell)
     colw = (WIDTH - 2 * MARGIN) // 2
     half = (len(items) + 1) // 2
     c.y += px(640, LABEL)
@@ -660,9 +663,13 @@ def make_changes(font, prev, delta):
         desc = describe(font, n) + ("  " + ", ".join(f"U+{cp:04X}" for cp in cps) if cps else "")
         c.label(x + 2 * gw, base - 2 * cell, desc, "muted")
     c.y = top + half * rowh
-    alt = (f"What changed from {delta['prev']} to {font.version}: each redrawn glyph before and after "
-           f"({'; '.join(describe(font, n) for n in delta['redrawn'])}), and the new glyphs "
-           f"({'; '.join(describe(font, n) for n in delta['new']) or 'none'}), drawn on a baseline with the new drawing in colour.")
+    parts = []
+    if delta["redrawn"]:
+        parts.append("each redrawn glyph before and after (" + "; ".join(describe(font, n) for n in delta["redrawn"]) + ")")
+    if delta["new"]:
+        parts.append("the new glyphs (" + "; ".join(describe(font, n) for n in delta["new"]) + ")")
+    alt = (f"What changed from {delta['prev']} to {font.version}: " + " and ".join(parts) +
+           ", drawn on a baseline with the new drawing in colour.")
     save("changes", c.images(), alt)
     return items
 
@@ -852,7 +859,8 @@ def write_notes(font, delta, ref):
     lines = [f"# Round Pegs {font.version}", ""]
     if "changes" in SAVED["_alt"]:
         lines += [f"{len(delta['new'])} new and {len(delta['redrawn'])} redrawn glyphs since {delta['prev']}, "
-                  "old drawing on the left, new in colour:", "", picture("changes", ref), ""]
+                  "new drawings in colour" + (", with the old drawing on the left" if delta["redrawn"] else "") + ":",
+                  "", picture("changes", ref), ""]
     if delta["prev"]:
         lines += [f"## What changed since {delta['prev']}, newest first", ""]
     for v, body in entries:
