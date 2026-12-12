@@ -260,17 +260,38 @@ def make_header(font, stats):
     save("header", c.images(), alt)
 
 
-KERN_PAIRS = ["LV", "LY", "LT", "ST", "Y.", "V,", "F.", "P,", "7.", ".4", "T.", "J,"]
+LETTER_PAIRS = ["LV", "LY", "LT", "ST"]
+PUNCT = ".,"
+
+
+def punct_pairs(font):
+    """Every pair of a capital or figure with a period or comma that the font kerns, read from the font itself.
+
+    Capitals come first, each with its period pair then its comma pair (F. F, J. J, ...), then figures before
+    the punctuation (7. 7,), then punctuation before figures (.4 ,4 ...). Accented capitals kern like their
+    base letter, so the picture leaves them out."""
+    kerns = lambda t: changes(font, t, {}, {"kern": False})
+    base = []
+    caps = [chr(c) for c in range(ord("A"), ord("Z") + 1)]
+    figs = [chr(c) for c in range(ord("0"), ord("9") + 1)]
+    for ch in caps + figs:
+        base += [ch + p for p in PUNCT if kerns(ch + p)]
+    for ch in figs:
+        base += [p + ch for p in PUNCT if kerns(p + ch)]
+    return base
 
 
 def make_kerning(font):
     size = 96
     c = Canvas(font)
-    pairs = [p for p in KERN_PAIRS if changes(font, p, {}, {"kern": False})]
-    if len(pairs) < len(KERN_PAIRS):
-        print("kerning: skipped pairs the font does not kern:", sorted(set(KERN_PAIRS) - set(pairs)))
+    letters = [p for p in LETTER_PAIRS if changes(font, p, {}, {"kern": False})]
+    if len(letters) < len(LETTER_PAIRS):
+        print("kerning: skipped pairs the font does not kern:", sorted(set(LETTER_PAIRS) - set(letters)))
+    punct = punct_pairs(font)
+    pairs = letters + punct
     colw, blockgap, cols = 16 * 12, 6 * 12, 3
     rowh = 10 * 12
+    per_col = (len(pairs) + cols - 1) // cols
     c.y += px(640, LABEL)
     for b in range(cols):
         x = MARGIN + b * (2 * colw + blockgap)
@@ -278,19 +299,26 @@ def make_kerning(font):
     c.y += 3 * 12
     top = c.y
     for i, p in enumerate(pairs):
-        b, r = i // ((len(pairs) + cols - 1) // cols), i % ((len(pairs) + cols - 1) // cols)
+        b, r = i // per_col, i % per_col
         x = MARGIN + b * (2 * colw + blockgap)
         base = top + r * rowh + px(640, size)
         off = font.shape(p, {"kern": False})
         c.text(x, base, p, size, {"kern": False})
         c.text(x + colw, base, p, size, {}, roles=moved_roles(off))
-    rows = (len(pairs) + cols - 1) // cols
-    c.y = top + rows * rowh
-    alt = ("Kerning off and on, side by side, for the pairs " + ", ".join(pairs) +
-           ". With kerning on, the second shape of each pair moves in (shown in colour): V, Y and T sit flush against the foot of L, "
-           "and a period or comma tucks under the arm of Y, V, F, P and 7.")
+    c.y = top + per_col * rowh
+    before = list(dict.fromkeys(p[0] for p in punct if p[0] not in PUNCT))
+    after = list(dict.fromkeys(p[1] for p in punct if p[0] in PUNCT))
+    alt = ("Kerning off and on, side by side, for the pairs the font kerns: " + ", ".join(letters) + ", and the period "
+           "and comma pairs " + " ".join(punct) + ". With kerning on, the second shape of each pair moves in (shown in colour): "
+           "V, Y and T sit flush against the foot of L, the T's bar tucks over the S, a period or comma tucks in after "
+           + join_and(before) + ", and " + join_and(after) + " tuck in after a period or comma.")
     save("kerning", c.images(), alt)
-    return pairs
+    return letters + punct
+
+
+def join_and(items):
+    items = list(items)
+    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
 
 
 CALT_WORDS = ["PIXEL", "MILLION", "BALLOON", "ALLY", "MOON"]
