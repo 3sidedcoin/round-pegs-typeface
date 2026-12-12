@@ -43,11 +43,11 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-kerning -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/kerning-dark.png">
-  <img src="documentation/specimens/kerning-light.png" width="800" alt="Kerning off and on, side by side, for the pairs LV, LY, LT, ST, Y., V,, F., P,, 7., .4, T., J,. With kerning on, the second shape of each pair moves in (shown in colour): V, Y and T sit flush against the foot of L, and a period or comma tucks under the arm of Y, V, F, P and 7.">
+  <img src="documentation/specimens/kerning-light.png" width="800" alt="Kerning off and on, side by side, for the pairs the font kerns: LV, LY, LT, ST, and the period and comma pairs F. F, J. J, P. P, T. T, V. V, Y. Y, 7. 7, .4 ,4 .7 ,7 .9 ,9. With kerning on, the second shape of each pair moves in (shown in colour): V, Y and T sit flush against the foot of L, the T's bar tucks over the S, a period or comma tucks in after F, J, P, T, V, Y and 7, and 4, 7 and 9 tuck in after a period or comma.">
 </picture>
 <!-- /auto -->
 
-Every glyph has a 1-cell gap on its right, so most pairs need no kerning. The `kern` feature moves in the pairs that would otherwise gape: LV, LT and LY sit flush, the T's bar tucks over the S, and a period or comma tucks under the arm of Y, V, F, P and 7.
+Every glyph has a 1-cell gap on its right, so most pairs need no kerning. The `kern` feature moves in the pairs that would otherwise gape: LV, LT and LY sit flush, the T's bar tucks over the S, a period or comma tucks in after F, J, P, T, V, Y and 7 (F. F, J. J, P. P, T. T, V. V, Y. Y, 7. 7,), and 4, 7 and 9 tuck in after a period or comma (.4 ,4 .7 ,7 .9 ,9). The accented forms (Ý Ŷ Ÿ Ỳ Ȳ Ĵ Ť Ţ Ț, and Ĺ Ľ Ļ, Ś Š Ş Ŝ Ș) kern the same way as their base letters.
 
 ### Contextual alternates
 
@@ -58,7 +58,7 @@ Every glyph has a 1-cell gap on its right, so most pairs need no kerning. The `k
 </picture>
 <!-- /auto -->
 
-**Contextual spacing** (on by default through `calt`): an I with a letter on both sides takes the slim 1-cell I (PIXEL, BIG, MILLION) while a standalone I and the I at the start or end of a word (I, INK, IN, IT'S) keep their bars; in LL, LLL and LLY every L except the last becomes a 3-cell short L, one cell from the next L; every O in a run of two or more Os (OO, BOOK, MOON) takes the narrow O; the L in LV, LT and LY also sits flush against its neighbour, a period or comma tucks under the arm of a Y or V (Y. Y, V. V,), and the T's bar tucks over the S in ST, through `kern`. Turn the `calt` rules off with `font-feature-settings: "calt" 0;`.
+**Contextual spacing** (on by default through `calt`): an I with a letter on both sides takes the slim 1-cell I (PIXEL, BIG, MILLION) while a standalone I and the I at the start or end of a word (I, INK, IN, IT'S) keep their bars; in LL, LLL and LLY every L except the last becomes a 3-cell short L, one cell from the next L; every O in a run of two or more Os (OO, BOOK, MOON) takes the narrow O; the L in LV, LT and LY also sits flush against its neighbour, a period or comma tucks in after F, J, P, T, V, Y and 7 (Y. Y, V. V, P. P, and the rest under Kerning), and the T's bar tucks over the S in ST, through `kern`. Turn the `calt` rules off with `font-feature-settings: "calt" 0;`.
 
 ### Tabular and proportional figures
 
