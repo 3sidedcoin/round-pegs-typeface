@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.110
+- Redrew Δ (U+0394, and ∆ U+2206) as one stepped shape: the walls now run straight up through each step instead of pinching in where cells stack, which made it read as a pile of rounded squares. The cells, size and spacing are unchanged; the counter's bottom corners are now square where the walls meet the base
+- 416 glyphs, 507 characters
+- Version bumped so installed copies are replaced
+
 ## 1.109
 - Renamed the Gujarati digit glyphs from `zero-gujarati` … `nine-gujarati` to `uni0AE6` … `uni0AEF`, because hyphens are not allowed in glyph names (FontBakery `valid_glyphnames`). Shapes, code points and spacing are unchanged
 - 416 glyphs, 507 characters
