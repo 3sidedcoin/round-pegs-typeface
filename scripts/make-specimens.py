@@ -862,12 +862,19 @@ def glyph_delta(font, prev, tag):
         return {"new": [], "redrawn": [], "prev": None}
     g, pg = font.tt["glyf"], prev.tt["glyf"]
     new, redrawn = [], []
+    # a glyph that was only renamed (same code point) is matched to its old name, not counted as new
+    prev_by_cp = {cp: n for cp, n in prev.cmap.items()}
+    renamed = {}
+    for cp, n in font.cmap.items():
+        if n not in pg.glyphs and cp in prev_by_cp and prev_by_cp[cp] not in g.glyphs:
+            renamed[n] = prev_by_cp[cp]
     for n in font.order:
-        if n not in pg.glyphs:
+        if n not in pg.glyphs and n not in renamed:
             new.append(n)
             continue
-        a, b = g[n].getCoordinates(g), pg[n].getCoordinates(pg)
-        if list(a[0]) != list(b[0]) or list(a[1]) != list(b[1]) or font.tt["hmtx"][n] != prev.tt["hmtx"][n]:
+        o = renamed.get(n, n)
+        a, b = g[n].getCoordinates(g), pg[o].getCoordinates(pg)
+        if list(a[0]) != list(b[0]) or list(a[1]) != list(b[1]) or font.tt["hmtx"][n] != prev.tt["hmtx"][o]:
             redrawn.append(n)
     return {"new": new, "redrawn": redrawn, "prev": tag.lstrip("v") if tag else "the previous release"}
 

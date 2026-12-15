@@ -539,16 +539,16 @@
       <string>IJ</string>
       <string>Ldot</string>
       <string>uni25CC</string>
-      <string>zero-gujarati</string>
-      <string>one-gujarati</string>
-      <string>two-gujarati</string>
-      <string>three-gujarati</string>
-      <string>four-gujarati</string>
-      <string>five-gujarati</string>
-      <string>six-gujarati</string>
-      <string>seven-gujarati</string>
-      <string>eight-gujarati</string>
-      <string>nine-gujarati</string>
+      <string>uni0AE6</string>
+      <string>uni0AE7</string>
+      <string>uni0AE8</string>
+      <string>uni0AE9</string>
+      <string>uni0AEA</string>
+      <string>uni0AEB</string>
+      <string>uni0AEC</string>
+      <string>uni0AED</string>
+      <string>uni0AEE</string>
+      <string>uni0AEF</string>
     </array>
     <key>public.openTypeMeta</key>
     <dict>

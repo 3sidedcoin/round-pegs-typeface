@@ -10,6 +10,11 @@
 - Release notes now come from GitHub's generated notes (`.github/release.yml`); the specimen script no longer writes `release-notes.md` or `specimen-sheet.png`
 - 545 glyphs, 507 characters
 
+## 1.109
+- Renamed the Gujarati digit glyphs from `zero-gujarati` … `nine-gujarati` to `uni0AE6` … `uni0AEF`, because hyphens are not allowed in glyph names (FontBakery `valid_glyphnames`). Shapes, code points and spacing are unchanged
+- 416 glyphs, 507 characters
+- Version bumped so installed copies are replaced
+
 ## 1.108
 - Redrew ◆ ◇ (U+25C6, U+25C7), ▲ ▴ ▼ (U+25B2, U+25B4, U+25BC), □ (U+25A1) and √ (U+221A) with rounded inner corners, so the steps curve into each other instead of meeting at a square notch, and the counter of □ is now round. Sizes and positions are unchanged
 - 416 glyphs, 507 characters
