@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.108
+- Redrew ◆ ◇ (U+25C6, U+25C7), ▲ ▴ ▼ (U+25B2, U+25B4, U+25BC), □ (U+25A1) and √ (U+221A) with rounded inner corners, so the steps curve into each other instead of meeting at a square notch, and the counter of □ is now round. Sizes and positions are unchanged
+- 416 glyphs, 507 characters
+- Version bumped so installed copies are replaced
+
 ## 1.107
 - Added `ss13` alternate ampersand: 3 cells wide and 7 tall, rising a cell above the caps and dropping a cell below the baseline like the dagger and the brackets. The default & is unchanged
 - 416 glyphs, 507 characters
