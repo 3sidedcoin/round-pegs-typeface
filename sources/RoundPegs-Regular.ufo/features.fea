@@ -496,12 +496,13 @@ feature mkmk {
 @LC_T = [a e o s u w y agrave aacute acircumflex adieresis aring egrave eacute ecircumflex edieresis ograve oacute ocircumflex odieresis ugrave uacute ucircumflex udieresis yacute amacron abreve aogonek emacron edotaccent eogonek ecaron omacron sacute scircumflex scedilla scaron umacron uring uogonek wcircumflex uni01CE uni01D2 uni01D4 uni01EB uni0219 uni0227 uni0229 uni022F wgrave wacute wdieresis ygrave];
 @LC_X = [a c e g m n o p q r s u v w x y z agrave aacute acircumflex adieresis aring ccedilla egrave eacute ecircumflex edieresis ograve oacute ocircumflex odieresis ugrave uacute ucircumflex udieresis yacute amacron abreve aogonek cacute cdotaccent emacron edotaccent eogonek ecaron gcircumflex gdotaccent uni0123 nacute uni0146 ncaron omacron racute uni0157 sacute scircumflex scedilla scaron umacron uring uogonek wcircumflex zacute zdotaccent zcaron uni01CE uni01D2 uni01D4 gcaron uni01EB uni01F5 uni01F9 uni0219 uni0227 uni0229 uni022F wgrave wacute wdieresis ygrave];
 @LC_FO = [a o agrave aacute acircumflex adieresis aring ograve oacute ocircumflex odieresis amacron abreve aogonek omacron uni01CE uni01D2 uni01EB uni0227 uni022F];
+@LC_X_P = [a c e g m n o p q r s u v w x z agrave aacute acircumflex adieresis aring ccedilla egrave eacute ecircumflex edieresis ograve oacute ocircumflex odieresis ugrave uacute ucircumflex udieresis amacron abreve aogonek cacute cdotaccent emacron edotaccent eogonek ecaron gcircumflex gdotaccent uni0123 nacute uni0146 ncaron omacron racute uni0157 sacute scircumflex scedilla scaron umacron uring uogonek wcircumflex zacute zdotaccent zcaron uni01CE uni01D2 uni01D4 gcaron uni01EB uni01F5 uni01F9 uni0219 uni0227 uni0229 uni022F wgrave wacute wdieresis];
 feature kern {
   lookup lc_kern {
     pos @K_T @LC_T -128;   # T before a o e y u w s: gap 0
     pos @K_Y @LC_X -128;   # Y before x-height letters: gap 0
     pos @K_F @LC_X -128;   # F and P before x-height letters: gap 0
-    pos @K_P @LC_X -128;
+    pos @K_P @LC_X_P -128; # ... except y after P, which keeps the 1-cell gap
     pos f @LC_FO -128;     # o and a tuck under the f's hook, 1 cell from the crossbar
     pos f f -128;          # ff: gap 0
     pos r [period comma] -256;  # the period tucks under the r's arm; the comma meets it
