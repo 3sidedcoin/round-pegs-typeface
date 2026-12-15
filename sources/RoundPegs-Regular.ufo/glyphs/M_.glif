@@ -2,7 +2,6 @@
 <glyph name="M" format="2">
   <advance width="768"/>
   <unicode hex="004D"/>
-  <unicode hex="006D"/>
   <outline>
     <contour>
       <point x="128" y="576" type="line"/>

@@ -1,0 +1,15 @@
+# Categories for GitHub's automatically generated release notes
+# ("Generate release notes" when drafting a release). Label a pull request
+# "font" or "docs" to file it under that heading; everything else goes under
+# "Other changes".
+changelog:
+  categories:
+    - title: Glyphs, features and spacing
+      labels:
+        - font
+    - title: README, specimens and docs
+      labels:
+        - docs
+    - title: Other changes
+      labels:
+        - "*"

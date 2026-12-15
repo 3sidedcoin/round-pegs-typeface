@@ -2,7 +2,6 @@
 <glyph name="Yacute" format="2">
   <advance width="768"/>
   <unicode hex="00DD"/>
-  <unicode hex="00FD"/>
   <outline>
     <contour>
       <point x="224" y="384" type="line" smooth="yes"/>

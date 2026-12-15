@@ -15,12 +15,12 @@ from the font (and from the font at the previous release tag), never typed in.
 Each feature image checks that the feature really changes the text it shows,
 and stops with an error if it does not.
 
-Writes documentation/specimens/*.png (light and dark), demo GIFs, a release
-sheet and release notes, and refreshes the generated blocks in README.md.
+Writes documentation/specimens/*.png and *.gif (light and dark) and refreshes
+the generated blocks in README.md. Release notes come from GitHub itself
+(see .github/release.yml), so the README is where the pictures live.
 """
 import argparse
 import collections
-import io
 import os
 import re
 import subprocess
@@ -37,7 +37,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONT = os.path.join(ROOT, "fonts", "ttf", "RoundPegs-Regular.ttf")
 OUT = os.path.join(ROOT, "documentation", "specimens")
 README = os.path.join(ROOT, "README.md")
-CHANGELOG = os.path.join(ROOT, "CHANGELOG.md")
 REPO = "3sidedcoin/round-pegs-typeface"
 
 WIDTH = 1600          # image width in pixels; shown at half size (800) so it is 1:1 on 2x screens
@@ -250,33 +249,36 @@ def make_header(font, stats):
     c.y += 64 + px(640, 64)
     c.text(MARGIN, c.y, "ABCDEFGHIJKLMNOPQRSTUVWXYZ", 64)
     c.y += 32 + px(640, 64)
+    c.text(MARGIN, c.y, "abcdefghijklmnopqrstuvwxyz", 64)
+    c.y += 32 + px(640, 64)
     c.text(MARGIN, c.y, "0123456789 ૦૧૨૩૪૫૬૭૮૯ ←↑→↓", 64)
     c.y += 32 + px(640, 64)
     c.text(MARGIN, c.y, "ÆØÅ ĖŪ́ ẞ ½ € ₹ ♥ ✓", 64)
     c.y += 64 + px(640, LABEL)
     c.label(MARGIN, c.y, f"version {font.version} · {stats['glyphs']} glyphs · {stats['chars']} characters · SIL Open Font License 1.1")
     alt = (f"Round Pegs {font.version}: the name set large in the font's rounded pixel capitals, then the alphabet, "
-           f"Latin and Gujarati digits, arrows and a line of accented letters and symbols.")
+           f"the lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.")
     save("header", c.images(), alt)
 
 
-LETTER_PAIRS = ["LV", "LY", "LT", "ST"]
+LETTER_PAIRS = ["LV", "LY", "LT", "ST", "Ta", "Yo", "Pe", "fo", "ff"]
 PUNCT = ".,"
 
 
 def punct_pairs(font):
-    """Every pair of a capital or figure with a period or comma that the font kerns, read from the font itself.
+    """Every pair of a letter or figure with a period or comma that the font kerns, read from the font itself.
 
-    Capitals come first, each with its period pair then its comma pair (F. F, J. J, ...), then figures before
-    the punctuation (7. 7,), then punctuation before figures (.4 ,4 ...). Accented capitals kern like their
-    base letter, so the picture leaves them out."""
+    Capitals come first, each with its period pair then its comma pair (F. F, J. J, ...), then lowercase (r. r,),
+    then figures before the punctuation (7. 7,), then punctuation before figures and lowercase (.4 ,4 ... .f ,f).
+    Accented letters kern like their base letter, so the picture leaves them out."""
     kerns = lambda t: changes(font, t, {}, {"kern": False})
     base = []
     caps = [chr(c) for c in range(ord("A"), ord("Z") + 1)]
+    lower = [chr(c) for c in range(ord("a"), ord("z") + 1)]
     figs = [chr(c) for c in range(ord("0"), ord("9") + 1)]
-    for ch in caps + figs:
+    for ch in caps + lower + figs:
         base += [ch + p for p in PUNCT if kerns(ch + p)]
-    for ch in figs:
+    for ch in figs + lower:
         base += [p + ch for p in PUNCT if kerns(p + ch)]
     return base
 
@@ -310,7 +312,8 @@ def make_kerning(font):
     after = list(dict.fromkeys(p[1] for p in punct if p[0] in PUNCT))
     alt = ("Kerning off and on, side by side, for the pairs the font kerns: " + ", ".join(letters) + ", and the period "
            "and comma pairs " + " ".join(punct) + ". With kerning on, the second shape of each pair moves in (shown in colour): "
-           "V, Y and T sit flush against the foot of L, the T's bar tucks over the S, a period or comma tucks in after "
+           "V, Y and T sit flush against the foot of L, the T's bar tucks over the S, lowercase meets T, Y, F and P, "
+           "o tucks under the hook of f and ff meets, a period or comma tucks in after "
            + join_and(before) + ", and " + join_and(after) + " tuck in after a period or comma.")
     save("kerning", c.images(), alt)
     return letters + punct
@@ -656,6 +659,30 @@ def describe(font, n):
     return text + (f" ({suffix.replace('.', ', ')})" if suffix and not rev.get(n) else "")
 
 
+def make_changes_grid(font, prev, delta, items, c, size, cell):
+    """Too many changes for one row each (a big release such as the 2.000 lowercase): the new and redrawn
+    glyphs in a grid, in colour, without before/after pairs or labels."""
+    size = 64
+    gw = px(max(font.advance(n) for n, _ in items), size) + cell
+    cols = (WIDTH - 2 * MARGIN) // gw
+    c.y += px(640, LABEL)
+    c.label(MARGIN, c.y, f"{len(items)} glyphs new or redrawn in {font.version}")
+    top = c.y + 2 * cell
+    rowh = px(1024, size) + 2 * cell
+    for i, (n, kind) in enumerate(items):
+        x = MARGIN + (i % cols) * gw
+        base = top + (i // cols) * rowh + px(768, size)
+        c.glyph(font.gid[n], x, base, size, "accent")
+    c.y = top + ((len(items) + cols - 1) // cols) * rowh
+    new = [describe(font, n) for n, k in items if k == "new"]
+    red = [describe(font, n) for n, k in items if k == "redrawn"]
+    alt = (f"What changed from {delta['prev']} to {font.version}, drawn in colour: "
+           + (f"{len(new)} new glyphs ({' '.join(new)})" if new else "")
+           + (f" and {len(red)} redrawn ({' '.join(red)})" if red else "") + ".")
+    save("changes", c.images(), alt)
+    return items
+
+
 def make_changes(font, prev, delta):
     if not prev or not (delta["new"] or delta["redrawn"]):
         return None
@@ -669,6 +696,8 @@ def make_changes(font, prev, delta):
     widest = max([prev.advance(n) for n, k in items if k == "redrawn"] + [font.advance(n) for n, _ in items])
     gw = px(widest, size) + 2 * cell            # one glyph column
     gw = max(gw, max(c.width(v.upper(), LABEL) for v in (delta["prev"], font.version)) + 2 * cell)
+    if len(items) > 24:
+        return make_changes_grid(font, prev, delta, items, c, size, cell)
     colw = (WIDTH - 2 * MARGIN) // 2
     half = (len(items) + 1) // 2
     c.y += px(640, LABEL)
@@ -801,7 +830,7 @@ def make_demo(font):
     SAVED["_alt"]["demo"] = (alt, frames["light"][0].size)
 
 
-# --------------------------------------------------------------------------- delta, sheet, notes, README
+# --------------------------------------------------------------------------- delta and README
 
 def version_key(v):
     return tuple(int(x) for x in re.findall(r"\d+", v))
@@ -843,63 +872,15 @@ def glyph_delta(font, prev, tag):
     return {"new": new, "redrawn": redrawn, "prev": tag.lstrip("v") if tag else "the previous release"}
 
 
-def make_sheet(names):
-    ims = [Image.open(os.path.join(OUT, f"{n}-light.png")).convert("RGB") for n in names]
-    h = sum(i.height for i in ims)
-    sheet = Image.new("RGB", (WIDTH, h), THEMES["light"]["bg"])
-    y = 0
-    for i in ims:
-        sheet.paste(i, (0, y)); y += i.height
-    path = os.path.join(OUT, "specimen-sheet.png")
-    to_palette(sheet).save(path, optimize=True)
-    SAVED[os.path.basename(path)] = os.path.getsize(path)
-
-
-def changelog_since(prev_version, version):
-    text = open(CHANGELOG, encoding="utf-8").read()
-    parts = re.split(r"^## ", text, flags=re.M)[1:]
-    out = []
-    for p in parts:
-        head, _, body = p.partition("\n")
-        v = head.strip()
-        if prev_version and version_key(v) <= version_key(prev_version):
-            continue
-        if version_key(v) > version_key(version):
-            continue
-        out.append((v, body.strip()))
-    return out
-
-
-def picture(name, ref=None, ext="png"):
+def picture(name, ext="png"):
+    """A picture element with light and dark sources; paths are relative so they work on main, forks and tags."""
     alt, (w, h) = SAVED["_alt"][name]
     base = f"documentation/specimens/{name}"
-    if ref:
-        base = f"https://raw.githubusercontent.com/{REPO}/{ref}/{base}"
     alt = alt.replace('"', "&quot;")
     return (f'<picture>\n'
             f'  <source media="(prefers-color-scheme: dark)" srcset="{base}-dark.{ext}">\n'
             f'  <img src="{base}-light.{ext}" width="{SHOW_WIDTH}" alt="{alt}">\n'
             f'</picture>')
-
-
-def write_notes(font, delta, ref):
-    entries = changelog_since(delta["prev"], font.version)
-    lines = [f"# Round Pegs {font.version}", ""]
-    if "changes" in SAVED["_alt"]:
-        lines += [f"{len(delta['new'])} new and {len(delta['redrawn'])} redrawn glyphs since {delta['prev']}, "
-                  "new drawings in colour" + (", with the old drawing on the left" if delta["redrawn"] else "") + ":",
-                  "", picture("changes", ref), ""]
-    if delta["prev"]:
-        lines += [f"## What changed since {delta['prev']}, newest first", ""]
-    for v, body in entries:
-        lines += [f"### {v}", body, ""]
-    lines += ["## Specimen", "", picture("header", ref), "",
-              "The full specimen is attached as `specimen-sheet.png`, and every feature is shown in the "
-              f"[README](https://github.com/{REPO}/blob/{ref}/README.md).", "",
-              "Font files: `RoundPegs-Regular.otf`, `RoundPegs-Regular.ttf`, `RoundPegs-Regular.woff`, "
-              "`RoundPegs-Regular.woff2`. Licensed under the SIL Open Font License 1.1.", ""]
-    with open(os.path.join(OUT, "release-notes.md"), "w", encoding="utf-8") as fh:
-        fh.write("\n".join(lines))
 
 
 def update_readme(values):
@@ -925,7 +906,6 @@ def update_readme(values):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--previous", help="font file of the previous release (default: the font at the newest older git tag)")
-    ap.add_argument("--ref", help="git ref the release notes' image links point to (default: the version's tag)")
     args = ap.parse_args()
 
     font = Font(FONT)
@@ -935,7 +915,6 @@ def main():
     delta = glyph_delta(font, prev, tag or (args.previous and "the previous release"))
     if prev_path and prev_path.endswith(".previous.ttf"):
         os.remove(prev_path)
-    ref = args.ref or f"v{font.version}"
 
     make_header(font, stats)
     changed = make_changes(font, prev, delta)
@@ -949,10 +928,6 @@ def main():
     full, more, sgv = language_counts(FONT)
     make_languages(font, full, more, sgv)
     make_demo(font)
-    sheet = ["header"] + (["changes"] if changed else []) + ["kerning", "contextual", "figures", "marks",
-                                                            "stylistic-sets", "in-use", "languages", "charset"]
-    make_sheet(sheet)
-    write_notes(font, delta, ref)
 
     values = {
         "version": font.version, "glyphs": str(stats["glyphs"]), "chars": str(stats["chars"]),

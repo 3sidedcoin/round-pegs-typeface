@@ -2,7 +2,6 @@
 <glyph name="Ecircumflex" format="2">
   <advance width="640"/>
   <unicode hex="00CA"/>
-  <unicode hex="00EA"/>
   <outline>
     <contour>
       <point x="512" y="544" type="line" smooth="yes"/>

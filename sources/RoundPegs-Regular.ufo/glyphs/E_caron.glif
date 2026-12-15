@@ -2,7 +2,6 @@
 <glyph name="Ecaron" format="2">
   <advance width="640"/>
   <unicode hex="011A"/>
-  <unicode hex="011B"/>
   <outline>
     <contour>
       <point x="512" y="544" type="line" smooth="yes"/>

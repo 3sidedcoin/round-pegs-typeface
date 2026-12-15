@@ -2,7 +2,6 @@
 <glyph name="U" format="2">
   <advance width="768"/>
   <unicode hex="0055"/>
-  <unicode hex="0075"/>
   <outline>
     <contour>
       <point x="128" y="192" type="line"/>

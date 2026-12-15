@@ -2,7 +2,6 @@
 <glyph name="Hcircumflex" format="2">
   <advance width="640"/>
   <unicode hex="0124"/>
-  <unicode hex="0125"/>
   <outline>
     <contour>
       <point x="128" y="448" type="line"/>

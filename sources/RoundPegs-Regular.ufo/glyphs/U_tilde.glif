@@ -2,7 +2,6 @@
 <glyph name="Utilde" format="2">
   <advance width="768"/>
   <unicode hex="0168"/>
-  <unicode hex="0169"/>
   <outline>
     <contour>
       <point x="128" y="192" type="line"/>

@@ -2,7 +2,6 @@
 <glyph name="Uring" format="2">
   <advance width="768"/>
   <unicode hex="016E"/>
-  <unicode hex="016F"/>
   <outline>
     <contour>
       <point x="128" y="192" type="line"/>

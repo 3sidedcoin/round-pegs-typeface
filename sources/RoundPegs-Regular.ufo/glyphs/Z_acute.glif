@@ -2,7 +2,6 @@
 <glyph name="Zacute" format="2">
   <advance width="768"/>
   <unicode hex="0179"/>
-  <unicode hex="017A"/>
   <outline>
     <contour>
       <point x="640" y="544" type="line" smooth="yes"/>

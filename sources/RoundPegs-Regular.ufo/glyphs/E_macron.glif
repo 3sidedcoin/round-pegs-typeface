@@ -2,7 +2,6 @@
 <glyph name="Emacron" format="2">
   <advance width="640"/>
   <unicode hex="0112"/>
-  <unicode hex="0113"/>
   <outline>
     <contour>
       <point x="512" y="544" type="line" smooth="yes"/>

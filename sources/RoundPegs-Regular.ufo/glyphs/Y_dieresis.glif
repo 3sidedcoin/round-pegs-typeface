@@ -1,7 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Ydieresis" format="2">
   <advance width="768"/>
-  <unicode hex="00FF"/>
   <unicode hex="0178"/>
   <outline>
     <contour>
