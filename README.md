@@ -30,11 +30,11 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-changes -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/changes-dark.png">
-  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 1.107 to 1.109: each redrawn glyph before and after (√; □; ▲; ▴; ▼; ◆; ◇) and the new glyphs (૦; ૧; ૨; ૩; ૪; ૫; ૬; ૭; ૮; ૯), drawn on a baseline with the new drawing in colour.">
+  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 1.107 to 1.109: each redrawn glyph before and after (√; □; ▲; ▴; ▼; ◆; ◇), drawn on a baseline with the new drawing in colour.">
 </picture>
 <!-- /auto -->
 
-<!-- auto:new-count -->10<!-- /auto --> new and <!-- auto:redrawn-count -->7<!-- /auto --> redrawn glyphs since <!-- auto:since -->1.107<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
+<!-- auto:new-count -->0<!-- /auto --> new and <!-- auto:redrawn-count -->7<!-- /auto --> redrawn glyphs since <!-- auto:since -->1.107<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Features
 
@@ -131,7 +131,7 @@ Latin Core and Latin Kernel in full, and 76 of the 110 glyphs in Google Fonts' o
 <!-- auto:pic-charset -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/charset-dark.png">
-  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 1.109: every glyph with ink, 413 in all, grouped as letters (39), accented letters (107), figures (35), gujarati digits (10), punctuation (48), currency (7), maths (26), arrows (12), symbols (37), accents and marks (29), alternates (63). Glyphs added since 1.107 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 10 new, 7 redrawn.">
+  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 1.109: every glyph with ink, 413 in all, grouped as letters (39), accented letters (107), figures (35), gujarati digits (10), punctuation (48), currency (7), maths (26), arrows (12), symbols (37), accents and marks (29), alternates (63). Glyphs added since 1.107 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 0 new, 7 redrawn.">
 </picture>
 <!-- /auto -->
 

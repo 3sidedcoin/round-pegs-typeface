@@ -1,10 +1,10 @@
 # Round Pegs 1.109
 
-10 new and 7 redrawn glyphs since 1.107, new drawings in colour, with the old drawing on the left:
+0 new and 7 redrawn glyphs since 1.107, new drawings in colour, with the old drawing on the left:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/3sidedcoin/round-pegs-typeface/v1.109/documentation/specimens/changes-dark.png">
-  <img src="https://raw.githubusercontent.com/3sidedcoin/round-pegs-typeface/v1.109/documentation/specimens/changes-light.png" width="800" alt="What changed from 1.107 to 1.109: each redrawn glyph before and after (√; □; ▲; ▴; ▼; ◆; ◇) and the new glyphs (૦; ૧; ૨; ૩; ૪; ૫; ૬; ૭; ૮; ૯), drawn on a baseline with the new drawing in colour.">
+  <img src="https://raw.githubusercontent.com/3sidedcoin/round-pegs-typeface/v1.109/documentation/specimens/changes-light.png" width="800" alt="What changed from 1.107 to 1.109: each redrawn glyph before and after (√; □; ▲; ▴; ▼; ◆; ◇), drawn on a baseline with the new drawing in colour.">
 </picture>
 
 ## What changed since 1.107, newest first
