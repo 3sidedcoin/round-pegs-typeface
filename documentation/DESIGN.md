@@ -33,9 +33,11 @@ Added in 2.000. The drawings are in `sources/svg/lowercase/` (one SVG per letter
 - ß æ œ ø ð þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ (and ǯ ǿ) still map to the capital shapes until they are drawn. ď ľ ť carry a plain caron, not the apostrophe form.
 - Spacing is the same grid: a 1-cell gap after every letter. The `calt` rules (slim I, short L, narrow O) stay capitals-only; next to lowercase, I keeps its bars, which tells it apart from l.
 - Kerning (gap 0 = the bodies meet, a 1-cell move):
-  - T before a o e y u w s, and Y, F and P before x-height letters: gap 0, except y after P, which keeps the 1-cell gap, and the `ss06` narrow Y, whose right arm reaches the x-height and would touch. Accented letters whose mark would touch the arm (ã ñ õ ÿ ĉ č ĕ ğ ŏ ő ř ũ ŭ ű ŷ ȳ ẽ) keep the 1-cell gap.
+  - T before x-height letters and d, and Y, F and P before x-height letters: gap 0, except y after P, which keeps the 1-cell gap, and the `ss06` narrow Y, whose right arm reaches the x-height and would touch. Accented letters whose mark would touch the arm (ã ñ õ ÿ ĉ č ĕ ğ ŏ ő ř ũ ŭ ű ŷ ȳ ẽ) keep the 1-cell gap.
   - V and W keep the 1-cell gap; so do lv and ly, and L before lowercase.
-  - fo and fa move in 1 cell (the letter tucks under the f's hook, 1 cell from the crossbar); ff meets at gap 0.
+  - f before any x-height letter moves in 1 cell (the letter tucks under the f's hook, 1 cell from the crossbar); ff meets at gap 0.
+  - j after b d e o p r s u v w moves in 1 cell: its hook tucks under the letter and stays 1 cell clear (not after a letter with an ogonek).
+  - Not kerned: letters before t (the crossbar crowds a round letter's shoulder), and l before lowercase (its diagonal foot would meet the next letter's corner).
   - r before a period moves in 2 cells, so the period tucks under the arm; the comma moves in 2 cells too and meets the arm.
   - A period or comma before f moves in 1 cell, as before 4.
   - y. v. w. k. are not kerned.

@@ -239,9 +239,11 @@ def features():
             out.append(name)
         return "[" + " ".join(out) + "]", skipped
 
-    lc_t, sk1 = fam("aoeyuws")
+    lc_t, sk1 = fam("aoeyuws" + "cdgmnpqrvxz")  # T before lowercase: gap 0 (a o e y u w s first, the rest 2026-12-16)
     lc_x, sk2 = fam(XH_LETTERS)
-    lc_fo, _ = fam("oa")
+    lc_fo, _ = fam(XH_LETTERS)  # f before any x-height letter: 1 cell in (fo fa first, the rest 2026-12-16)
+    lc_bj, _ = fam("bdeoprsuvw")  # letters whose bottom-left leaves room for j's hook (2026-12-16)
+    lc_bj = "[" + " ".join(n for n in lc_bj[1:-1].split() if "ogonek" not in n) + "]"  # an ogonek would touch the hook
     lc_x_p, _ = fam(XH_LETTERS.replace("y", ""))  # Py keeps the 1-cell gap (tejas, 2026-12-15)
     L = [BEGIN, "# Lowercase (2.000): see documentation/DESIGN.md", ""]
     L.append("# i and j drop their dot under a combining mark above")
@@ -293,13 +295,15 @@ def features():
     L.append(f"@LC_X = {lc_x};")
     L.append(f"@LC_FO = {lc_fo};")
     L.append(f"@LC_X_P = {lc_x_p};")
+    L.append(f"@LC_BJ = {lc_bj};")
     L.append("feature kern {")
     L.append("  lookup lc_kern {")
-    L.append("    pos @K_T @LC_T -128;   # T before a o e y u w s: gap 0")
+    L.append("    pos @K_T @LC_T -128;   # T before x-height letters and d: gap 0")
     L.append("    pos [Y Yacute Ycircumflex Ydieresis uni0232 Ygrave] @LC_X -128;   # Y before x-height letters: gap 0 (not the ss06 narrow Y: its arm reaches the x-height and would touch)")
     L.append("    pos @K_F @LC_X -128;   # F and P before x-height letters: gap 0")
     L.append("    pos @K_P @LC_X_P -128; # ... except y after P, which keeps the 1-cell gap")
-    L.append("    pos f @LC_FO -128;     # o and a tuck under the f's hook, 1 cell from the crossbar")
+    L.append("    pos f @LC_FO -128;     # x-height letters tuck under the f's hook, 1 cell from the crossbar")
+    L.append("    pos @LC_BJ j -128;     # j's hook tucks under the letter before it, 1 cell clear")
     L.append("    pos f f -128;          # ff: gap 0")
     L.append("    pos r [period comma] -256;  # the period tucks under the r's arm; the comma meets it")
     L.append("    pos [period comma] f -128;  # as before 4: the mark's right edge meets the f")
