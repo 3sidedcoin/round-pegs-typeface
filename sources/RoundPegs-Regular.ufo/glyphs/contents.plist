@@ -524,6 +524,8 @@
     <string>equal.glif</string>
     <key>estimated</key>
     <string>estimated.glif</string>
+    <key>eth</key>
+    <string>eth.glif</string>
     <key>exclam</key>
     <string>exclam.glif</string>
     <key>exclamdown</key>
@@ -560,6 +562,8 @@
     <string>gcircumflex.glif</string>
     <key>gdotaccent</key>
     <string>gdotaccent.glif</string>
+    <key>germandbls</key>
+    <string>germandbls.glif</string>
     <key>grave</key>
     <string>grave.glif</string>
     <key>gravecomb</key>
@@ -628,6 +632,8 @@
     <string>less.glif</string>
     <key>logicalnot</key>
     <string>logicalnot.glif</string>
+    <key>longs</key>
+    <string>longs.glif</string>
     <key>lozenge</key>
     <string>lozenge.glif</string>
     <key>lslash</key>
@@ -718,6 +724,10 @@
     <string>ordfeminine.glif</string>
     <key>ordmasculine</key>
     <string>ordmasculine.glif</string>
+    <key>oslash</key>
+    <string>oslash.glif</string>
+    <key>oslashacute</key>
+    <string>oslashacute.glif</string>
     <key>otilde</key>
     <string>otilde.glif</string>
     <key>p</key>

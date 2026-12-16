@@ -77,7 +77,7 @@
       <string>z</string>
       <string>dotlessi</string>
       <string>uni0237</string>
-      <string>uni01EF</string>
+      <string>oslashacute</string>
       <string>ae</string>
       <string>oe</string>
       <string>thorn</string>
@@ -90,6 +90,11 @@
       <string>ldot</string>
       <string>uni0292</string>
       <string>uni01E5</string>
+      <string>eth</string>
+      <string>oslash</string>
+      <string>germandbls</string>
+      <string>longs</string>
+      <string>uni01EF</string>
       <string>agrave</string>
       <string>aacute</string>
       <string>acircumflex</string>

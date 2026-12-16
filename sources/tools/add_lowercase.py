@@ -153,7 +153,7 @@ def main():
         prev = ch
 
     # 1b. letters beyond a-z, drawn 2026-12-16 (file name = glyph name)
-    for ch in "æœþłđħŧŋĳŀʒǥ":
+    for ch in "æœþłđħŧŋĳŀʒǥðøßſ":
         cp = ord(ch); name = gname(cp)
         text = (SVG / f"{name}.svg").read_text()
         w = float(re.search(r'<svg[^>]*\bwidth="([\d.]+)"', text).group(1))
@@ -192,7 +192,7 @@ def main():
         if up == cp or cmap.get(up) != cmap.get(cp):
             continue  # already has its own glyph
         nfd = ud.normalize("NFD", ch)
-        if len(nfd) < 2 or nfd[0] not in "abcdefghijklmnopqrstuvwxyzʒ":
+        if len(nfd) < 2 or nfd[0] not in "abcdefghijklmnopqrstuvwxyzʒø":
             left.append(ch)
             continue
         base, marks = nfd[0], nfd[1:]
