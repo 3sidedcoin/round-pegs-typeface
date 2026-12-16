@@ -264,7 +264,7 @@ feature calt {
 @K_M = [M];
 @K_N = [N Ntilde Nacute uni0145 Ncaron uni01F8];
 @K_O = [O Ograve Oacute Ocircumflex Otilde Odieresis Omacron Obreve Ohungarumlaut uni01D1 uni01EA uni022E];
-@K_P = [P];
+@K_P = [P P.ss04];
 @K_Q = [Q];
 @K_R = [R Racute uni0156 Rcaron];
 @K_S = [S Sacute Scircumflex Scedilla Scaron uni0218];
@@ -273,7 +273,7 @@ feature calt {
 @K_V = [V];
 @K_W = [W Wcircumflex Wgrave Wacute Wdieresis];
 @K_X = [X];
-@K_Y = [Y Yacute Ycircumflex Ydieresis uni0232 Ygrave];
+@K_Y = [Y Yacute Ycircumflex Ydieresis uni0232 Ygrave Y.ss06 Yacute.ss06 Ycircumflex.ss06 Ydieresis.ss06 uni0232.ss06 Ygrave.ss06];
 @K_Z = [Z Zacute Zdotaccent Zcaron];
 
 feature kern {
@@ -335,6 +335,20 @@ feature kern {
   pos Ydieresis period -128;
   pos Ygrave comma -256;
   pos Ygrave period -128;
+  pos P.ss04 comma -256;
+  pos P.ss04 period -128;
+  pos Y.ss06 comma -256;
+  pos Y.ss06 period -128;
+  pos Yacute.ss06 comma -256;
+  pos Yacute.ss06 period -128;
+  pos Ycircumflex.ss06 comma -256;
+  pos Ycircumflex.ss06 period -128;
+  pos Ydieresis.ss06 comma -256;
+  pos Ydieresis.ss06 period -128;
+  pos Ygrave.ss06 comma -256;
+  pos Ygrave.ss06 period -128;
+  pos uni0232.ss06 comma -256;
+  pos uni0232.ss06 period -128;
   pos seven comma -256;
   pos seven period -128;
   pos uni0232 comma -256;
@@ -500,7 +514,7 @@ feature mkmk {
 feature kern {
   lookup lc_kern {
     pos @K_T @LC_T -128;   # T before a o e y u w s: gap 0
-    pos @K_Y @LC_X -128;   # Y before x-height letters: gap 0
+    pos [Y Yacute Ycircumflex Ydieresis uni0232 Ygrave] @LC_X -128;   # Y before x-height letters: gap 0 (not the ss06 narrow Y: its arm reaches the x-height and would touch)
     pos @K_F @LC_X -128;   # F and P before x-height letters: gap 0
     pos @K_P @LC_X_P -128; # ... except y after P, which keeps the 1-cell gap
     pos f @LC_FO -128;     # o and a tuck under the f's hook, 1 cell from the crossbar

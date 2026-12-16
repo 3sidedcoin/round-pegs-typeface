@@ -296,7 +296,7 @@ def features():
     L.append("feature kern {")
     L.append("  lookup lc_kern {")
     L.append("    pos @K_T @LC_T -128;   # T before a o e y u w s: gap 0")
-    L.append("    pos @K_Y @LC_X -128;   # Y before x-height letters: gap 0")
+    L.append("    pos [Y Yacute Ycircumflex Ydieresis uni0232 Ygrave] @LC_X -128;   # Y before x-height letters: gap 0 (not the ss06 narrow Y: its arm reaches the x-height and would touch)")
     L.append("    pos @K_F @LC_X -128;   # F and P before x-height letters: gap 0")
     L.append("    pos @K_P @LC_X_P -128; # ... except y after P, which keeps the 1-cell gap")
     L.append("    pos f @LC_FO -128;     # o and a tuck under the f's hook, 1 cell from the crossbar")
