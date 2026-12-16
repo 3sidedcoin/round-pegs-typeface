@@ -93,6 +93,30 @@ def box(y0, y1):
     return p
 
 
+def draw_union(glyph, svg_text, top):
+    """Draw the SVG as the union of its <path> elements (each filled nonzero, as in the SVG).
+    The plain importer treats any contour inside the outline as a counter, which turned the
+    small fillet stars of s into holes."""
+    from fontTools.pens.recordingPen import RecordingPen as _RP
+    from fontTools.pens.roundingPen import RoundingPen
+    from fontTools.pens.reverseContourPen import ReverseContourPen
+    from fontTools.pens.areaPen import AreaPen
+    from fontTools.svgLib.path import parse_path
+    total = pathops.Path()
+    for d in re.findall(r'\sd="([^"]+)"', svg_text):
+        one = pathops.Path(fillType=pathops.FillType.WINDING)
+        parse_path(d, TransformPen(one.getPen(), (I.SCALE, 0, 0, -I.SCALE, 0, top * I.SCALE)))
+        one.simplify()
+        total = pathops.op(total, one, pathops.PathOp.UNION)
+    rec = _RP()
+    total.draw(RoundingPen(rec))
+    area = AreaPen()
+    rec.replay(area)
+    pen = glyph.getPen()
+    # UFO keeps TrueType direction: the outline as a whole runs clockwise (negative area)
+    rec.replay(ReverseContourPen(pen) if area.value > 0 else pen)
+
+
 def main():
     font = ufoLib2.Font.open(UFO)
     order = list(font.lib.get("public.glyphOrder", list(font.keys())))
@@ -122,7 +146,8 @@ def main():
             del font[ch]
         g = font.newGlyph(ch)
         g.width = round(w * I.SCALE) + I.CELL
-        I.draw(g, text, 28 if h > 20 else h)
+        # several <path>s (a letter plus fillet stars) are unioned; a single path keeps the plain importer
+        (draw_union if text.count('<path') > 1 else I.draw)(g, text, 28 if h > 20 else h)
         take(ord(ch), ch)
         place(ch, prev)
         prev = ch
