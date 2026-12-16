@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.111
+- Fixed kerning for the `ss06` narrow Y (and Ý Ŷ Ÿ Ỳ Ȳ) and the `ss04` P: LY now meets at gap 0 with the narrow Y too, and a period or comma after them moves in like after the default Y and P. They were missing from the kerning classes
+- 416 glyphs, 507 characters
+- Version bumped so installed copies are replaced
+
 ## 1.110
 - Redrew Δ (U+0394, and ∆ U+2206) as one stepped shape: the walls now run straight up through each step instead of pinching in where cells stack, which made it read as a pile of rounded squares. The cells, size and spacing are unchanged; the counter's bottom corners are now square where the walls meet the base
 - 416 glyphs, 507 characters
