@@ -356,6 +356,8 @@
     <string>acutecomb.glif</string>
     <key>adieresis</key>
     <string>adieresis.glif</string>
+    <key>ae</key>
+    <string>ae.glif</string>
     <key>agrave</key>
     <string>agrave.glif</string>
     <key>amacron</key>
@@ -468,6 +470,8 @@
     <string>dblverticalbar.glif</string>
     <key>dcaron</key>
     <string>dcaron.glif</string>
+    <key>dcroat</key>
+    <string>dcroat.glif</string>
     <key>degree</key>
     <string>degree.glif</string>
     <key>dieresis</key>
@@ -512,6 +516,8 @@
     <string>emdash.glif</string>
     <key>endash</key>
     <string>endash.glif</string>
+    <key>eng</key>
+    <string>eng.glif</string>
     <key>eogonek</key>
     <string>eogonek.glif</string>
     <key>equal</key>
@@ -570,6 +576,8 @@
     <string>guilsinglright.glif</string>
     <key>h</key>
     <string>h.glif</string>
+    <key>hbar</key>
+    <string>hbar.glif</string>
     <key>hcircumflex</key>
     <string>hcircumflex.glif</string>
     <key>heart</key>
@@ -590,6 +598,8 @@
     <string>idieresis.glif</string>
     <key>igrave</key>
     <string>igrave.glif</string>
+    <key>ij</key>
+    <string>ij.glif</string>
     <key>imacron</key>
     <string>imacron.glif</string>
     <key>infinity</key>
@@ -612,12 +622,16 @@
     <string>lacute.glif</string>
     <key>lcaron</key>
     <string>lcaron.glif</string>
+    <key>ldot</key>
+    <string>ldot.glif</string>
     <key>less</key>
     <string>less.glif</string>
     <key>logicalnot</key>
     <string>logicalnot.glif</string>
     <key>lozenge</key>
     <string>lozenge.glif</string>
+    <key>lslash</key>
+    <string>lslash.glif</string>
     <key>m</key>
     <string>m.glif</string>
     <key>macron</key>
@@ -666,6 +680,8 @@
     <string>ocircumflex.glif</string>
     <key>odieresis</key>
     <string>odieresis.glif</string>
+    <key>oe</key>
+    <string>oe.glif</string>
     <key>ogonek</key>
     <string>ogonek.glif</string>
     <key>ograve</key>
@@ -806,8 +822,12 @@
     <string>sun.glif</string>
     <key>t</key>
     <string>t.glif</string>
+    <key>tbar</key>
+    <string>tbar.glif</string>
     <key>tcaron</key>
     <string>tcaron.glif</string>
+    <key>thorn</key>
+    <string>thorn.glif</string>
     <key>three</key>
     <string>three.glif</string>
     <key>threeinferior</key>
@@ -904,6 +924,8 @@
     <string>uni01D_3.ss12.glif</string>
     <key>uni01D4</key>
     <string>uni01D_4.glif</string>
+    <key>uni01E5</key>
+    <string>uni01E_5.glif</string>
     <key>uni01E8</key>
     <string>uni01E_8.glif</string>
     <key>uni01E9</key>
@@ -916,6 +938,8 @@
     <string>uni01E_B_.glif</string>
     <key>uni01EE</key>
     <string>uni01E_E_.glif</string>
+    <key>uni01EF</key>
+    <string>uni01E_F_.glif</string>
     <key>uni01F4</key>
     <string>uni01F_4.glif</string>
     <key>uni01F5</key>
@@ -960,6 +984,8 @@
     <string>uni0233.glif</string>
     <key>uni0237</key>
     <string>uni0237.glif</string>
+    <key>uni0292</key>
+    <string>uni0292.glif</string>
     <key>uni0302</key>
     <string>uni0302.glif</string>
     <key>uni0304</key>

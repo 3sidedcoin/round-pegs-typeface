@@ -2,7 +2,6 @@
 <glyph name="IJ" format="2">
   <advance width="1152"/>
   <unicode hex="0132"/>
-  <unicode hex="0133"/>
   <outline>
     <contour>
       <point x="1024" y="544" type="line" smooth="yes"/>

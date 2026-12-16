@@ -152,6 +152,21 @@ def main():
         place(ch, prev)
         prev = ch
 
+    # 1b. letters beyond a-z, drawn 2026-12-16 (file name = glyph name)
+    for ch in "æœþłđħŧŋĳŀʒǥ":
+        cp = ord(ch); name = gname(cp)
+        text = (SVG / f"{name}.svg").read_text()
+        w = float(re.search(r'<svg[^>]*\bwidth="([\d.]+)"', text).group(1))
+        h = float(re.search(r'<svg[^>]*\bheight="([\d.]+)"', text).group(1))
+        if name in font:
+            del font[name]
+        g = font.newGlyph(name)
+        g.width = round(w * I.SCALE) + I.CELL
+        draw_union(g, text, {36: 28, 28: 20}.get(int(h), h))
+        take(cp, name)
+        place(name, prev)
+        prev = name
+
     # 2. dotless i and j: the same drawing without the contour above the x-height
     for src, cp in (("i", 0x0131), ("j", 0x0237)):
         name = gname(cp)
@@ -177,12 +192,14 @@ def main():
         if up == cp or cmap.get(up) != cmap.get(cp):
             continue  # already has its own glyph
         nfd = ud.normalize("NFD", ch)
-        if len(nfd) < 2 or nfd[0] not in "abcdefghijklmnopqrstuvwxyz":
+        if len(nfd) < 2 or nfd[0] not in "abcdefghijklmnopqrstuvwxyzʒ":
             left.append(ch)
             continue
         base, marks = nfd[0], nfd[1:]
         above = any(ud.combining(m) == 230 for m in marks)
         basename = {"i": gname(0x0131), "j": gname(0x0237)}.get(base, base) if above else base
+        if not base.isascii():
+            basename = gname(ord(base))
         capG, capB = font[cmap[up]], font[cmap[ord(base.upper())]]
         lb = path_of(font, font[basename]).bounds
         cb = path_of(font, capB).bounds
@@ -217,7 +234,7 @@ def main():
         g = font.newGlyph(name)
         g.components.append(ufoLib2.objects.Component(baseGlyph=basename, transformation=(1, 0, 0, 1, shift, 0)))
         mark.draw(TransformPen(g.getPen(), (1, 0, 0, 1, shift, 0)))
-        g.width = max(font[base].width, int(max(lb[2], mb[2]) + shift) + CELL)
+        g.width = max(font[base if base.isascii() else gname(ord(base))].width, int(max(lb[2], mb[2]) + shift) + CELL)
         take(cp, name)
         place(name, last)
         last = name

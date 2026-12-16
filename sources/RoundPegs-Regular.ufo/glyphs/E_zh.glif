@@ -2,7 +2,6 @@
 <glyph name="Ezh" format="2">
   <advance width="768"/>
   <unicode hex="01B7"/>
-  <unicode hex="0292"/>
   <outline>
     <contour>
       <point x="640" y="544" type="line" smooth="yes"/>
