@@ -254,7 +254,7 @@ END = "# --- end lowercase ---"
 TOPMARKS = {"gravecomb": 256, "acutecomb": 256, "uni0302": 192, "tildecomb": 256, "uni0308": 192,
             "uni0304": 256, "uni0306": 256, "uni0307": 256, "uni030B": 320, "uni030C": 256, "uni030A": 256}
 BOTTOMMARKS = {"uni0326": 320, "uni0327": 320}
-XH_LETTERS = "acegmnopqrsuvwxyz"
+XH_LETTERS = "acegmnopqrsuvwxyz" + "æœøŋʒǥ"  # drawn extras with an x-height body (2026-12-16)
 
 
 def features():
@@ -272,7 +272,7 @@ def features():
             if ud.category(ch) != "Ll" or ud.normalize("NFD", ch)[0] not in letters or name in out:
                 continue
             if name not in "abcdefghijklmnopqrstuvwxyz":
-                if not font[name].components:
+                if not font[name].components and ch not in XH_LETTERS:
                     continue  # still a capital shape
                 hit = pathops.op(path_of(font, font[name]), band, pathops.PathOp.INTERSECTION)
                 if list(hit.segments) and hit.bounds[0] < 64:
@@ -281,7 +281,7 @@ def features():
             out.append(name)
         return "[" + " ".join(out) + "]", skipped
 
-    lc_t, sk1 = fam("aoeyuws" + "cdgmnpqrvxz")  # T before lowercase: gap 0 (a o e y u w s first, the rest 2026-12-16)
+    lc_t, sk1 = fam("aoeyuws" + "cdgmnpqrvxz" + "æœøŋʒǥ")  # T before lowercase: gap 0 (a o e y u w s first, the rest 2026-12-16)
     lc_x, sk2 = fam(XH_LETTERS)
     lc_fo, _ = fam(XH_LETTERS)  # f before any x-height letter: 1 cell in (fo fa first, the rest 2026-12-16)
     lc_s, _ = fam("s")  # rs: 1 cell in (tejas, 2026-12-16)
