@@ -38,6 +38,7 @@ Added in 2.000. The drawings are in `sources/svg/lowercase/` (one SVG per letter
   - f before any x-height letter moves in 1 cell (the letter tucks under the f's hook, 1 cell from the crossbar); ff meets at gap 0.
   - j after b d e o p r s u v w moves in 1 cell: its hook tucks under the letter and stays 1 cell clear (not after a letter with an ogonek).
   - Not kerned: letters before t (the crossbar crowds a round letter's shoulder), and l before lowercase (its diagonal foot would meet the next letter's corner).
+  - rs moves in 1 cell (the s sits under the r's arm); ro ra re rd stay at the normal gap, because closer looks cramped.
   - r before a period moves in 2 cells, so the period tucks under the arm; the comma moves in 2 cells too and meets the arm.
   - A period or comma before f moves in 1 cell, as before 4.
   - y. v. w. k. are not kerned.

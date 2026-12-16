@@ -242,6 +242,7 @@ def features():
     lc_t, sk1 = fam("aoeyuws" + "cdgmnpqrvxz")  # T before lowercase: gap 0 (a o e y u w s first, the rest 2026-12-16)
     lc_x, sk2 = fam(XH_LETTERS)
     lc_fo, _ = fam(XH_LETTERS)  # f before any x-height letter: 1 cell in (fo fa first, the rest 2026-12-16)
+    lc_s, _ = fam("s")  # rs: 1 cell in (tejas, 2026-12-16)
     lc_bj, _ = fam("bdeoprsuvw")  # letters whose bottom-left leaves room for j's hook (2026-12-16)
     lc_bj = "[" + " ".join(n for n in lc_bj[1:-1].split() if "ogonek" not in n) + "]"  # an ogonek would touch the hook
     lc_x_p, _ = fam(XH_LETTERS.replace("y", ""))  # Py keeps the 1-cell gap (tejas, 2026-12-15)
@@ -296,6 +297,7 @@ def features():
     L.append(f"@LC_FO = {lc_fo};")
     L.append(f"@LC_X_P = {lc_x_p};")
     L.append(f"@LC_BJ = {lc_bj};")
+    L.append(f"@LC_S = {lc_s};")
     L.append("feature kern {")
     L.append("  lookup lc_kern {")
     L.append("    pos @K_T @LC_T -128;   # T before x-height letters and d: gap 0")
@@ -304,6 +306,7 @@ def features():
     L.append("    pos @K_P @LC_X_P -128; # ... except y after P, which keeps the 1-cell gap")
     L.append("    pos f @LC_FO -128;     # x-height letters tuck under the f's hook, 1 cell from the crossbar")
     L.append("    pos @LC_BJ j -128;     # j's hook tucks under the letter before it, 1 cell clear")
+    L.append("    pos r @LC_S -128;      # rs: the s sits under the r's arm, 2 cells clear (ro ra re rd stay: closer looks cramped)")
     L.append("    pos f f -128;          # ff: gap 0")
     L.append("    pos r [period comma] -256;  # the period tucks under the r's arm; the comma meets it")
     L.append("    pos [period comma] f -128;  # as before 4: the mark's right edge meets the f")
