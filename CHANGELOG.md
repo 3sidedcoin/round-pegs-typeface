@@ -10,6 +10,12 @@
 - Release notes now come from GitHub's generated notes (`.github/release.yml`); the specimen script no longer writes `release-notes.md` or `specimen-sheet.png`
 - 563 glyphs, 507 characters
 
+## 1.112
+- Ľ (U+013D) now carries a small slanted wedge beside the stem instead of a caron above it, the form Slovak readers expect. The wedge is its own glyph (`caron.alt`, drawn as two diagonal cells), so it is not mistaken for an apostrophe. Ľ keeps its width and is no longer kerned against T, V and Y, where the wedge would touch
+- Prime ′ (U+2032) and double prime ″ (U+2033) use the same slanted wedge, so 5′ 11″ is now told apart from the straight quotes in 5' 11"
+- 417 glyphs, 507 characters
+- Version bumped so installed copies are replaced
+
 ## 1.111
 - Fixed kerning for the `ss06` narrow Y (and Ý Ŷ Ÿ Ỳ Ȳ) and the `ss04` P: LY now meets at gap 0 with the narrow Y too, and a period or comma after them moves in like after the default Y and P. They were missing from the kerning classes
 - 416 glyphs, 507 characters

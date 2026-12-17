@@ -313,8 +313,6 @@
       <string>uni25C6</string>
       <string>uni25C7</string>
       <string>lozenge</string>
-      <string>minute</string>
-      <string>second</string>
       <string>copyright</string>
       <string>soundrecording</string>
       <string>registered</string>
@@ -567,6 +565,9 @@
       <string>uni0AED</string>
       <string>uni0AEE</string>
       <string>uni0AEF</string>
+      <string>caron.alt</string>
+      <string>minute</string>
+      <string>second</string>
     </array>
     <key>public.openTypeMeta</key>
     <dict>
