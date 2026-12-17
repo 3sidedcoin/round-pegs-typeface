@@ -146,6 +146,8 @@
     <string>J_circumflex.glif</string>
     <key>K</key>
     <string>K_.glif</string>
+    <key>K.ss14</key>
+    <string>K_.ss14.glif</string>
     <key>L</key>
     <string>L_.glif</string>
     <key>L.short</key>
@@ -896,6 +898,8 @@
     <string>uni0123.glif</string>
     <key>uni0136</key>
     <string>uni0136.glif</string>
+    <key>uni0136.ss14</key>
+    <string>uni0136.ss14.glif</string>
     <key>uni0137</key>
     <string>uni0137.glif</string>
     <key>uni013B</key>
@@ -944,6 +948,8 @@
     <string>uni01E_5.glif</string>
     <key>uni01E8</key>
     <string>uni01E_8.glif</string>
+    <key>uni01E8.ss14</key>
+    <string>uni01E_8.ss14.glif</string>
     <key>uni01E9</key>
     <string>uni01E_9.glif</string>
     <key>uni01EA</key>
@@ -1044,18 +1050,40 @@
     <string>uni0A_E_E_.glif</string>
     <key>uni0AEF</key>
     <string>uni0A_E_F_.glif</string>
+    <key>uni0E3F</key>
+    <string>uni0E_3F_.glif</string>
     <key>uni1E9E</key>
     <string>uni1E_9E_.glif</string>
     <key>uni1EBC</key>
     <string>uni1E_B_C_.glif</string>
     <key>uni1EBD</key>
     <string>uni1E_B_D_.glif</string>
+    <key>uni20A6</key>
+    <string>uni20A_6.glif</string>
+    <key>uni20A8</key>
+    <string>uni20A_8.glif</string>
     <key>uni20A9</key>
     <string>uni20A_9.glif</string>
     <key>uni20AA</key>
     <string>uni20A_A_.glif</string>
+    <key>uni20AB</key>
+    <string>uni20A_B_.glif</string>
+    <key>uni20AD</key>
+    <string>uni20A_D_.glif</string>
+    <key>uni20B2</key>
+    <string>uni20B_2.glif</string>
+    <key>uni20B5</key>
+    <string>uni20B_5.glif</string>
+    <key>uni20B8</key>
+    <string>uni20B_8.glif</string>
+    <key>uni20BA</key>
+    <string>uni20B_A_.glif</string>
+    <key>uni20BC</key>
+    <string>uni20B_C_.glif</string>
     <key>uni20BD</key>
     <string>uni20B_D_.glif</string>
+    <key>uni20BE</key>
+    <string>uni20B_E_.glif</string>
     <key>uni20BF</key>
     <string>uni20B_F_.glif</string>
     <key>uni2103</key>

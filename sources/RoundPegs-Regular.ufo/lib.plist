@@ -34,6 +34,7 @@
       <string>I</string>
       <string>J</string>
       <string>K</string>
+      <string>K.ss14</string>
       <string>L</string>
       <string>M</string>
       <string>N</string>
@@ -428,6 +429,7 @@
       <string>Idotaccent</string>
       <string>Jcircumflex</string>
       <string>uni0136</string>
+      <string>uni0136.ss14</string>
       <string>Lacute</string>
       <string>uni013B</string>
       <string>Lcaron</string>
@@ -464,6 +466,7 @@
       <string>uni01D3</string>
       <string>Gcaron</string>
       <string>uni01E8</string>
+      <string>uni01E8.ss14</string>
       <string>uni01EA</string>
       <string>uni01EE</string>
       <string>uni01F4</string>
@@ -575,6 +578,17 @@
       <string>uni20A9</string>
       <string>uni20BF</string>
       <string>uni2205</string>
+      <string>uni20A6</string>
+      <string>uni20A8</string>
+      <string>uni20AB</string>
+      <string>uni20AD</string>
+      <string>uni20B8</string>
+      <string>uni0E3F</string>
+      <string>uni20B2</string>
+      <string>uni20BE</string>
+      <string>uni20BC</string>
+      <string>uni20B5</string>
+      <string>uni20BA</string>
     </array>
     <key>public.openTypeMeta</key>
     <dict>
