@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.002
+- **Ligatures:** ff fi fl, on by default (`liga`), each one cell narrower than the plain pair; they keep the f's kerning (ff at gap 0, x-height letters and . , after an f)
+- ks as a discretionary ligature (`dlig`): the s one cell closer, the k's foot running straight into the s's bottom bar
+- 589 glyphs, 525 characters
+
 ## 2.001
 - **Currency signs:** ₽ ₪ ₩ ₦ ₨ ₫ ₭ ₲ ₵ ₸ ₺ ₼ ₾ ₿ ฿. They sit at cap height on the baseline. Where a stroke runs through a letter it pokes 1 cell above the caps, and for ₿ ฿ ₲ ₵ ₼ ₾ also 1 cell below the baseline. ₫ has its bar at descender depth
 - **Math:** ≤ ≥, with the same angle as < > and the bar at descender depth, and ∅ as a ring with a steep slash, 7 cells tall

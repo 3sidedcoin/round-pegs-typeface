@@ -3,7 +3,7 @@
 <!-- auto:pic-header -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/header-dark.png">
-  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 2.001: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
+  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 2.002: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
 </picture>
 <!-- /auto -->
 
@@ -15,7 +15,7 @@ since 2.000 lowercase letters have their own shapes.
 
 Designed by Tejas at [3 Sided Coin](https://3sided.co.in). Originally made for the game *Shade, Shade, Hide!!!*, then extended and released as a free, open typeface.
 
-**Version <!-- auto:version -->2.001<!-- /auto -->: <!-- auto:glyphs -->585<!-- /auto --> glyphs, <!-- auto:chars -->525<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
+**Version <!-- auto:version -->2.002<!-- /auto -->: <!-- auto:glyphs -->589<!-- /auto --> glyphs, <!-- auto:chars -->525<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
 
 <!-- auto:pic-demo -->
 <picture>
@@ -31,11 +31,11 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-changes -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/changes-dark.png">
-  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 2.000 to 2.001: the new glyphs (K (ss14); ≤; ≥; Ķ (ss14); Ǩ (ss14); ₪; ₽; ₩; ₿; ∅; ₦; ₨; ₫; ₭; ₸; ฿; ₲; ₾; ₼; ₵; ₺), drawn on a baseline with the new drawing in colour.">
+  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 2.000 to 2.002, drawn in colour: 25 new glyphs (K (ss14) f_f f_i f_l k_s ≤ ≥ Ķ (ss14) Ǩ (ss14) ₪ ₽ ₩ ₿ ∅ ₦ ₨ ₫ ₭ ₸ ฿ ₲ ₾ ₼ ₵ ₺).">
 </picture>
 <!-- /auto -->
 
-<!-- auto:new-count -->21<!-- /auto --> new and <!-- auto:redrawn-count -->0<!-- /auto --> redrawn glyphs since <!-- auto:since -->2.000<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
+<!-- auto:new-count -->25<!-- /auto --> new and <!-- auto:redrawn-count -->0<!-- /auto --> redrawn glyphs since <!-- auto:since -->2.000<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Features
 
@@ -44,7 +44,7 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-kerning -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/kerning-dark.png">
-  <img src="documentation/specimens/kerning-light.png" width="800" alt="Kerning off and on, side by side, for the pairs the font kerns: LV, LY, LT, ST, Ta, Yo, Fd, Ju, 7a, fo, ff, oj, rs, ťa, and the period and comma pairs F. F, J. J, P. P, T. T, V. V, Y. Y, f. f, r. r, 7. 7, .4 ,4 .7 ,7 .9 ,9 .f ,f. With kerning on, the second shape of each pair moves in (shown in colour): V, Y and T sit flush against the foot of L, the T's bar tucks over the S, lowercase meets T, Y, F, P, J and 7, o tucks under the hook of f and ff meets, j's hook tucks under the o, s tucks under the arm of r, a tucks under the wedge of ť, a period or comma tucks in after F, J, P, T, V, Y, f, r and 7, and 4, 7, 9 and f tuck in after a period or comma.">
+  <img src="documentation/specimens/kerning-light.png" width="800" alt="Kerning off and on, side by side, for the pairs the font kerns: LV, LY, LT, ST, Ta, Yo, Fd, Ju, 7a, fo, oj, rs, ťa, and the period and comma pairs F. F, J. J, P. P, T. T, V. V, Y. Y, f. f, r. r, 7. 7, .4 ,4 .7 ,7 .9 ,9 .f ,f. With kerning on, the second shape of each pair moves in (shown in colour): V, Y and T sit flush against the foot of L, the T's bar tucks over the S, lowercase meets T, Y, F, P, J and 7, o tucks under the hook of f and ff meets, j's hook tucks under the o, s tucks under the arm of r, a tucks under the wedge of ť, a period or comma tucks in after F, J, P, T, V, Y, f, r and 7, and 4, 7, 9 and f tuck in after a period or comma.">
 </picture>
 <!-- /auto -->
 
@@ -62,6 +62,8 @@ Lowercase follows the same grid. T, Y, F and P meet a following x-height letter 
 <!-- /auto -->
 
 **Contextual spacing** (on by default through `calt`): an I with a letter on both sides takes the slim 1-cell I (PIXEL, BIG, MILLION) while a standalone I and the I at the start or end of a word (I, INK, IN, IT'S) keep their bars; in LL, LLL and LLY every L except the last becomes a 3-cell short L, one cell from the next L; every O in a run of two or more Os (OO, BOOK, MOON) takes the narrow O; the L in LV, LT and LY also sits flush against its neighbour, a period or comma tucks in after F, J, P, T, V, Y and 7 (Y. Y, V. V, P. P, and the rest under Kerning), and the T's bar tucks over the S in ST, through `kern`. These rules apply to capitals only: next to lowercase, I keeps its bars, which tells it apart from l, and ll stays as drawn. Turn the `calt` rules off with `font-feature-settings: "calt" 0;`.
+
+**Ligatures:** ff, fi and fl join into single shapes by default (`liga`), each one cell narrower than the letters side by side, and keep the f's kerning. A ks ligature, with the k's foot running into the s, is optional through `dlig` (discretionary ligatures). In CSS: `font-variant-ligatures: discretionary-ligatures;`, or `font-feature-settings: "liga" 0;` to turn the f ligatures off.
 
 ### Tabular and proportional figures
 
@@ -114,7 +116,7 @@ Latin letters, Latin and Gujarati digits and the arrows share one grid, so a boa
 <!-- auto:pic-languages -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/languages-dark.png">
-  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 349 languages fully supported, and 16 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 2.001.">
+  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 349 languages fully supported, and 16 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 2.002.">
 </picture>
 <!-- /auto -->
 
@@ -134,7 +136,7 @@ Latin Core and Latin Kernel in full, and 93 of the 109 characters in Google Font
 <!-- auto:pic-charset -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/charset-dark.png">
-  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 2.001: every glyph with ink, 582 in all, grouped as letters (80), accented letters (213), figures (35), gujarati digits (10), punctuation (48), currency (22), maths (29), arrows (12), symbols (37), accents and marks (29), alternates (67). Glyphs added since 2.000 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 21 new, 0 redrawn.">
+  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 2.002: every glyph with ink, 586 in all, grouped as letters (80), accented letters (213), figures (35), gujarati digits (10), punctuation (48), currency (22), maths (29), arrows (12), symbols (37), accents and marks (29), alternates (71). Glyphs added since 2.000 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 25 new, 0 redrawn.">
 </picture>
 <!-- /auto -->
 
