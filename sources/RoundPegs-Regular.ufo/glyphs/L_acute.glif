@@ -2,7 +2,6 @@
 <glyph name="Lacute" format="2">
   <advance width="640"/>
   <unicode hex="0139"/>
-  <unicode hex="013A"/>
   <outline>
     <contour>
       <point x="128" y="192" type="line"/>

@@ -2,7 +2,6 @@
 <glyph name="Hbar" format="2">
   <advance width="640"/>
   <unicode hex="0126"/>
-  <unicode hex="0127"/>
   <outline>
     <contour>
       <point x="128" y="576" type="line"/>

@@ -3,18 +3,19 @@
 <!-- auto:pic-header -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/header-dark.png">
-  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 1.112: the name set large in the font's rounded pixel capitals, then the alphabet, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
+  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 2.000: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
 </picture>
 <!-- /auto -->
 
 **Round Pegs** is a free, open-source pixel typeface with rounded cells and concave
 fillets where cells join diagonally. It is drawn on a grid of whole and half cells
-(8 cells to the em, capitals 5 cells tall), so it stays crisp at 16px multiples. It is a
-capitals-only design: lowercase letters map to the same shapes.
+(8 cells to the em, capitals 5 cells tall, lowercase 3 cells with 5-cell ascenders and
+2-cell descenders), so it stays crisp at 16px multiples. Until 2.000 it was capitals-only;
+since 2.000 lowercase letters have their own shapes.
 
 Designed by Tejas at [3 Sided Coin](https://3sided.co.in). Originally made for the game *Shade, Shade, Hide!!!*, then extended and released as a free, open typeface.
 
-**Version <!-- auto:version -->1.112<!-- /auto -->: <!-- auto:glyphs -->417<!-- /auto --> glyphs, <!-- auto:chars -->507<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
+**Version <!-- auto:version -->2.000<!-- /auto -->: <!-- auto:glyphs -->564<!-- /auto --> glyphs, <!-- auto:chars -->507<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
 
 <!-- auto:pic-demo -->
 <picture>
@@ -30,11 +31,11 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-changes -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/changes-dark.png">
-  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 1.109 to 1.112: each redrawn glyph before and after (Δ ∆; Ľ ľ; ′; ″) and the new glyphs (ˇ (alt)), drawn on a baseline with the new drawing in colour.">
+  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 1.109 to 2.000, drawn in colour: 148 new glyphs (a b c d e f g h i j k l m n o p q r s t u v w x y z ı ȷ æ œ þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ ð ø ß ſ ǿ ǯ à á â ã ä å ç è é ê ë ì í î ï ñ ò ó ô õ ö ù ú û ü ý ÿ ā ă ą ć ĉ ċ č ď ē ĕ ė ę ě ĝ ğ ġ ģ ĥ ĩ ī ĭ į ĵ ķ ĺ ļ ľ ń ņ ň ō ŏ ő ŕ ŗ ř ś ŝ ş š ţ ť ũ ū ŭ ů ű ų ŵ ŷ ź ż ž ǎ ǐ ǒ ǔ ǧ ǩ ǫ ǵ ǹ ș ț ȟ ȧ ȩ ȯ ȳ ẁ ẃ ẅ ẽ ỳ ˇ (alt)) and 4 redrawn (Δ ∆ Ľ ′ ″).">
 </picture>
 <!-- /auto -->
 
-<!-- auto:new-count -->1<!-- /auto --> new and <!-- auto:redrawn-count -->4<!-- /auto --> redrawn glyphs since <!-- auto:since -->1.109<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
+<!-- auto:new-count -->148<!-- /auto --> new and <!-- auto:redrawn-count -->4<!-- /auto --> redrawn glyphs since <!-- auto:since -->1.109<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Features
 
@@ -43,7 +44,7 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-kerning -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/kerning-dark.png">
-  <img src="documentation/specimens/kerning-light.png" width="800" alt="Kerning off and on, side by side, for the pairs the font kerns: LV, LY, LT, ST, and the period and comma pairs F. F, J. J, P. P, T. T, V. V, Y. Y, 7. 7, .4 ,4 .7 ,7 .9 ,9. With kerning on, the second shape of each pair moves in (shown in colour): V, Y and T sit flush against the foot of L, the T's bar tucks over the S, a period or comma tucks in after F, J, P, T, V, Y and 7, and 4, 7 and 9 tuck in after a period or comma.">
+  <img src="documentation/specimens/kerning-light.png" width="800" alt="Kerning off and on, side by side, for the pairs the font kerns: LV, LY, LT, ST, Ta, Yo, Pe, fo, ff, and the period and comma pairs F. F, J. J, P. P, T. T, V. V, Y. Y, f. f, r. r, 7. 7, .4 ,4 .7 ,7 .9 ,9 .f ,f. With kerning on, the second shape of each pair moves in (shown in colour): V, Y and T sit flush against the foot of L, the T's bar tucks over the S, lowercase meets T, Y, F and P, o tucks under the hook of f and ff meets, a period or comma tucks in after F, J, P, T, V, Y, f, r and 7, and 4, 7, 9 and f tuck in after a period or comma.">
 </picture>
 <!-- /auto -->
 
@@ -80,7 +81,7 @@ Every glyph has a 1-cell gap on its right, so most pairs need no kerning. The `k
 </picture>
 <!-- /auto -->
 
-Combining accents attach to any capital through OpenType `mark`, and a second accent stacks on a dot above through `mkmk`, as Lithuanian needs.
+Combining accents attach to any letter through OpenType `mark`, and a second accent stacks on a dot above through `mkmk`, as Lithuanian needs.
 
 Stacked accents (Lithuanian Ė́, Ū́ and similar) rise to 1.25 em above the baseline, above the 1.0 em ascender; very tight line-heights may clip them. A few tall glyphs (∑ ∏ ∫ ℓ ↕ and the fractions) run 1 cell below the baseline to 6 above, so use a line-height of at least 1.4.
 
@@ -111,7 +112,7 @@ Latin letters, Latin and Gujarati digits and the arrows share one grid, so a boa
 <!-- auto:pic-languages -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/languages-dark.png">
-  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 349 languages fully supported, and 16 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 1.112.">
+  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 349 languages fully supported, and 16 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 2.000.">
 </picture>
 <!-- /auto -->
 
@@ -119,8 +120,8 @@ Latin letters, Latin and Gujarati digits and the arrows share one grid, so a boa
 
 Latin Core and Latin Kernel in full, and 76 of the 110 glyphs in Google Fonts' optional Latin Plus set.
 
-- **Latin:** the Google Fonts Latin Core and Latin Kernel sets in full, and all of Windows-1252. Accented capitals are composed from consistent marks, with combining marks positioned through OpenType `mark`. Fully supports <!-- auto:languages -->349<!-- /auto --> languages (shaperglot), including Finnish, Norwegian, Northern Sami and Lithuanian (with tone-mark stacking).
-- **Letters:** ẞ Æ Œ Ø Ł Ħ Þ Ð Ŋ Ŧ Ǥ Ʒ Ǯ and the rest of the European Latin range.
+- **Latin:** the Google Fonts Latin Core and Latin Kernel sets in full, and all of Windows-1252. Accented capitals and lowercase are composed from consistent marks, with combining marks positioned through OpenType `mark`. Fully supports <!-- auto:languages -->349<!-- /auto --> languages (shaperglot), including Finnish, Norwegian, Northern Sami and Lithuanian (with tone-mark stacking).
+- **Letters:** capitals and lowercase a–z with ı and ȷ, ẞ Æ Œ Ø Ł Ħ Þ Ð Ŋ Ŧ Ǥ Ʒ Ǯ and the rest of the European Latin range. Every lowercase letter has its own shape, including ß æ œ ø ð þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ ſ.
 - **Numbers:** lining, tabular figures, fractions ¼ ½ ¾ ⅓ ⅔, superscripts ⁰–⁹ and subscripts ₀–₉, and Gujarati digits ૦–૯ (U+0AE6–U+0AEF) on the same tabular width.
 - **Math and science:** + − × ÷ = ≠ ≈ ± ∫ ∞ ∂ ∏ ∑ √ ∆ π Ω ℓ ℮ ℃ ℉ № ⟨ ⟩, with the degree sign, primes ′ ″ and the fraction slash ⁄.
 - **Arrows and shapes:** ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙, ■ □ ▲ ▼ ▶ ◀ ◆ ◇ ◊ ▪ Ⓓ ♥ ❤ and ✓.
@@ -131,7 +132,7 @@ Latin Core and Latin Kernel in full, and 76 of the 110 glyphs in Google Fonts' o
 <!-- auto:pic-charset -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/charset-dark.png">
-  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 1.112: every glyph with ink, 414 in all, grouped as letters (39), accented letters (107), figures (35), gujarati digits (10), punctuation (48), currency (7), maths (26), arrows (12), symbols (37), accents and marks (29), alternates (64). Glyphs added since 1.109 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 1 new, 4 redrawn.">
+  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 2.000: every glyph with ink, 561 in all, grouped as letters (80), accented letters (213), figures (35), gujarati digits (10), punctuation (48), currency (7), maths (26), arrows (12), symbols (37), accents and marks (29), alternates (64). Glyphs added since 1.109 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 148 new, 4 redrawn.">
 </picture>
 <!-- /auto -->
 
@@ -174,7 +175,11 @@ Every image in this README is rendered from `fonts/ttf/RoundPegs-Regular.ttf` by
 pip install -r scripts/requirements.txt && python3 scripts/make-specimens.py
 ```
 
-It rewrites `documentation/specimens/` (light and dark images, `specimen-sheet.png` and `release-notes.md` for the release) and the generated blocks in this README.
+It rewrites the light and dark images in `documentation/specimens/` and the generated blocks in this README. The image links are relative paths, so they work on `main`, in forks and at any tag.
+
+### Releases
+
+Release notes are written by GitHub from the merged pull requests (the categories are set in [`.github/release.yml`](.github/release.yml)): when drafting a release, press **Generate release notes**. This README carries the pictures, and [CHANGELOG.md](CHANGELOG.md) the details of each version.
 
 ## Contributing
 

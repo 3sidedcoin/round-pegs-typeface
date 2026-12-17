@@ -2,7 +2,6 @@
 <glyph name="Zcaron" format="2">
   <advance width="768"/>
   <unicode hex="017D"/>
-  <unicode hex="017E"/>
   <outline>
     <contour>
       <point x="640" y="544" type="line" smooth="yes"/>

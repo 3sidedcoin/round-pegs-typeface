@@ -2,7 +2,6 @@
 <glyph name="Rcaron" format="2">
   <advance width="640"/>
   <unicode hex="0158"/>
-  <unicode hex="0159"/>
   <outline>
     <contour>
       <point x="512" y="416" type="line" smooth="yes"/>

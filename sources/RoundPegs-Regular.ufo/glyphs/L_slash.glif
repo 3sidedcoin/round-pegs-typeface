@@ -2,7 +2,6 @@
 <glyph name="Lslash" format="2">
   <advance width="640"/>
   <unicode hex="0141"/>
-  <unicode hex="0142"/>
   <outline>
     <contour>
       <point x="256" y="416" type="line" smooth="yes"/>

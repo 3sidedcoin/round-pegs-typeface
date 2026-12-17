@@ -2,7 +2,6 @@
 <glyph name="Nacute" format="2">
   <advance width="768"/>
   <unicode hex="0143"/>
-  <unicode hex="0144"/>
   <outline>
     <contour>
       <point x="128" y="576" type="line"/>

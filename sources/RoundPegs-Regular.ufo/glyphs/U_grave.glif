@@ -2,7 +2,6 @@
 <glyph name="Ugrave" format="2">
   <advance width="768"/>
   <unicode hex="00D9"/>
-  <unicode hex="00F9"/>
   <outline>
     <contour>
       <point x="128" y="192" type="line"/>

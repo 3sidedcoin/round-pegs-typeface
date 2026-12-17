@@ -2,7 +2,6 @@
 <glyph name="E" format="2">
   <advance width="640"/>
   <unicode hex="0045"/>
-  <unicode hex="0065"/>
   <outline>
     <contour>
       <point x="512" y="544" type="line" smooth="yes"/>

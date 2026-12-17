@@ -2,7 +2,6 @@
 <glyph name="Cdotaccent" format="2">
   <advance width="640"/>
   <unicode hex="010A"/>
-  <unicode hex="010B"/>
   <outline>
     <contour>
       <point x="512" y="544" type="line" smooth="yes"/>

@@ -2,7 +2,6 @@
 <glyph name="Uacute" format="2">
   <advance width="768"/>
   <unicode hex="00DA"/>
-  <unicode hex="00FA"/>
   <outline>
     <contour>
       <point x="128" y="192" type="line"/>

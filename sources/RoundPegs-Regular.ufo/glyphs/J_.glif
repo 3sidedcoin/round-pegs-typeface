@@ -2,8 +2,6 @@
 <glyph name="J" format="2">
   <advance width="640"/>
   <unicode hex="004A"/>
-  <unicode hex="006A"/>
-  <unicode hex="0237"/>
   <outline>
     <contour>
       <point x="512" y="544" type="line" smooth="yes"/>

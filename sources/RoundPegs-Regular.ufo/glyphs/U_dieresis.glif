@@ -2,7 +2,6 @@
 <glyph name="Udieresis" format="2">
   <advance width="768"/>
   <unicode hex="00DC"/>
-  <unicode hex="00FC"/>
   <outline>
     <contour>
       <point x="128" y="192" type="line"/>

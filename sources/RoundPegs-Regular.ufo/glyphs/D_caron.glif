@@ -2,7 +2,6 @@
 <glyph name="Dcaron" format="2">
   <advance width="640"/>
   <unicode hex="010E"/>
-  <unicode hex="010F"/>
   <outline>
     <contour>
       <point x="384" y="576" type="line"/>

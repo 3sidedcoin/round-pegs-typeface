@@ -2,7 +2,6 @@
 <glyph name="Egrave" format="2">
   <advance width="640"/>
   <unicode hex="00C8"/>
-  <unicode hex="00E8"/>
   <outline>
     <contour>
       <point x="512" y="544" type="line" smooth="yes"/>

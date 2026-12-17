@@ -2,7 +2,6 @@
 <glyph name="Wcircumflex" format="2">
   <advance width="768"/>
   <unicode hex="0174"/>
-  <unicode hex="0175"/>
   <outline>
     <contour>
       <point x="256" y="191" type="curve" smooth="yes"/>

@@ -4,6 +4,8 @@
 
 `import_svg.py` imports newly drawn SVGs from `../svg` into the UFO (one SVG unit = 32 font units, 1-cell right sidebearing).
 
+`add_lowercase.py` adds the lowercase from `../svg/lowercase` (2.000): a–z, ı and ȷ, the accented lowercase as letter + mark, and the lowercase `ccmp`, `mark`, `mkmk` and `kern` rules in `features.fea` (between marker comments, so a rerun replaces them). Rules in `documentation/DESIGN.md`.
+
 The scripts here are history, kept for transparency, not part of the normal build:
 
 - `build.py` imports the glyph SVGs in `../svg` into a copy of the earlier game-version OTF of this typeface. That file is **not** in this repository; set `ROUND_PEGS_BASE_OTF` to a copy if you have one.

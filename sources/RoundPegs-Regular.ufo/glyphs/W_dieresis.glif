@@ -2,7 +2,6 @@
 <glyph name="Wdieresis" format="2">
   <advance width="768"/>
   <unicode hex="1E84"/>
-  <unicode hex="1E85"/>
   <outline>
     <contour>
       <point x="256" y="191" type="curve" smooth="yes"/>

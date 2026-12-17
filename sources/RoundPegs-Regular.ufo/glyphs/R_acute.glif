@@ -2,7 +2,6 @@
 <glyph name="Racute" format="2">
   <advance width="640"/>
   <unicode hex="0154"/>
-  <unicode hex="0155"/>
   <outline>
     <contour>
       <point x="512" y="416" type="line" smooth="yes"/>

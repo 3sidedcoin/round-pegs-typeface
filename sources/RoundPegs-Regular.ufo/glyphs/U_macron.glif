@@ -2,7 +2,6 @@
 <glyph name="Umacron" format="2">
   <advance width="768"/>
   <unicode hex="016A"/>
-  <unicode hex="016B"/>
   <outline>
     <contour>
       <point x="128" y="192" type="line"/>

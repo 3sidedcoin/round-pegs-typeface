@@ -2,7 +2,6 @@
 <glyph name="Otilde" format="2">
   <advance width="768"/>
   <unicode hex="00D5"/>
-  <unicode hex="00F5"/>
   <outline>
     <contour>
       <point x="512" y="576" type="line"/>

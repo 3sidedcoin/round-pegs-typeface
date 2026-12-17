@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.000
+- **Lowercase.** a–z now have their own shapes, drawn on a 3-cell x-height with 5-cell ascenders and 2-cell descenders. Until now lowercase letters mapped to the capitals, so text typed in lowercase changes appearance with this version; that is why it is 2.000. Use caps lock or `text-transform: uppercase` for the old look, or keep 1.111
+- Added ı (U+0131) and ȷ (U+0237), and 101 accented lowercase letters (à–ỳ) built from the new letters and the existing marks. Combining marks attach to lowercase through `mark` and `mkmk`, and i and j drop their dot under a mark above (`ccmp`)
+- Drawn extras: ß æ œ ø ð þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ ſ, plus ǯ and ǿ built from them. No lowercase letter uses a capital shape any more
+- ď ľ ť take the slanted wedge beside the ascender, like Ľ (1.112), and the following x-height letter tucks under it
+- Kerning for lowercase: T, Y, F and P meet the following lowercase and d at gap 0 (except Py), and so do J and 7; f moves in before x-height letters and ff meets; j's hook tucks under the letter before it; rs moves in 1 cell; a period tucks under the r's arm and a comma meets it; a period or comma before f moves in 1 cell, as before 4, and after f moves in 2 cells, as after r. Capital kerning and the `calt` rules are unchanged
+- The x-height in the font's metrics is now 3 cells (384 units)
+- The stylistic sets no longer change lowercase letters
+- Release notes now come from GitHub's generated notes (`.github/release.yml`); the specimen script no longer writes `release-notes.md` or `specimen-sheet.png`
+- 564 glyphs, 507 characters
+
 ## 1.112
 - Ľ (U+013D) now carries a small slanted wedge beside the stem instead of a caron above it, the form Slovak readers expect. The wedge is its own glyph (`caron.alt`, drawn as two diagonal cells), so it is not mistaken for an apostrophe. Ľ keeps its width and is no longer kerned against T, V and Y, where the wedge would touch
 - Prime ′ (U+2032) and double prime ″ (U+2033) use the same slanted wedge, so 5′ 11″ is now told apart from the straight quotes in 5' 11"
