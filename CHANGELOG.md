@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.003
+- Kerning: ’ and ' after an x-height letter move in 1 cell, so the apostrophe steps up from the letter's top corner (don’t, isn’t), and an x-height letter after them moves in 1 cell too (o’clock, we’re). Accented letters keep the gap, where the mark would touch
+- 589 glyphs, 525 characters
+
 ## 2.002
 - **Ligatures:** ff fi fl, on by default (`liga`), each one cell narrower than the plain pair; they keep the f's kerning (ff at gap 0, x-height letters and . , after an f)
 - ks as a discretionary ligature (`dlig`): the s one cell closer, the k's foot running straight into the s's bottom bar

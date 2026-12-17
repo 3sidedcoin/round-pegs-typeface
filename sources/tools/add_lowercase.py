@@ -372,6 +372,8 @@ def features():
     L.append("    pos seven @LC_X -128;  # 7am, 7pm: x-height letters sit under the 7's bar")
     L.append("    pos [dcaron lcaron tcaron] [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] -128;  # the letter tucks under the wedge of ď ľ ť")
     L.append("    pos [dcaron lcaron tcaron] [period comma] -256;  # as after r and f")
+    L.append("    pos [a c e g m n o p q r s u v w x y z dotlessi ae oe oslash eng uni0292 uni01E5 k_s] [quoteright quotesingle] -128;  # don’t: the apostrophe steps up from the x-height corner (tejas, 2026-12-17); accented letters keep the gap, their marks would touch")
+    L.append("    pos [quoteright quotesingle] [a c e g m n o p q r s u v w x y z dotlessi ae oe oslash eng uni0292 uni01E5 k_s] -128;  # o’clock, we’re: the next x-height letter moves 1 cell in under the apostrophe (tejas, 2026-12-17)")
     L.append("  } lc_kern;")
     L.append("} kern;")
     L.append(END)
