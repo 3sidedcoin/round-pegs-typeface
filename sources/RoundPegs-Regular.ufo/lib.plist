@@ -239,6 +239,8 @@
       <string>divide</string>
       <string>less</string>
       <string>greater</string>
+      <string>lessequal</string>
+      <string>greaterequal</string>
       <string>periodcentered</string>
       <string>bullet</string>
       <string>trademark</string>
