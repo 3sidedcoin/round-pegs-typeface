@@ -9,7 +9,7 @@
 - The x-height in the font's metrics is now 3 cells (384 units)
 - The stylistic sets no longer change lowercase letters
 - Release notes now come from GitHub's generated notes (`.github/release.yml`); the specimen script no longer writes `release-notes.md` or `specimen-sheet.png`
-- 563 glyphs, 507 characters
+- 564 glyphs, 507 characters
 
 ## 1.112
 - Ľ (U+013D) now carries a small slanted wedge beside the stem instead of a caron above it, the form Slovak readers expect. The wedge is its own glyph (`caron.alt`, drawn as two diagonal cells), so it is not mistaken for an apostrophe. Ľ keeps its width and is no longer kerned against T, V and Y, where the wedge would touch

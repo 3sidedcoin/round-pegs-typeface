@@ -15,7 +15,7 @@ since 2.000 lowercase letters have their own shapes.
 
 Designed by Tejas at [3 Sided Coin](https://3sided.co.in). Originally made for the game *Shade, Shade, Hide!!!*, then extended and released as a free, open typeface.
 
-**Version <!-- auto:version -->2.000<!-- /auto -->: <!-- auto:glyphs -->545<!-- /auto --> glyphs, <!-- auto:chars -->507<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
+**Version <!-- auto:version -->2.000<!-- /auto -->: <!-- auto:glyphs -->564<!-- /auto --> glyphs, <!-- auto:chars -->507<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
 
 <!-- auto:pic-demo -->
 <picture>
@@ -31,11 +31,11 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-changes -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/changes-dark.png">
-  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 1.109 to 2.000, drawn in colour: 129 new glyphs (a b c d e f g h i j k l m n o p q r s t u v w x y z ı ȷ à á â ã ä å ç è é ê ë ì í î ï ñ ò ó ô õ ö ù ú û ü ý ÿ ā ă ą ć ĉ ċ č ď ē ĕ ė ę ě ĝ ğ ġ ģ ĥ ĩ ī ĭ į ĵ ķ ĺ ļ ľ ń ņ ň ō ŏ ő ŕ ŗ ř ś ŝ ş š ţ ť ũ ū ŭ ů ű ų ŵ ŷ ź ż ž ǎ ǐ ǒ ǔ ǧ ǩ ǫ ǵ ǹ ș ț ȟ ȧ ȩ ȯ ȳ ẁ ẃ ẅ ẽ ỳ) and 1 redrawn (Δ ∆).">
+  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 1.109 to 2.000, drawn in colour: 148 new glyphs (a b c d e f g h i j k l m n o p q r s t u v w x y z ı ȷ æ œ þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ ð ø ß ſ ǿ ǯ à á â ã ä å ç è é ê ë ì í î ï ñ ò ó ô õ ö ù ú û ü ý ÿ ā ă ą ć ĉ ċ č ď ē ĕ ė ę ě ĝ ğ ġ ģ ĥ ĩ ī ĭ į ĵ ķ ĺ ļ ľ ń ņ ň ō ŏ ő ŕ ŗ ř ś ŝ ş š ţ ť ũ ū ŭ ů ű ų ŵ ŷ ź ż ž ǎ ǐ ǒ ǔ ǧ ǩ ǫ ǵ ǹ ș ț ȟ ȧ ȩ ȯ ȳ ẁ ẃ ẅ ẽ ỳ ˇ (alt)) and 4 redrawn (Δ ∆ Ľ ′ ″).">
 </picture>
 <!-- /auto -->
 
-<!-- auto:new-count -->129<!-- /auto --> new and <!-- auto:redrawn-count -->1<!-- /auto --> redrawn glyphs since <!-- auto:since -->1.109<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
+<!-- auto:new-count -->148<!-- /auto --> new and <!-- auto:redrawn-count -->4<!-- /auto --> redrawn glyphs since <!-- auto:since -->1.109<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Features
 
@@ -44,7 +44,7 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-kerning -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/kerning-dark.png">
-  <img src="documentation/specimens/kerning-light.png" width="800" alt="Kerning off and on, side by side, for the pairs the font kerns: LV, LY, LT, ST, Ta, Yo, Pe, fo, ff, and the period and comma pairs F. F, J. J, P. P, T. T, V. V, Y. Y, r. r, 7. 7, .4 ,4 .7 ,7 .9 ,9 .f ,f. With kerning on, the second shape of each pair moves in (shown in colour): V, Y and T sit flush against the foot of L, the T's bar tucks over the S, lowercase meets T, Y, F and P, o tucks under the hook of f and ff meets, a period or comma tucks in after F, J, P, T, V, Y, r and 7, and 4, 7, 9 and f tuck in after a period or comma.">
+  <img src="documentation/specimens/kerning-light.png" width="800" alt="Kerning off and on, side by side, for the pairs the font kerns: LV, LY, LT, ST, Ta, Yo, Pe, fo, ff, and the period and comma pairs F. F, J. J, P. P, T. T, V. V, Y. Y, f. f, r. r, 7. 7, .4 ,4 .7 ,7 .9 ,9 .f ,f. With kerning on, the second shape of each pair moves in (shown in colour): V, Y and T sit flush against the foot of L, the T's bar tucks over the S, lowercase meets T, Y, F and P, o tucks under the hook of f and ff meets, a period or comma tucks in after F, J, P, T, V, Y, f, r and 7, and 4, 7, 9 and f tuck in after a period or comma.">
 </picture>
 <!-- /auto -->
 
@@ -121,7 +121,7 @@ Latin letters, Latin and Gujarati digits and the arrows share one grid, so a boa
 Latin Core and Latin Kernel in full, and 76 of the 110 glyphs in Google Fonts' optional Latin Plus set.
 
 - **Latin:** the Google Fonts Latin Core and Latin Kernel sets in full, and all of Windows-1252. Accented capitals and lowercase are composed from consistent marks, with combining marks positioned through OpenType `mark`. Fully supports <!-- auto:languages -->349<!-- /auto --> languages (shaperglot), including Finnish, Norwegian, Northern Sami and Lithuanian (with tone-mark stacking).
-- **Letters:** capitals and lowercase a–z with ı and ȷ, ẞ Æ Œ Ø Ł Ħ Þ Ð Ŋ Ŧ Ǥ Ʒ Ǯ and the rest of the European Latin range. A few lowercase letters (ß æ œ ø ð þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ) still use the capital shapes until they are drawn.
+- **Letters:** capitals and lowercase a–z with ı and ȷ, ẞ Æ Œ Ø Ł Ħ Þ Ð Ŋ Ŧ Ǥ Ʒ Ǯ and the rest of the European Latin range. Every lowercase letter has its own shape, including ß æ œ ø ð þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ ſ.
 - **Numbers:** lining, tabular figures, fractions ¼ ½ ¾ ⅓ ⅔, superscripts ⁰–⁹ and subscripts ₀–₉, and Gujarati digits ૦–૯ (U+0AE6–U+0AEF) on the same tabular width.
 - **Math and science:** + − × ÷ = ≠ ≈ ± ∫ ∞ ∂ ∏ ∑ √ ∆ π Ω ℓ ℮ ℃ ℉ № ⟨ ⟩, with the degree sign, primes ′ ″ and the fraction slash ⁄.
 - **Arrows and shapes:** ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙, ■ □ ▲ ▼ ▶ ◀ ◆ ◇ ◊ ▪ Ⓓ ♥ ❤ and ✓.
@@ -132,7 +132,7 @@ Latin Core and Latin Kernel in full, and 76 of the 110 glyphs in Google Fonts' o
 <!-- auto:pic-charset -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/charset-dark.png">
-  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 2.000: every glyph with ink, 542 in all, grouped as letters (67), accented letters (208), figures (35), gujarati digits (10), punctuation (48), currency (7), maths (26), arrows (12), symbols (37), accents and marks (29), alternates (63). Glyphs added since 1.109 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 129 new, 1 redrawn.">
+  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 2.000: every glyph with ink, 561 in all, grouped as letters (80), accented letters (213), figures (35), gujarati digits (10), punctuation (48), currency (7), maths (26), arrows (12), symbols (37), accents and marks (29), alternates (64). Glyphs added since 1.109 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 148 new, 4 redrawn.">
 </picture>
 <!-- /auto -->
 
