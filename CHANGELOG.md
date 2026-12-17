@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.001
+- **Currency signs:** ₽ ₪ ₩ ₦ ₨ ₫ ₭ ₲ ₵ ₸ ₺ ₼ ₾ ₿ ฿. They sit at cap height on the baseline. Where a stroke runs through a letter it pokes 1 cell above the caps, and for ₿ ฿ ₲ ₵ ₼ ₾ also 1 cell below the baseline. ₫ has its bar at descender depth
+- **Math:** ≤ ≥, with the same angle as < > and the bar at descender depth, and ∅ as a ring with a steep slash, 7 cells tall
+- `ss14` alternate K (with Ķ Ǩ), taken from the core of the ₭
+- Google Fonts Latin Plus: 93 of 109 characters
+- 585 glyphs, 525 characters
+
 ## 2.000
 - **Lowercase.** a–z now have their own shapes, drawn on a 3-cell x-height with 5-cell ascenders and 2-cell descenders. Until now lowercase letters mapped to the capitals, so text typed in lowercase changes appearance with this version; that is why it is 2.000. Use caps lock or `text-transform: uppercase` for the old look, or keep 1.111
 - Added ı (U+0131) and ȷ (U+0237), and 101 accented lowercase letters (à–ỳ) built from the new letters and the existing marks. Combining marks attach to lowercase through `mark` and `mkmk`, and i and j drop their dot under a mark above (`ccmp`)
