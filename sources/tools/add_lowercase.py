@@ -295,6 +295,7 @@ def features():
     lc_s, _ = fam("s")  # rs: 1 cell in (tejas, 2026-12-16)
     lc_bj, _ = fam("bdeoprsuvw")  # letters whose bottom-left leaves room for j's hook (2026-12-16)
     lc_bj = "[" + " ".join(n for n in lc_bj[1:-1].split() if "ogonek" not in n) + "]"  # an ogonek would touch the hook
+    lc_bj = lc_bj[:-1] + " k_s]"  # the ks ligature ends in an s
     lc_x_p, _ = fam(XH_LETTERS.replace("y", ""))  # Py keeps the 1-cell gap (tejas, 2026-12-15)
     L = [BEGIN, "# Lowercase (2.000): see documentation/DESIGN.md", ""]
     L.append("# i and j drop their dot under a combining mark above")
@@ -359,13 +360,13 @@ def features():
     L.append("    pos [Y Yacute Ycircumflex Ydieresis uni0232 Ygrave] @LC_X -128;   # Y before x-height letters: gap 0 (not the ss06 narrow Y: its arm reaches the x-height and would touch)")
     L.append("    pos @K_F @LC_X -128;   # F and P before x-height letters: gap 0")
     L.append("    pos @K_P @LC_X_P -128; # ... except y after P, which keeps the 1-cell gap")
-    L.append("    pos f @LC_FO -128;     # x-height letters tuck under the f's hook, 1 cell from the crossbar")
+    L.append("    pos [f f_f] @LC_FO -128;  # x-height letters tuck under the f's hook, 1 cell from the crossbar")
     L.append("    pos @LC_BJ j -128;     # j's hook tucks under the letter before it, 1 cell clear")
     L.append("    pos r @LC_S -128;      # rs: the s sits under the r's arm, 2 cells clear (ro ra re rd stay: closer looks cramped)")
-    L.append("    pos f f -128;          # ff: gap 0")
+    L.append("    pos [f f_f] [f f_f f_i f_l] -128;  # ff: gap 0, also around the f ligatures")
     L.append("    pos r [period comma] -256;  # the period tucks under the r's arm; the comma meets it")
-    L.append("    pos [period comma] f -128;  # as before 4: the mark's right edge meets the f")
-    L.append("    pos f [period comma] -256;  # the period tucks under the f's hook, like r.")
+    L.append("    pos [period comma] [f f_f f_i f_l] -128;  # as before 4: the mark's right edge meets the f")
+    L.append("    pos [f f_f] [period comma] -256;  # the period tucks under the f's hook, like r.")
     L.append("    pos @K_J @LC_X -128;   # J before x-height letters: gap 0, like T (the top bar overhangs)")
     L.append("    pos [@K_F @K_P Y Yacute Ycircumflex Ydieresis uni0232 Ygrave] [d dcaron] -128;  # F, P and Y before d, as T")
     L.append("    pos seven @LC_X -128;  # 7am, 7pm: x-height letters sit under the 7's bar")

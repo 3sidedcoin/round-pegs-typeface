@@ -536,6 +536,12 @@
     <string>exclamdown.glif</string>
     <key>f</key>
     <string>f.glif</string>
+    <key>f_f</key>
+    <string>f_f.glif</string>
+    <key>f_i</key>
+    <string>f_i.glif</string>
+    <key>f_l</key>
+    <string>f_l.glif</string>
     <key>filledbox</key>
     <string>filledbox.glif</string>
     <key>five</key>
@@ -626,6 +632,8 @@
     <string>jcircumflex.glif</string>
     <key>k</key>
     <string>k.glif</string>
+    <key>k_s</key>
+    <string>k_s.glif</string>
     <key>l</key>
     <string>l.glif</string>
     <key>lacute</key>
