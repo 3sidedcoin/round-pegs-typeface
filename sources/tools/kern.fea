@@ -11,7 +11,7 @@
 @K_I = [I Igrave Iacute Icircumflex Idieresis Itilde Imacron Ibreve Iogonek Idotaccent uni01CF];
 @K_J = [J Jcircumflex];
 @K_K = [K uni0136 uni01E8];
-@K_L = [L Lacute uni013B Lcaron];
+@K_L = [L Lacute uni013B];  # not Lcaron: its wedge would touch T, V and Y
 @K_M = [M];
 @K_N = [N Ntilde Nacute uni0145 Ncaron uni01F8];
 @K_O = [O Ograve Oacute Ocircumflex Otilde Odieresis Omacron Obreve Ohungarumlaut uni01D1 uni01EA uni022E];
