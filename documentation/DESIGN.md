@@ -30,15 +30,15 @@ Added in 2.000. The drawings are in `sources/svg/lowercase/` (one SVG per letter
 - One form per letter, no lowercase alternates; the stylistic sets change capitals only.
 - i has a dot; ı (U+0131) and ȷ (U+0237) are the same drawings without it, and i and j drop their dot under a combining mark above (`ccmp`).
 - Accented lowercase are a component of the letter plus the capital's mark. A mark above keeps the gap it has on the capital, so it sits 2 cells lower on x-height letters, 1 lower on the a and in the same place on ascenders. A mark below keeps its place, an ogonek stays at the right edge, and ģ takes a turned comma above. Where a mark is wider than the letter (í), the glyph widens to fit.
-- ß æ œ ø ð þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ (and ǯ ǿ) still map to the capital shapes until they are drawn. ď ľ ť carry a plain caron, not the apostrophe form.
+- ß æ œ ø ð þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ ſ have their own drawings (ǯ and ǿ are built from ʒ and ø); no lowercase letter uses a capital shape. ß has a descending stem, ǥ a 2-cell bar through the bowl, þ a full-height stem, đ a bar across the d's stem and ð a crossed ascender over a small bowl. ď ľ ť carry a plain caron, not the apostrophe form.
 - Spacing is the same grid: a 1-cell gap after every letter. The `calt` rules (slim I, short L, narrow O) stay capitals-only; next to lowercase, I keeps its bars, which tells it apart from l.
 - Kerning (gap 0 = the bodies meet, a 1-cell move):
-  - T before x-height letters and d, and Y, F and P before x-height letters: gap 0, except y after P, which keeps the 1-cell gap, and the `ss06` narrow Y, whose right arm reaches the x-height and would touch. Accented letters whose mark would touch the arm (ã ñ õ ÿ ĉ č ĕ ğ ŏ ő ř ũ ŭ ű ŷ ȳ ẽ) keep the 1-cell gap.
+  - T, Y, F and P before x-height letters and d, and J and 7 before x-height letters: gap 0 (æ œ ø ŋ ʒ ǥ count as x-height letters; the tall extras ð đ ħ þ ł ŀ are not kerned), except y after P, which keeps the 1-cell gap, and the `ss06` narrow Y, whose right arm reaches the x-height and would touch. Accented letters whose mark would touch the arm (ã ñ õ ÿ ĉ č ĕ ğ ŏ ő ř ũ ŭ ű ŷ ȳ ẽ) keep the 1-cell gap.
   - V and W keep the 1-cell gap; so do lv and ly, and L before lowercase.
   - f before any x-height letter moves in 1 cell (the letter tucks under the f's hook, 1 cell from the crossbar); ff meets at gap 0.
   - j after b d e o p r s u v w moves in 1 cell: its hook tucks under the letter and stays 1 cell clear (not after a letter with an ogonek).
   - Not kerned: letters before t (the crossbar crowds a round letter's shoulder), and l before lowercase (its diagonal foot would meet the next letter's corner).
   - rs moves in 1 cell (the s sits under the r's arm); ro ra re rd stay at the normal gap, because closer looks cramped.
   - r before a period moves in 2 cells, so the period tucks under the arm; the comma moves in 2 cells too and meets the arm.
-  - A period or comma before f moves in 1 cell, as before 4.
+  - A period or comma before f moves in 1 cell, as before 4. After f, both move in 2 cells, as after r: the period tucks under the hook.
   - y. v. w. k. are not kerned.
