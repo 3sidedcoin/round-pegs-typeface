@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2.003
-- Kerning: ’ and ' after an x-height letter move in 1 cell, so the apostrophe steps up from the letter's top corner (don’t, isn’t), and an x-height letter after them moves in 1 cell too (o’clock, we’re). After v w x y the apostrophe keeps its gap, as their arms would crowd it, and accented letters keep the gap too, where the mark would touch
+- Kerning: ’ and ' move in 1 cell after an x-height letter whose top-right cell is empty (don’t, isn’t), and an x-height letter whose top-left cell is empty moves in 1 cell after them (o’clock, we’re). Letters with a filled corner there, such as u v w y, keep the gap so nothing crowds the apostrophe; accented letters keep it too, where the mark would touch
 - 589 glyphs, 525 characters
 
 ## 2.002
