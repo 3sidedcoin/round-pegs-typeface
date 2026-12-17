@@ -261,7 +261,7 @@ def make_header(font, stats):
     save("header", c.images(), alt)
 
 
-LETTER_PAIRS = ["LV", "LY", "LT", "ST", "Ta", "Yo", "Pe", "fo", "ff"]
+LETTER_PAIRS = ["LV", "LY", "LT", "ST", "Ta", "Yo", "Fd", "Ju", "7a", "fo", "ff", "oj", "rs", "ťa"]
 PUNCT = ".,"
 
 
@@ -312,8 +312,9 @@ def make_kerning(font):
     after = list(dict.fromkeys(p[1] for p in punct if p[0] in PUNCT))
     alt = ("Kerning off and on, side by side, for the pairs the font kerns: " + ", ".join(letters) + ", and the period "
            "and comma pairs " + " ".join(punct) + ". With kerning on, the second shape of each pair moves in (shown in colour): "
-           "V, Y and T sit flush against the foot of L, the T's bar tucks over the S, lowercase meets T, Y, F and P, "
-           "o tucks under the hook of f and ff meets, a period or comma tucks in after "
+           "V, Y and T sit flush against the foot of L, the T's bar tucks over the S, lowercase meets T, Y, F, P, J and 7, "
+           "o tucks under the hook of f and ff meets, j's hook tucks under the o, s tucks under the arm of r, "
+           "a tucks under the wedge of ť, a period or comma tucks in after "
            + join_and(before) + ", and " + join_and(after) + " tuck in after a period or comma.")
     save("kerning", c.images(), alt)
     return letters + punct
@@ -393,6 +394,11 @@ STACKS = ["E\u0307\u0301", "U\u0304\u0301", "I\u0307\u0301", "Q\u0307\u0301", "M
           "W\u0307\u0304", "K\u0307\u030C", "Z\u0307\u0302"]
 
 
+# lowercase: i and j drop their dot under a combining accent (also past an ogonek, Lithuanian), and the
+# letters whose caron becomes a slanted wedge beside the ascender (shown whole, in ink)
+LOWER_MARKS = ["j\u0301", "i\u030B", "j\u0303", "i\u0328\u0300", "i\u0328\u0301", "\u010f", "\u013e", "\u0165", "\u013d"]
+
+
 def stacked(font, s):
     """True when the last mark sits raised on top of another accent, placed by mark or mkmk."""
     run = font.shape(s)
@@ -422,8 +428,12 @@ def make_marks(font):
     stacks = [s for s in STACKS if font.has(s) and stacked(font, s)][:9]
     if not singles or not stacks:
         raise SystemExit("marks: nothing to show")
+    lower = [s for s in LOWER_MARKS if font.has(s)]
     for title, items, extra in (("single marks: a capital + a combining accent, placed by mark", singles, 0),
-                                ("stacked marks: Lithuanian tone marks, and accents on a dot above (mkmk)", stacks, 1)):
+                                ("stacked marks: Lithuanian tone marks, and accents on a dot above (mkmk)", stacks, 1),
+                                ("lowercase: i and j lose their dot under an accent (ccmp), and the wedge caron", lower, 0)):
+        if not items:
+            continue
         c.y += px(640, LABEL)
         c.label(MARGIN, c.y, title)
         c.y += 3 * 12 + px(1280 if extra else 1024, size)
@@ -437,7 +447,8 @@ def make_marks(font):
                                     for s in items)
     alt = ("Mark positioning. First row: capitals with a single combining accent placed by the font's mark feature (" +
            names(singles) + "). Second row: two accents stacked, a tone mark over Lithuanian capitals and accents placed on a dot above by mark-to-mark positioning (" + names(stacks) +
-           "). Accents are shown in colour.")
+           "). Third row: lowercase i and j losing their dot under an accent, including past an ogonek (" + names(lower) +
+           "), where ď ľ ť Ľ carry a slanted wedge beside the stem instead of a caron. Accents are shown in colour.")
     save("marks", c.images(), alt)
     return singles, stacks
 
