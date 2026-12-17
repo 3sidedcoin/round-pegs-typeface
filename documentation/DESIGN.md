@@ -5,6 +5,7 @@
 - Taller frames: 28 high = baseline at y=24; 32 high = baseline y=28; 36, 40, 44 high = baseline y=32.
 - Convex corners: radius 1 unit. Concave fillets and four-pointed stars where cells join only diagonally (radius = half cell).
 - Accent marks are one canonical shape each, anchored to the base letter's frame centre (ogonek: right edge), and always land on half-cell offsets.
+- Ľ takes a slanted wedge beside the stem (`caron.alt`: two cells joined diagonally, top right to lower left, 1 cell clear of the stem) instead of the caron above, as Slovak expects. It is drawn to differ from the straight apostrophe. Ľ is left out of the L kerning class, because at gap 0 the wedge would touch T, V and Y. The prime ′ and double prime ″ use the same wedge, so they differ from the straight quotes ' and ".
 - Lowercase and accented lowercase map to the same glyphs as capitals.
 
 ## Widths
