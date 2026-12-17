@@ -455,7 +455,7 @@ def make_marks(font):
 
 SET_WORDS = {"ss01": "RIVER", "ss02": "1111", "ss03": "BABY", "ss04": "PEPPER", "ss05": "I, II", "ss06": "YAY",
              "ss07": "TAXI", "ss08": "NINE", "ss09": "2000", "ss10": "44", "ss11": "ZONE", "ss12": "UNDO",
-             "ss13": "R&D"}
+             "ss13": "R&D", "ss14": "KAYAK"}
 
 
 def stylistic_sets(font):
@@ -503,7 +503,7 @@ def make_sets(font):
         c.text(xs[3], base, word, size)
         c.text(xs[4], base, word, size, {tag: True}, roles=diff_roles(run0))
         c.y = top + rowh
-    alt = ("Stylistic sets ss01 to ss12, one per row: the set's name, the default and the alternate shape, then a sample "
+    alt = (f"Stylistic sets ss01 to {sets[-1][0]}, one per row: the set's name, the default and the alternate shape, then a sample "
            "word with and without the set (" + "; ".join(f"{t} {n}: {SET_WORDS[t]}" for t, n in sets) +
            "). Alternate shapes are shown in colour.")
     save("stylistic-sets", c.images(), alt)
@@ -790,7 +790,7 @@ def make_demo(font):
     states = [("kern off, calt off", {"kern": False, "calt": False}),
               ("kern on", {"calt": False}),
               ("kern on, calt on (the default)", {}),
-              ("default + ss01 to ss12", dict(sets_all))]
+              ("default + ss01 to " + max(sets_all), dict(sets_all))]
     frames = {t: [] for t in THEMES}
     prev_run = None
 
