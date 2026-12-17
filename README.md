@@ -3,7 +3,7 @@
 <!-- auto:pic-header -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/header-dark.png">
-  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 2.002: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
+  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 2.003: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
 </picture>
 <!-- /auto -->
 
@@ -15,7 +15,7 @@ since 2.000 lowercase letters have their own shapes.
 
 Designed by Tejas at [3 Sided Coin](https://3sided.co.in). Originally made for the game *Shade, Shade, Hide!!!*, then extended and released as a free, open typeface.
 
-**Version <!-- auto:version -->2.002<!-- /auto -->: <!-- auto:glyphs -->589<!-- /auto --> glyphs, <!-- auto:chars -->525<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
+**Version <!-- auto:version -->2.003<!-- /auto -->: <!-- auto:glyphs -->589<!-- /auto --> glyphs, <!-- auto:chars -->525<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
 
 <!-- auto:pic-demo -->
 <picture>
@@ -31,7 +31,7 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-changes -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/changes-dark.png">
-  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 2.000 to 2.002, drawn in colour: 25 new glyphs (K (ss14) f_f f_i f_l k_s ≤ ≥ Ķ (ss14) Ǩ (ss14) ₪ ₽ ₩ ₿ ∅ ₦ ₨ ₫ ₭ ₸ ฿ ₲ ₾ ₼ ₵ ₺).">
+  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 2.000 to 2.003, drawn in colour: 25 new glyphs (K (ss14) f_f f_i f_l k_s ≤ ≥ Ķ (ss14) Ǩ (ss14) ₪ ₽ ₩ ₿ ∅ ₦ ₨ ₫ ₭ ₸ ฿ ₲ ₾ ₼ ₵ ₺).">
 </picture>
 <!-- /auto -->
 
@@ -116,7 +116,7 @@ Latin letters, Latin and Gujarati digits and the arrows share one grid, so a boa
 <!-- auto:pic-languages -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/languages-dark.png">
-  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 349 languages fully supported, and 16 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 2.002.">
+  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 349 languages fully supported, and 16 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 2.003.">
 </picture>
 <!-- /auto -->
 
@@ -136,7 +136,7 @@ Latin Core and Latin Kernel in full, and 93 of the 109 characters in Google Font
 <!-- auto:pic-charset -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/charset-dark.png">
-  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 2.002: every glyph with ink, 586 in all, grouped as letters (80), accented letters (213), figures (35), gujarati digits (10), punctuation (48), currency (22), maths (29), arrows (12), symbols (37), accents and marks (29), alternates (71). Glyphs added since 2.000 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 25 new, 0 redrawn.">
+  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 2.003: every glyph with ink, 586 in all, grouped as letters (80), accented letters (213), figures (35), gujarati digits (10), punctuation (48), currency (22), maths (29), arrows (12), symbols (37), accents and marks (29), alternates (71). Glyphs added since 2.000 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 25 new, 0 redrawn.">
 </picture>
 <!-- /auto -->
 

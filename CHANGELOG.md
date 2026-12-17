@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.003
+- Kerning: ’ and ' move in 1 cell after an x-height letter whose top-right cell is empty (don’t, isn’t), and an x-height letter whose top-left cell is empty moves in 1 cell after them (o’clock, we’re). Letters with a filled corner there, such as u v w y, keep the gap so nothing crowds the apostrophe; accented letters keep it too, where the mark would touch
+- 589 glyphs, 525 characters
+
 ## 2.002
 - **Ligatures:** ff fi fl, on by default (`liga`), each one cell narrower than the plain pair; they keep the f's kerning (ff at gap 0, x-height letters and . , after an f)
 - ks as a discretionary ligature (`dlig`): the s one cell closer, the k's foot running straight into the s's bottom bar

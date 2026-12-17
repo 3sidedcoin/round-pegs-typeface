@@ -555,6 +555,8 @@ feature kern {
     pos seven @LC_X -128;  # 7am, 7pm: x-height letters sit under the 7's bar
     pos [dcaron lcaron tcaron] [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] -128;  # the letter tucks under the wedge of ď ľ ť
     pos [dcaron lcaron tcaron] [period comma] -256;  # as after r and f
+    pos [a e g m n o p q z ae oe oslash eng uni01E5] [quoteright quotesingle] -128;  # don’t: the apostrophe steps up from the x-height corner; only letters whose top-right cell is empty, so nothing crowds it (tejas, 2026-12-17). Accented letters keep the gap, their marks would touch
+    pos [quoteright quotesingle] [a c g m n o p r s ae oe oslash uni0292 uni01E5] -128;  # o’clock, we’re: the next letter moves 1 cell in, only where its top-left cell is empty (tejas, 2026-12-17)
   } lc_kern;
 } kern;
 # --- end lowercase ---
