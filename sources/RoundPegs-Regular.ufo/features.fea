@@ -370,6 +370,11 @@ feature kern {
 feature ccmp {
   sub i' @LC_TOPMARKS by dotlessi;
   sub j' @LC_TOPMARKS by uni0237;
+  # ... also with a mark below in between (Lithuanian į̀ į́ į̃), and on the precomposed į
+  @LC_BELOWMARKS = [uni0326 uni0327 uni0328];
+  sub i' @LC_BELOWMARKS @LC_TOPMARKS by dotlessi;
+  sub j' @LC_BELOWMARKS @LC_TOPMARKS by uni0237;
+  sub iogonek' @LC_TOPMARKS by dotlessi uni0328;
 } ccmp;
 
 # marks on lowercase: a mark above keeps the gap it has on a capital
