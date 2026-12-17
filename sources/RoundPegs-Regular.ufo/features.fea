@@ -534,6 +534,8 @@ feature kern {
     pos @K_J @LC_X -128;   # J before x-height letters: gap 0, like T (the top bar overhangs)
     pos [@K_F @K_P Y Yacute Ycircumflex Ydieresis uni0232 Ygrave] [d dcaron] -128;  # F, P and Y before d, as T
     pos seven @LC_X -128;  # 7am, 7pm: x-height letters sit under the 7's bar
+    pos [dcaron lcaron tcaron] [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] -128;  # the letter tucks under the wedge of ď ľ ť
+    pos [dcaron lcaron tcaron] [period comma] -256;  # as after r and f
   } lc_kern;
 } kern;
 # --- end lowercase ---

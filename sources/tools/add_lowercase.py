@@ -239,6 +239,14 @@ def main():
         place(name, last)
         last = name
         made.append(ch)
+    # ď ľ ť take the slanted wedge (caron.alt, as on Ľ) beside the ascender, 1 cell clear of the
+    # stem (of the crossbar on t), instead of a caron above (2026-12-17)
+    for cp, base, x in ((0x010F, "d", 640), (0x013E, "l", 256), (0x0165, "t", 512)):
+        g = font[gname(cp)]
+        g.clearContours(); g.clearComponents()
+        g.components.append(ufoLib2.objects.Component(baseGlyph=base))
+        g.components.append(ufoLib2.objects.Component(baseGlyph="caron.alt", transformation=(1, 0, 0, 1, x, 0)))
+        g.width = max(font[base].width, x + 2 * CELL + CELL)
     font.lib["public.glyphOrder"] = order
     font.save()
     print(f"a-z, dotless i/j and {len(made)} accented: {''.join(made)}")
@@ -361,6 +369,8 @@ def features():
     L.append("    pos @K_J @LC_X -128;   # J before x-height letters: gap 0, like T (the top bar overhangs)")
     L.append("    pos [@K_F @K_P Y Yacute Ycircumflex Ydieresis uni0232 Ygrave] [d dcaron] -128;  # F, P and Y before d, as T")
     L.append("    pos seven @LC_X -128;  # 7am, 7pm: x-height letters sit under the 7's bar")
+    L.append("    pos [dcaron lcaron tcaron] [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] -128;  # the letter tucks under the wedge of ď ľ ť")
+    L.append("    pos [dcaron lcaron tcaron] [period comma] -256;  # as after r and f")
     L.append("  } lc_kern;")
     L.append("} kern;")
     L.append(END)

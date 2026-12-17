@@ -4,6 +4,7 @@
 - **Lowercase.** a–z now have their own shapes, drawn on a 3-cell x-height with 5-cell ascenders and 2-cell descenders. Until now lowercase letters mapped to the capitals, so text typed in lowercase changes appearance with this version; that is why it is 2.000. Use caps lock or `text-transform: uppercase` for the old look, or keep 1.111
 - Added ı (U+0131) and ȷ (U+0237), and 101 accented lowercase letters (à–ỳ) built from the new letters and the existing marks. Combining marks attach to lowercase through `mark` and `mkmk`, and i and j drop their dot under a mark above (`ccmp`)
 - Drawn extras: ß æ œ ø ð þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ ſ, plus ǯ and ǿ built from them. No lowercase letter uses a capital shape any more
+- ď ľ ť take the slanted wedge beside the ascender, like Ľ (1.112), and the following x-height letter tucks under it
 - Kerning for lowercase: T, Y, F and P meet the following lowercase and d at gap 0 (except Py), and so do J and 7; f moves in before x-height letters and ff meets; j's hook tucks under the letter before it; rs moves in 1 cell; a period tucks under the r's arm and a comma meets it; a period or comma before f moves in 1 cell, as before 4, and after f moves in 2 cells, as after r. Capital kerning and the `calt` rules are unchanged
 - The x-height in the font's metrics is now 3 cells (384 units)
 - The stylistic sets no longer change lowercase letters
