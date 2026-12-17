@@ -568,6 +568,10 @@
       <string>caron.alt</string>
       <string>minute</string>
       <string>second</string>
+      <string>uni20AA</string>
+      <string>uni20BD</string>
+      <string>uni20A9</string>
+      <string>uni20BF</string>
     </array>
     <key>public.openTypeMeta</key>
     <dict>
