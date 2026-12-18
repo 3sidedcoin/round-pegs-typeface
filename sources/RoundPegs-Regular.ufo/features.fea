@@ -621,7 +621,7 @@ feature kern {
     pos [@K_F f f_f dcaron lcaron tcaron] semicolon -256;  # the ; tucks under the F's middle bar, the f's hook and the ď ľ ť wedge, 1 cell clear
     pos [L L.short Lacute uni013B] [quoteright quotesingle quotedbl quoteleft quotedblleft quotedblright] -256;  # L’Oréal: the quote moves in over the end of the foot, 2 cells from the stem (−384 read as Ľ, tejas 2026-12-18)
     pos [l lacute uni013C] [quoteright quotesingle quotedbl quoteleft quotedblleft quotedblright] -128;  # l’: the quote over the foot, 1 cell from the stem
-    pos slash [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] -128;  # and/or: x-height letters move in under the slash's upper half, 1 cell from its middle step
+    pos slash [a c e g o q s ae oe oslash uni0292 uni01E5] -128;  # and/or: round-shouldered x-height letters move in under the slash's upper half; letters with a left stem or top-left arm (m n p r u v w x y z) stay, closer felt tight (tejas, 2026-12-18)
     pos slash slash -128;  # //: 2 cells apart per row, 1 diagonally (−256 read as #, tejas 2026-12-18)
     pos backslash backslash -128;
   } lc_kern;
