@@ -59,6 +59,13 @@
       <string>f_f</string>
       <string>f_i</string>
       <string>f_l</string>
+      <string>f_f_i</string>
+      <string>f_f_l</string>
+      <string>f_b</string>
+      <string>f_h</string>
+      <string>f_k</string>
+      <string>t_t</string>
+      <string>T_h</string>
       <string>k_s</string>
       <string>g</string>
       <string>h</string>
@@ -362,11 +369,38 @@
       <string>eightinferior</string>
       <string>ninesuperior</string>
       <string>nineinferior</string>
+      <string>uni207F</string>
+      <string>uni207A</string>
+      <string>uni207B</string>
+      <string>uni207C</string>
+      <string>uni207D</string>
+      <string>uni207E</string>
+      <string>uni208A</string>
+      <string>uni208B</string>
+      <string>uni208C</string>
+      <string>uni208D</string>
+      <string>uni208E</string>
+      <string>zero.numr</string>
+      <string>one.numr</string>
+      <string>two.numr</string>
+      <string>three.numr</string>
+      <string>four.numr</string>
+      <string>five.numr</string>
+      <string>six.numr</string>
+      <string>seven.numr</string>
+      <string>eight.numr</string>
+      <string>nine.numr</string>
+      <string>one.ss02.numr</string>
+      <string>fraction.frac</string>
       <string>currency</string>
       <string>brokenbar</string>
       <string>onehalf</string>
       <string>onequarter</string>
       <string>threequarters</string>
+      <string>oneeighth</string>
+      <string>threeeighths</string>
+      <string>fiveeighths</string>
+      <string>seveneighths</string>
       <string>onesuperior</string>
       <string>onesuperior.ss02</string>
       <string>twosuperior</string>
@@ -593,6 +627,9 @@
       <string>uni20BC</string>
       <string>uni20B5</string>
       <string>uni20BA</string>
+      <string>uni20A1</string>
+      <string>uni20AE</string>
+      <string>uni20B1</string>
     </array>
     <key>public.openTypeMeta</key>
     <dict>

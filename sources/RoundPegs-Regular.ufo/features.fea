@@ -109,7 +109,7 @@ feature mkmk {
 } mkmk;
 
 table GDEF {
-  GlyphClassDef [A B C D E F G H I J K L M N O P Q R S T U V W X Y Z R.ss01 B.ss03 P.ss04 I.ss05 Y.ss06 X.ss07 N.ss08 O.ss11 U.ss12 K.ss14 Aogonek Edotaccent Eogonek Iogonek Idotaccent Umacron Uogonek uni25CC a b c d e f g h i j k l m n o p q r s t u v w x y z dotlessi uni0237 aogonek eogonek iogonek uogonek umacron edotaccent], [f_f f_i f_l k_s], [gravecomb acutecomb uni0302 tildecomb uni0308 uni0304 uni0306 uni0307 uni030B uni030C uni030A uni0326 uni0327 uni0328], ;
+  GlyphClassDef [A B C D E F G H I J K L M N O P Q R S T U V W X Y Z R.ss01 B.ss03 P.ss04 I.ss05 Y.ss06 X.ss07 N.ss08 O.ss11 U.ss12 K.ss14 Aogonek Edotaccent Eogonek Iogonek Idotaccent Umacron Uogonek uni25CC a b c d e f g h i j k l m n o p q r s t u v w x y z dotlessi uni0237 aogonek eogonek iogonek uogonek umacron edotaccent], [f_f f_i f_l f_f_i f_f_l f_b f_h f_k t_t T_h k_s], [gravecomb acutecomb uni0302 tildecomb uni0308 uni0304 uni0306 uni0307 uni030B uni030C uni030A uni0326 uni0327 uni0328], ;
 } GDEF;
 feature ss01 {
   featureNames { name "Alternate R"; };
@@ -231,14 +231,84 @@ feature ss14 {
 } ss14;
 
 feature liga {
+  sub f f i by f_f_i;
+  sub f f l by f_f_l;
   sub f f by f_f;
+  sub f b by f_b;
+  sub f h by f_h;
+  sub f k by f_k;
+  sub t t by t_t;
   sub f i by f_i;
   sub f l by f_l;
 } liga;
 
 feature dlig {
+  sub T h by T_h;
   sub k s by k_s;
 } dlig;
+
+# Superscript and subscript figures from the existing small digits (2026-12-18)
+@FIG = [zero one two three four five six seven eight nine];
+@FIG_SUP = [zerosuperior onesuperior twosuperior threesuperior foursuperior fivesuperior sixsuperior sevensuperior eightsuperior ninesuperior];
+@FIG_INF = [zeroinferior oneinferior twoinferior threeinferior fourinferior fiveinferior sixinferior seveninferior eightinferior nineinferior];
+
+feature sups {
+  sub @FIG by @FIG_SUP;
+  sub [one.ss02 one.ss02.pnum] by onesuperior.ss02;
+  sub one.pnum by onesuperior;
+  sub @FIG_INF by @FIG_SUP;
+  sub [plus minus hyphen equal parenleft parenright n] by [uni207A uni207B uni207B uni207C uni207D uni207E uni207F];
+  sub [uni208A uni208B uni208C uni208D uni208E] by [uni207A uni207B uni207C uni207D uni207E];
+} sups;
+
+feature subs {
+  sub @FIG by @FIG_INF;
+  sub [one.ss02 one.ss02.pnum] by oneinferior.ss02;
+  sub one.pnum by oneinferior;
+  sub @FIG_SUP by @FIG_INF;
+  sub [plus minus hyphen equal parenleft parenright] by [uni208A uni208B uni208B uni208C uni208D uni208E];
+  sub [uni207A uni207B uni207C uni207D uni207E] by [uni208A uni208B uni208C uni208D uni208E];
+} subs;
+
+feature sinf {
+  sub @FIG by @FIG_INF;
+  sub [one.ss02 one.ss02.pnum] by oneinferior.ss02;
+  sub one.pnum by oneinferior;
+  sub @FIG_SUP by @FIG_INF;
+  sub [plus minus hyphen equal parenleft parenright] by [uni208A uni208B uni208B uni208C uni208D uni208E];
+  sub [uni207A uni207B uni207C uni207D uni207E] by [uni208A uni208B uni208C uni208D uni208E];
+} sinf;
+
+# Fractions: digits before a slash become numerators, the slash becomes the fraction bar
+# drawn for the precomposed fractions, digits after it become denominators (2026-12-18)
+@FIGALL = [zero one two three four five six seven eight nine one.ss02 one.pnum one.ss02.pnum];
+@FIG_NUMR = [zero.numr one.numr two.numr three.numr four.numr five.numr six.numr seven.numr eight.numr nine.numr one.ss02.numr one.numr one.ss02.numr];
+@FIG_DNOM = [zeroinferior oneinferior twoinferior threeinferior fourinferior fiveinferior sixinferior seveninferior eightinferior nineinferior oneinferior.ss02 oneinferior oneinferior.ss02];
+
+feature numr {
+  sub @FIGALL by @FIG_NUMR;
+} numr;
+
+feature dnom {
+  sub @FIGALL by @FIG_DNOM;
+} dnom;
+
+feature frac {
+  lookup frac_numr {
+    sub @FIGALL' [slash fraction] @FIGALL by @FIG_NUMR;
+    sub @FIGALL' @FIGALL [slash fraction] @FIGALL by @FIG_NUMR;
+    sub @FIGALL' @FIGALL @FIGALL [slash fraction] @FIGALL by @FIG_NUMR;
+    sub @FIGALL' @FIGALL @FIGALL @FIGALL [slash fraction] @FIGALL by @FIG_NUMR;
+    sub @FIGALL' @FIGALL @FIGALL @FIGALL @FIGALL [slash fraction] @FIGALL by @FIG_NUMR;
+    sub @FIGALL' @FIGALL @FIGALL @FIGALL @FIGALL @FIGALL [slash fraction] @FIGALL by @FIG_NUMR;
+  } frac_numr;
+  lookup frac_bar {
+    sub @FIG_NUMR [slash fraction]' @FIGALL by fraction.frac;
+  } frac_bar;
+  lookup frac_dnom {
+    sub [fraction.frac @FIG_DNOM] @FIGALL' by @FIG_DNOM;
+  } frac_dnom;
+} frac;
 
 feature pnum {
   sub one by one.pnum;
@@ -545,18 +615,41 @@ feature kern {
     pos @K_P @LC_X_P -128; # ... except y after P, which keeps the 1-cell gap
     pos [f f_f] @LC_FO -128;  # x-height letters tuck under the f's hook, 1 cell from the crossbar
     pos @LC_BJ j -128;     # j's hook tucks under the letter before it, 1 cell clear
-    pos r @LC_S -128;      # rs: the s sits under the r's arm, 2 cells clear (ro ra re rd stay: closer looks cramped)
-    pos [f f_f] [f f_f f_i f_l] -128;  # ff: gap 0, also around the f ligatures
-    pos r [period comma] -256;  # the period tucks under the r's arm; the comma meets it
-    pos [period comma] [f f_f f_i f_l] -128;  # as before 4: the mark's right edge meets the f
+    pos [r racute rcaron uni0157] @LC_S -128;      # rs: the s sits under the r's arm, 2 cells clear (ro ra re rd stay: closer looks cramped)
+    pos [f f_f] [f f_f f_i f_l f_f_i f_f_l f_b f_h f_k] -128;  # ff: gap 0, also around the f ligatures
+    pos [r racute rcaron uni0157] [period comma] -256;  # the period tucks under the r's arm; the comma meets it
+    pos [period comma] [f f_f f_i f_l f_f_i f_f_l f_b f_h f_k] -128;  # as before 4: the mark's right edge meets the f
     pos [f f_f] [period comma] -256;  # the period tucks under the f's hook, like r.
     pos @K_J @LC_X -128;   # J before x-height letters: gap 0, like T (the top bar overhangs)
     pos [@K_F @K_P Y Yacute Ycircumflex Ydieresis uni0232 Ygrave] [d dcaron] -128;  # F, P and Y before d, as T
     pos seven @LC_X -128;  # 7am, 7pm: x-height letters sit under the 7's bar
     pos [dcaron lcaron tcaron] [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] -128;  # the letter tucks under the wedge of ď ľ ť
+    pos [dcaron lcaron tcaron] [d dcaron] -256;  # ďd: the d's ascender sits 1 cell from the wedge
     pos [dcaron lcaron tcaron] [period comma] -256;  # as after r and f
     pos [a e g m n o p q z ae oe oslash eng uni01E5] [quoteright quotesingle] -128;  # don’t: the apostrophe steps up from the x-height corner; only letters whose top-right cell is empty, so nothing crowds it (tejas, 2026-12-17). Accented letters keep the gap, their marks would touch
     pos [quoteright quotesingle] [a c g m n o p r s ae oe oslash uni0292 uni01E5] -128;  # o’clock, we’re: the next letter moves 1 cell in, only where its top-left cell is empty (tejas, 2026-12-17)
+    pos [l lacute uni013C lcaron L L.short Lacute uni013B Lcaron] hyphen -128;  # the hyphen steps over the foot: 1 cell from the stem, like after other letters (tejas, 2026-12-18)
+    pos @FIG_NUMR fraction.frac -256;  # the fraction bar tucks under the last numerator, as in the drawn ¼
+    pos [@K_P @K_V @K_Y @K_T @K_J seven r racute rcaron uni0157] semicolon -128;  # ; like , : the dot and the comma's head sit 1 cell from the letter
+    pos [@K_F f f_f dcaron lcaron tcaron] semicolon -256;  # the ; tucks under the F's middle bar, the f's hook and the ď ľ ť wedge, 1 cell clear
+    pos [L L.short Lacute uni013B] [quoteright quotesingle quotedbl quoteleft quotedblleft quotedblright] -256;  # L’Oréal: the quote moves in over the end of the foot, 2 cells from the stem (−384 read as Ľ, tejas 2026-12-18)
+    pos [l lacute uni013C] [quoteright quotesingle quotedbl quoteleft quotedblleft quotedblright] -128;  # l’: the quote over the foot, 1 cell from the stem
+    pos slash [a c e g o q s ae oe oslash uni0292 uni01E5] -128;  # and/or: round-shouldered x-height letters move in under the slash's upper half; letters with a left stem or top-left arm (m n p r u v w x y z) stay, closer felt tight (tejas, 2026-12-18)
+    pos slash slash -128;  # //: 2 cells apart per row, 1 diagonally (−256 read as #, tejas 2026-12-18)
+    pos backslash backslash -128;
+    pos [period comma] [@K_T @K_V] -128;  # .T ,V: the mark moves 1 cell in under the top
+    pos [period comma] @K_Y -256;  # .Y: under the arm, like Y. the other way
+    pos [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] [T uni0162 Tcaron] -128;  # aT: x-height letters 1 cell closer under the T's bar (not Ț: its comma below meets descenders; not Y: oY felt too tight, tejas 2026-12-18)
+    pos [a e g m n o p q z ae oe oslash eng uni01E5] @K_V -128;  # aV: only letters whose top-right cell is empty, as before the apostrophe
+    pos [one one.pnum one.ss02 one.ss02.pnum] [@K_T @K_V @K_Y] -128;  # 1Y: the gap comes from the 1's narrow top, not its tabular width; digit pairs stay unkerned so columns line up
+    pos [L L.short Lacute uni013B] seven -128;  # L7: the 7's bar over the L's foot
+    pos [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5 b h k l] [iacute igrave] -64;  # día, país: the accented i's stem sits half a cell in under its wider mark; this brings it back to the 1-cell gap of plain i
+    pos [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5 b h k l] [icircumflex idieresis imacron] -128;
+    pos [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5 b h k l] [itilde ibreve] -192;
+    pos [iacute igrave] [a c d e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] -64;
+    pos [icircumflex idieresis imacron] [a c d e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] -128;
+    pos [itilde ibreve] [a c d e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] -192;
+    pos [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] @K_Y -64;  # oY: half a cell closer (−128 too tight, 0 too loose)
   } lc_kern;
 } kern;
 # --- end lowercase ---
