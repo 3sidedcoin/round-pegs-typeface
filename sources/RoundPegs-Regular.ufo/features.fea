@@ -626,7 +626,7 @@ feature kern {
     pos backslash backslash -128;
     pos [period comma] [@K_T @K_V] -128;  # .T ,V: the mark moves 1 cell in under the top
     pos [period comma] @K_Y -256;  # .Y: under the arm, like Y. the other way
-    pos [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] [T uni0162 Tcaron @K_Y] -128;  # aT oY: x-height letters 1 cell closer under the cap's top (not Ț: its comma below meets descenders)
+    pos [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] [T uni0162 Tcaron] -128;  # aT: x-height letters 1 cell closer under the T's bar (not Ț: its comma below meets descenders; not Y: oY felt too tight, tejas 2026-12-18)
     pos [a e g m n o p q z ae oe oslash eng uni01E5] @K_V -128;  # aV: only letters whose top-right cell is empty, as before the apostrophe
     pos [one one.pnum one.ss02 one.ss02.pnum] [@K_T @K_V @K_Y] -128;  # 1Y: the gap comes from the 1's narrow top, not its tabular width; digit pairs stay unkerned so columns line up
     pos [L L.short Lacute uni013B] seven -128;  # L7: the 7's bar over the L's foot
