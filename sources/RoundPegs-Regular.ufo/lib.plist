@@ -379,6 +379,10 @@
       <string>onehalf</string>
       <string>onequarter</string>
       <string>threequarters</string>
+      <string>oneeighth</string>
+      <string>threeeighths</string>
+      <string>fiveeighths</string>
+      <string>seveneighths</string>
       <string>onesuperior</string>
       <string>onesuperior.ss02</string>
       <string>twosuperior</string>
