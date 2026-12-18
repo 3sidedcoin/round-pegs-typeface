@@ -250,6 +250,8 @@ feature sups {
   sub [one.ss02 one.ss02.pnum] by onesuperior.ss02;
   sub one.pnum by onesuperior;
   sub @FIG_INF by @FIG_SUP;
+  sub [plus minus hyphen equal parenleft parenright n] by [uni207A uni207B uni207B uni207C uni207D uni207E uni207F];
+  sub [uni208A uni208B uni208C uni208D uni208E] by [uni207A uni207B uni207C uni207D uni207E];
 } sups;
 
 feature subs {
@@ -257,6 +259,8 @@ feature subs {
   sub [one.ss02 one.ss02.pnum] by oneinferior.ss02;
   sub one.pnum by oneinferior;
   sub @FIG_SUP by @FIG_INF;
+  sub [plus minus hyphen equal parenleft parenright] by [uni208A uni208B uni208B uni208C uni208D uni208E];
+  sub [uni207A uni207B uni207C uni207D uni207E] by [uni208A uni208B uni208C uni208D uni208E];
 } subs;
 
 feature sinf {
@@ -264,6 +268,8 @@ feature sinf {
   sub [one.ss02 one.ss02.pnum] by oneinferior.ss02;
   sub one.pnum by oneinferior;
   sub @FIG_SUP by @FIG_INF;
+  sub [plus minus hyphen equal parenleft parenright] by [uni208A uni208B uni208B uni208C uni208D uni208E];
+  sub [uni207A uni207B uni207C uni207D uni207E] by [uni208A uni208B uni208C uni208D uni208E];
 } sinf;
 
 # Fractions: digits before a slash become numerators, the slash becomes the fraction bar
