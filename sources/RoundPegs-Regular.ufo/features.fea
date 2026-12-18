@@ -619,6 +619,8 @@ feature kern {
     pos @FIG_NUMR fraction.frac -256;  # the fraction bar tucks under the last numerator, as in the drawn ¼
     pos [@K_P @K_V @K_Y @K_T @K_J seven r racute rcaron uni0157] semicolon -128;  # ; like , : the dot and the comma's head sit 1 cell from the letter
     pos [@K_F f f_f dcaron lcaron tcaron] semicolon -256;  # the ; tucks under the F's middle bar, the f's hook and the ď ľ ť wedge, 1 cell clear
+    pos [L L.short Lacute uni013B] [quoteright quotesingle quotedbl quoteleft quotedblleft quotedblright] -256;  # L’Oréal: the quote moves in over the end of the foot, 2 cells from the stem (−384 read as Ľ, tejas 2026-12-18)
+    pos [l lacute uni013C] [quoteright quotesingle quotedbl quoteleft quotedblleft quotedblright] -128;  # l’: the quote over the foot, 1 cell from the stem
   } lc_kern;
 } kern;
 # --- end lowercase ---
