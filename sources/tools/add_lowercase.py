@@ -376,6 +376,8 @@ def features():
     L.append("    pos [quoteright quotesingle] [a c g m n o p r s ae oe oslash uni0292 uni01E5] -128;  # o’clock, we’re: the next letter moves 1 cell in, only where its top-left cell is empty (tejas, 2026-12-17)")
     L.append("    pos [l lacute uni013C lcaron L L.short Lacute uni013B Lcaron] hyphen -128;  # the hyphen steps over the foot: 1 cell from the stem, like after other letters (tejas, 2026-12-18)")
     L.append("    pos @FIG_NUMR fraction.frac -256;  # the fraction bar tucks under the last numerator, as in the drawn ¼")
+    L.append("    pos [@K_P @K_V @K_Y @K_T @K_J seven r racute rcaron uni0157] semicolon -128;  # ; like , : the dot and the comma's head sit 1 cell from the letter")
+    L.append("    pos [@K_F f f_f dcaron lcaron tcaron] semicolon -256;  # the ; tucks under the F's middle bar, the f's hook and the ď ľ ť wedge, 1 cell clear")
     L.append("  } lc_kern;")
     L.append("} kern;")
     L.append(END)
