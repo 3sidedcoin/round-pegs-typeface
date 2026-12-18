@@ -390,6 +390,7 @@ def features():
     L.append("    pos [a e g m n o p q z ae oe oslash eng uni01E5] @K_V -128;  # aV: only letters whose top-right cell is empty, as before the apostrophe")
     L.append("    pos [one one.pnum one.ss02 one.ss02.pnum] [@K_T @K_V @K_Y] -128;  # 1Y: the gap comes from the 1's narrow top, not its tabular width; digit pairs stay unkerned so columns line up")
     L.append("    pos [L L.short Lacute uni013B] seven -128;  # L7: the 7's bar over the L's foot")
+    L.append("    pos [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] @K_Y -64;  # oY: half a cell closer (−128 too tight, 0 too loose)")
     L.append("  } lc_kern;")
     L.append("} kern;")
     L.append(END)
