@@ -3,7 +3,7 @@
   <advance width="1152"/>
   <unicode hex="215D"/>
   <outline>
-    <component base="five.numr"/>
+    <component base="fivesuperior" yOffset="-256"/>
     <component base="fraction.frac" xOffset="256"/>
     <component base="eightinferior" xOffset="640"/>
   </outline>

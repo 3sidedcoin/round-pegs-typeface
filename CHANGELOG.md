@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.004
+- **Figures:** superiors and inferiors (`sups`, `subs`, `sinf`), numerators and denominators (`numr`, `dnom`) and fractions (`frac`, so 3/4 becomes a stacked fraction), all from the existing small digits. New small signs ⁿ ⁺ ⁻ ⁼ ⁽ ⁾ and ₊ ₋ ₌ ₍ ₎ (Ca²⁺, x⁽ⁿ⁺¹⁾), and the fractions ⅛ ⅜ ⅝ ⅞. The small 8 (⁸ ₈) is redrawn with an open waist so it reads at its size
+- **Ligatures:** ffi ffl fb fh fk tt join on by default (`liga`), and Th joins as a discretionary ligature (`dlig`)
+- **Currency:** ₡ ₱ ₮. Google Fonts Latin Plus: 97 of 110 characters
+- **Marks:** the cedilla and comma below hang from a corner cell with the tail to the left (ç ş ţ ŗ ņ ȩ, and Ķ from its right foot), and the ogonek hangs from the right corner with the tail to the right (ą ę į ų)
+- **Spacing:** the hyphen, slash and backslash now have 1-cell sides like the other punctuation
+- **Kerning:** the semicolon is kerned like the comma; L and l before quotes and the hyphen; L before 7; ŕ ř ŗ kerned like r; ď ľ ť before d; // and \\ move in, and so do round letters after /; a period or comma before T V Y; x-height letters before T and V; o, a and other round x-height letters half a cell before Y; 1 before T V Y; í ì î ï ĩ ĭ ī now space like a plain i
+- 626 glyphs, 543 characters
+
 ## 2.003
 - Kerning: ’ and ' move in 1 cell after an x-height letter whose top-right cell is empty (don’t, isn’t), and an x-height letter whose top-left cell is empty moves in 1 cell after them (o’clock, we’re). Letters with a filled corner there, such as u v w y, keep the gap so nothing crowds the apostrophe; accented letters keep it too, where the mark would touch
 - 589 glyphs, 525 characters
