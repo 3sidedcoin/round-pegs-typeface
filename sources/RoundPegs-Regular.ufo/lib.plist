@@ -362,6 +362,18 @@
       <string>eightinferior</string>
       <string>ninesuperior</string>
       <string>nineinferior</string>
+      <string>zero.numr</string>
+      <string>one.numr</string>
+      <string>two.numr</string>
+      <string>three.numr</string>
+      <string>four.numr</string>
+      <string>five.numr</string>
+      <string>six.numr</string>
+      <string>seven.numr</string>
+      <string>eight.numr</string>
+      <string>nine.numr</string>
+      <string>one.ss02.numr</string>
+      <string>fraction.frac</string>
       <string>currency</string>
       <string>brokenbar</string>
       <string>onehalf</string>

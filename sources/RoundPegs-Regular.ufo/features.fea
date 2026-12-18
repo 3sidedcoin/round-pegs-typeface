@@ -240,6 +240,63 @@ feature dlig {
   sub k s by k_s;
 } dlig;
 
+# Superscript and subscript figures from the existing small digits (2026-12-18)
+@FIG = [zero one two three four five six seven eight nine];
+@FIG_SUP = [zerosuperior onesuperior twosuperior threesuperior foursuperior fivesuperior sixsuperior sevensuperior eightsuperior ninesuperior];
+@FIG_INF = [zeroinferior oneinferior twoinferior threeinferior fourinferior fiveinferior sixinferior seveninferior eightinferior nineinferior];
+
+feature sups {
+  sub @FIG by @FIG_SUP;
+  sub [one.ss02 one.ss02.pnum] by onesuperior.ss02;
+  sub one.pnum by onesuperior;
+  sub @FIG_INF by @FIG_SUP;
+} sups;
+
+feature subs {
+  sub @FIG by @FIG_INF;
+  sub [one.ss02 one.ss02.pnum] by oneinferior.ss02;
+  sub one.pnum by oneinferior;
+  sub @FIG_SUP by @FIG_INF;
+} subs;
+
+feature sinf {
+  sub @FIG by @FIG_INF;
+  sub [one.ss02 one.ss02.pnum] by oneinferior.ss02;
+  sub one.pnum by oneinferior;
+  sub @FIG_SUP by @FIG_INF;
+} sinf;
+
+# Fractions: digits before a slash become numerators, the slash becomes the fraction bar
+# drawn for the precomposed fractions, digits after it become denominators (2026-12-18)
+@FIGALL = [zero one two three four five six seven eight nine one.ss02 one.pnum one.ss02.pnum];
+@FIG_NUMR = [zero.numr one.numr two.numr three.numr four.numr five.numr six.numr seven.numr eight.numr nine.numr one.ss02.numr one.numr one.ss02.numr];
+@FIG_DNOM = [zeroinferior oneinferior twoinferior threeinferior fourinferior fiveinferior sixinferior seveninferior eightinferior nineinferior oneinferior.ss02 oneinferior oneinferior.ss02];
+
+feature numr {
+  sub @FIGALL by @FIG_NUMR;
+} numr;
+
+feature dnom {
+  sub @FIGALL by @FIG_DNOM;
+} dnom;
+
+feature frac {
+  lookup frac_numr {
+    sub @FIGALL' [slash fraction] @FIGALL by @FIG_NUMR;
+    sub @FIGALL' @FIGALL [slash fraction] @FIGALL by @FIG_NUMR;
+    sub @FIGALL' @FIGALL @FIGALL [slash fraction] @FIGALL by @FIG_NUMR;
+    sub @FIGALL' @FIGALL @FIGALL @FIGALL [slash fraction] @FIGALL by @FIG_NUMR;
+    sub @FIGALL' @FIGALL @FIGALL @FIGALL @FIGALL [slash fraction] @FIGALL by @FIG_NUMR;
+    sub @FIGALL' @FIGALL @FIGALL @FIGALL @FIGALL @FIGALL [slash fraction] @FIGALL by @FIG_NUMR;
+  } frac_numr;
+  lookup frac_bar {
+    sub @FIG_NUMR [slash fraction]' @FIGALL by fraction.frac;
+  } frac_bar;
+  lookup frac_dnom {
+    sub [fraction.frac @FIG_DNOM] @FIGALL' by @FIG_DNOM;
+  } frac_dnom;
+} frac;
+
 feature pnum {
   sub one by one.pnum;
   sub one.ss02 by one.ss02.pnum;
@@ -539,6 +596,7 @@ feature mkmk {
 @LC_S = [s sacute scircumflex scedilla scaron uni0219];
 feature kern {
   lookup lc_kern {
+    pos @FIG_NUMR fraction.frac -256;  # the fraction bar tucks under the last numerator, as in the drawn ¼
     pos @K_T @LC_T -128;   # T before x-height letters and d: gap 0
     pos [Y Yacute Ycircumflex Ydieresis uni0232 Ygrave] @LC_X -128;   # Y before x-height letters: gap 0 (not the ss06 narrow Y: its arm reaches the x-height and would touch)
     pos @K_F @LC_X -128;   # F and P before x-height letters: gap 0
