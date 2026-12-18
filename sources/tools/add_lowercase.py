@@ -374,6 +374,8 @@ def features():
     L.append("    pos [dcaron lcaron tcaron] [period comma] -256;  # as after r and f")
     L.append("    pos [a e g m n o p q z ae oe oslash eng uni01E5] [quoteright quotesingle] -128;  # don’t: the apostrophe steps up from the x-height corner; only letters whose top-right cell is empty, so nothing crowds it (tejas, 2026-12-17). Accented letters keep the gap, their marks would touch")
     L.append("    pos [quoteright quotesingle] [a c g m n o p r s ae oe oslash uni0292 uni01E5] -128;  # o’clock, we’re: the next letter moves 1 cell in, only where its top-left cell is empty (tejas, 2026-12-17)")
+    L.append("    pos [l lacute uni013C lcaron L L.short Lacute uni013B Lcaron] hyphen -128;  # the hyphen steps over the foot: 1 cell from the stem, like after other letters (tejas, 2026-12-18)")
+    L.append("    pos @FIG_NUMR fraction.frac -256;  # the fraction bar tucks under the last numerator, as in the drawn ¼")
     L.append("  } lc_kern;")
     L.append("} kern;")
     L.append(END)
