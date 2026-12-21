@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.006
+- **Stylistic sets renumbered.** The narrow Y, X, N, O and U (formerly `ss06`, `ss07`, `ss08`, `ss11`, `ss12`) now live only in the narrow-capitals set with C E F J L, and the sets close up to `ss01`–`ss10`: `ss06` slashed zero (was `ss09`), `ss07` closed four (was `ss10`), `ss08` alternate ampersand (was `ss13`), `ss09` alternate K (was `ss14`), `ss10` narrow capitals (was `ss15`). `ss01`–`ss05` are unchanged. Text set with the old numbers needs the new ones; the shapes are the same
+- 674 glyphs, 543 characters
+
 ## 2.005
 - **`ss15` narrow capitals:** new 3-cell C E F J L together with the narrow N O U X Y from ss06–ss12, in one set, with their accented forms (Ç É Ĵ Ĺ Ļ Ŀ and more). Ł and Ľ keep their width, which their slash and wedge need
 - **Abbreviation ligatures** (`dlig`): Pvt. Ltd. Co. St. Str. Rd. Est. Estd. Std. Regd. Recd. Ld. Bd. Pd. Mr. Mrs. Dr. The capitals stay full size and the last letter is raised small over a bar or a dot that takes the place of the period. They form at the start of a word only, and with `ss15` on they use the narrow capitals

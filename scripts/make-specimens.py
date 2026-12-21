@@ -453,9 +453,8 @@ def make_marks(font):
     return singles, stacks
 
 
-SET_WORDS = {"ss01": "RIVER", "ss02": "1111", "ss03": "BABY", "ss04": "PEPPER", "ss05": "I, II", "ss06": "YAY",
-             "ss07": "TAXI", "ss08": "NINE", "ss09": "2000", "ss10": "44", "ss11": "ZONE", "ss12": "UNDO",
-             "ss13": "R&D", "ss14": "KAYAK", "ss15": "FLUENCY"}
+SET_WORDS = {"ss01": "RIVER", "ss02": "1111", "ss03": "BABY", "ss04": "PEPPER", "ss05": "I, II", "ss06": "2000",
+             "ss07": "44", "ss08": "R&D", "ss09": "KAYAK", "ss10": "JOLLY FLUX"}
 
 
 def stylistic_sets(font):
@@ -849,7 +848,8 @@ def version_key(v):
 
 def previous_release(font, explicit):
     if explicit:
-        return explicit, None
+        from fontTools.ttLib import TTFont
+        return explicit, "v" + f"{TTFont(explicit)['head'].fontRevision:.3f}"
     try:
         tags = subprocess.run(["git", "-C", ROOT, "tag", "--list", "v*"], capture_output=True, text=True, check=True).stdout.split()
     except Exception:
@@ -879,6 +879,16 @@ def glyph_delta(font, prev, tag):
     for cp, n in font.cmap.items():
         if n not in pg.glyphs and cp in prev_by_cp and prev_by_cp[cp] not in g.glyphs:
             renamed[n] = prev_by_cp[cp]
+    # ... and so is a renamed alternate (2.006 renumbered the stylistic sets): same base name, same outline
+    gone = [o for o in prev.order if o not in g.glyphs and o not in renamed.values()]
+    for n in font.order:
+        if n in pg.glyphs or n in renamed or "." not in n:
+            continue
+        for o in gone:
+            if o.split(".")[0] == n.split(".")[0] and font.tt["hmtx"][n] == prev.tt["hmtx"][o]:
+                a, b = g[n].getCoordinates(g), pg[o].getCoordinates(pg)
+                if list(a[0]) == list(b[0]) and list(a[1]) == list(b[1]):
+                    renamed[n] = o; gone.remove(o); break
     for n in font.order:
         if n not in pg.glyphs and n not in renamed:
             new.append(n)
@@ -901,7 +911,7 @@ def picture(name, ext="png"):
             f'</picture>')
 
 
-def update_readme(values):
+def update_readme(values, keep=frozenset()):
     """Replace <!-- auto:KEY -->...<!-- /auto --> blocks in README.md."""
     text = open(README, encoding="utf-8").read()
     unknown = set()
@@ -909,7 +919,8 @@ def update_readme(values):
     def sub(m):
         key = m.group(1)
         if key not in values:
-            unknown.add(key)
+            if key not in keep:
+                unknown.add(key)
             return m.group(0)
         return f"<!-- auto:{key} -->{values[key]}<!-- /auto -->"
     new = re.sub(r"<!-- auto:([\w-]+) -->.*?<!-- /auto -->", sub, text, flags=re.S)
@@ -950,12 +961,15 @@ def main():
     values = {
         "version": font.version, "glyphs": str(stats["glyphs"]), "chars": str(stats["chars"]),
         "languages": str(full), "languages-more": str(more),
-        "since": delta["prev"] or "", "new-count": str(len(delta["new"])), "redrawn-count": str(len(delta["redrawn"])),
         "sets": str(len(sets)),
     }
+    if delta["new"] or delta["redrawn"] or not delta["prev"]:
+        values.update({"since": delta["prev"] or "", "new-count": str(len(delta["new"])), "redrawn-count": str(len(delta["redrawn"]))})
+    # a release with no glyph changes (2.006 only renumbered the sets) keeps the last "What's new" picture and counts
+    keep = set() if "changes" in SAVED["_alt"] else {"pic-changes", "since", "new-count", "redrawn-count"}
     for name in SAVED["_alt"]:
         values[f"pic-{name}"] = "\n" + picture(name, ext="gif" if name == "demo" else "png") + "\n"
-    update_readme(values)
+    update_readme(values, keep)
 
     total = 0
     for k, v in sorted(SAVED.items()):
