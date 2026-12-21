@@ -30,44 +30,92 @@
     <string>B_.glif</string>
     <key>B.ss03</key>
     <string>B_.ss03.glif</string>
+    <key>B_d_period</key>
+    <string>B__d_period.glif</string>
     <key>C</key>
     <string>C_.glif</string>
+    <key>C.ss15</key>
+    <string>C_.ss15.glif</string>
+    <key>C_o_period</key>
+    <string>C__o_period.glif</string>
+    <key>C_o_period.ss15</key>
+    <string>C__o_period.ss15.glif</string>
     <key>Cacute</key>
     <string>C_acute.glif</string>
+    <key>Cacute.ss15</key>
+    <string>C_acute.ss15.glif</string>
     <key>Ccaron</key>
     <string>C_caron.glif</string>
+    <key>Ccaron.ss15</key>
+    <string>C_caron.ss15.glif</string>
     <key>Ccedilla</key>
     <string>C_cedilla.glif</string>
+    <key>Ccedilla.ss15</key>
+    <string>C_cedilla.ss15.glif</string>
     <key>Ccircumflex</key>
     <string>C_circumflex.glif</string>
+    <key>Ccircumflex.ss15</key>
+    <string>C_circumflex.ss15.glif</string>
     <key>Cdotaccent</key>
     <string>C_dotaccent.glif</string>
+    <key>Cdotaccent.ss15</key>
+    <string>C_dotaccent.ss15.glif</string>
     <key>D</key>
     <string>D_.glif</string>
+    <key>D_r_period</key>
+    <string>D__r_period.glif</string>
     <key>Dcaron</key>
     <string>D_caron.glif</string>
     <key>E</key>
     <string>E_.glif</string>
+    <key>E.ss15</key>
+    <string>E_.ss15.glif</string>
+    <key>E_s_t_d_period</key>
+    <string>E__s_t_d_period.glif</string>
+    <key>E_s_t_d_period.ss15</key>
+    <string>E__s_t_d_period.ss15.glif</string>
+    <key>E_s_t_period</key>
+    <string>E__s_t_period.glif</string>
+    <key>E_s_t_period.ss15</key>
+    <string>E__s_t_period.ss15.glif</string>
     <key>Eacute</key>
     <string>E_acute.glif</string>
+    <key>Eacute.ss15</key>
+    <string>E_acute.ss15.glif</string>
     <key>Ebreve</key>
     <string>E_breve.glif</string>
+    <key>Ebreve.ss15</key>
+    <string>E_breve.ss15.glif</string>
     <key>Ecaron</key>
     <string>E_caron.glif</string>
+    <key>Ecaron.ss15</key>
+    <string>E_caron.ss15.glif</string>
     <key>Ecircumflex</key>
     <string>E_circumflex.glif</string>
+    <key>Ecircumflex.ss15</key>
+    <string>E_circumflex.ss15.glif</string>
     <key>Edieresis</key>
     <string>E_dieresis.glif</string>
+    <key>Edieresis.ss15</key>
+    <string>E_dieresis.ss15.glif</string>
     <key>Edotaccent</key>
     <string>E_dotaccent.glif</string>
+    <key>Edotaccent.ss15</key>
+    <string>E_dotaccent.ss15.glif</string>
     <key>Egrave</key>
     <string>E_grave.glif</string>
+    <key>Egrave.ss15</key>
+    <string>E_grave.ss15.glif</string>
     <key>Emacron</key>
     <string>E_macron.glif</string>
+    <key>Emacron.ss15</key>
+    <string>E_macron.ss15.glif</string>
     <key>Eng</key>
     <string>E_ng.glif</string>
     <key>Eogonek</key>
     <string>E_ogonek.glif</string>
+    <key>Eogonek.ss15</key>
+    <string>E_ogonek.ss15.glif</string>
     <key>Eth</key>
     <string>E_th.glif</string>
     <key>Euro</key>
@@ -76,6 +124,8 @@
     <string>E_zh.glif</string>
     <key>F</key>
     <string>F_.glif</string>
+    <key>F.ss15</key>
+    <string>F_.ss15.glif</string>
     <key>G</key>
     <string>G_.glif</string>
     <key>Gbar</key>
@@ -142,8 +192,12 @@
     <string>I_tilde.ss05.glif</string>
     <key>J</key>
     <string>J_.glif</string>
+    <key>J.ss15</key>
+    <string>J_.ss15.glif</string>
     <key>Jcircumflex</key>
     <string>J_circumflex.glif</string>
+    <key>Jcircumflex.ss15</key>
+    <string>J_circumflex.ss15.glif</string>
     <key>K</key>
     <string>K_.glif</string>
     <key>K.ss14</key>
@@ -152,16 +206,32 @@
     <string>L_.glif</string>
     <key>L.short</key>
     <string>L_.short.glif</string>
+    <key>L.ss15</key>
+    <string>L_.ss15.glif</string>
+    <key>L_d_period</key>
+    <string>L__d_period.glif</string>
+    <key>L_d_period.ss15</key>
+    <string>L__d_period.ss15.glif</string>
+    <key>L_t_d_period</key>
+    <string>L__t_d_period.glif</string>
     <key>Lacute</key>
     <string>L_acute.glif</string>
+    <key>Lacute.ss15</key>
+    <string>L_acute.ss15.glif</string>
     <key>Lcaron</key>
     <string>L_caron.glif</string>
     <key>Ldot</key>
     <string>L_dot.glif</string>
+    <key>Ldot.ss15</key>
+    <string>L_dot.ss15.glif</string>
     <key>Lslash</key>
     <string>L_slash.glif</string>
     <key>M</key>
     <string>M_.glif</string>
+    <key>M_r_period</key>
+    <string>M__r_period.glif</string>
+    <key>M_r_s_period</key>
+    <string>M__r_s_period.glif</string>
     <key>N</key>
     <string>N_.glif</string>
     <key>N.ss08</key>
@@ -224,12 +294,26 @@
     <string>P_.glif</string>
     <key>P.ss04</key>
     <string>P_.ss04.glif</string>
+    <key>P_d_period</key>
+    <string>P__d_period.glif</string>
+    <key>P_v_t_period</key>
+    <string>P__v_t_period.glif</string>
     <key>Q</key>
     <string>Q_.glif</string>
     <key>R</key>
     <string>R_.glif</string>
     <key>R.ss01</key>
     <string>R_.ss01.glif</string>
+    <key>R_d_period</key>
+    <string>R__d_period.glif</string>
+    <key>R_e_c_d_period</key>
+    <string>R__e_c_d_period.glif</string>
+    <key>R_e_c_d_period.ss15</key>
+    <string>R__e_c_d_period.ss15.glif</string>
+    <key>R_e_g_d_period</key>
+    <string>R__e_g_d_period.glif</string>
+    <key>R_e_g_d_period.ss15</key>
+    <string>R__e_g_d_period.ss15.glif</string>
     <key>Racute</key>
     <string>R_acute.glif</string>
     <key>Racute.ss01</key>
@@ -240,6 +324,12 @@
     <string>R_caron.ss01.glif</string>
     <key>S</key>
     <string>S_.glif</string>
+    <key>S_t_d_period</key>
+    <string>S__t_d_period.glif</string>
+    <key>S_t_period</key>
+    <string>S__t_period.glif</string>
+    <key>S_t_r_period</key>
+    <string>S__t_r_period.glif</string>
     <key>Sacute</key>
     <string>S_acute.glif</string>
     <key>Scaron</key>
@@ -956,6 +1046,8 @@
     <string>uni0137.glif</string>
     <key>uni013B</key>
     <string>uni013B_.glif</string>
+    <key>uni013B.ss15</key>
+    <string>uni013B_.ss15.glif</string>
     <key>uni013C</key>
     <string>uni013C_.glif</string>
     <key>uni0145</key>
@@ -1042,6 +1134,8 @@
     <string>uni0227.glif</string>
     <key>uni0228</key>
     <string>uni0228.glif</string>
+    <key>uni0228.ss15</key>
+    <string>uni0228.ss15.glif</string>
     <key>uni0229</key>
     <string>uni0229.glif</string>
     <key>uni022E</key>
@@ -1108,6 +1202,8 @@
     <string>uni1E_9E_.glif</string>
     <key>uni1EBC</key>
     <string>uni1E_B_C_.glif</string>
+    <key>uni1EBC.ss15</key>
+    <string>uni1E_B_C_.ss15.glif</string>
     <key>uni1EBD</key>
     <string>uni1E_B_D_.glif</string>
     <key>uni207A</key>

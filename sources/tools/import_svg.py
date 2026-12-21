@@ -82,13 +82,13 @@ def area(contour):
 
 def draw(glyph, svg_text, top=FRAME):
     cs = [clean(c) for c in contours(svg_text, top)]
-    # the outermost contour is the one with the largest absolute area
-    outer = max(cs, key=lambda c: abs(area(c)))
     pen = glyph.getPen()
     for c in cs:
         # the UFO keeps TrueType direction: outer contours clockwise (negative
-        # area), counters anticlockwise.  Contours inside the outer one are counters.
-        want_negative = c is outer or not _inside(c, outer)
+        # area), counters anticlockwise.  A contour inside an odd number of larger
+        # contours is a counter (several letters in one drawing each have their own).
+        depth = sum(1 for o in cs if o is not c and abs(area(o)) > abs(area(c)) and _inside(c, o))
+        want_negative = depth % 2 == 0
         is_negative = area(c) < 0
         target = ReverseContourPen(pen) if want_negative != is_negative else pen
         for op, args in c:

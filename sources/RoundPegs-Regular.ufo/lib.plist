@@ -67,6 +67,29 @@
       <string>t_t</string>
       <string>T_h</string>
       <string>k_s</string>
+      <string>P_v_t_period</string>
+      <string>L_d_period</string>
+      <string>L_d_period.ss15</string>
+      <string>B_d_period</string>
+      <string>S_t_d_period</string>
+      <string>S_t_r_period</string>
+      <string>P_d_period</string>
+      <string>R_d_period</string>
+      <string>R_e_c_d_period</string>
+      <string>R_e_c_d_period.ss15</string>
+      <string>R_e_g_d_period</string>
+      <string>R_e_g_d_period.ss15</string>
+      <string>E_s_t_period</string>
+      <string>E_s_t_period.ss15</string>
+      <string>S_t_period</string>
+      <string>L_t_d_period</string>
+      <string>E_s_t_d_period</string>
+      <string>E_s_t_d_period.ss15</string>
+      <string>C_o_period</string>
+      <string>M_r_s_period</string>
+      <string>M_r_period</string>
+      <string>D_r_period</string>
+      <string>C_o_period.ss15</string>
       <string>g</string>
       <string>h</string>
       <string>i</string>
@@ -223,6 +246,11 @@
       <string>four.ss10</string>
       <string>O.ss11</string>
       <string>U.ss12</string>
+      <string>C.ss15</string>
+      <string>E.ss15</string>
+      <string>F.ss15</string>
+      <string>J.ss15</string>
+      <string>L.ss15</string>
       <string>L.short</string>
       <string>at</string>
       <string>ampersand</string>
@@ -630,6 +658,26 @@
       <string>uni20A1</string>
       <string>uni20AE</string>
       <string>uni20B1</string>
+      <string>Ccedilla.ss15</string>
+      <string>Cacute.ss15</string>
+      <string>Ccircumflex.ss15</string>
+      <string>Cdotaccent.ss15</string>
+      <string>Ccaron.ss15</string>
+      <string>Egrave.ss15</string>
+      <string>Eacute.ss15</string>
+      <string>Ecircumflex.ss15</string>
+      <string>Edieresis.ss15</string>
+      <string>Emacron.ss15</string>
+      <string>Ebreve.ss15</string>
+      <string>Edotaccent.ss15</string>
+      <string>Eogonek.ss15</string>
+      <string>Ecaron.ss15</string>
+      <string>uni0228.ss15</string>
+      <string>uni1EBC.ss15</string>
+      <string>Jcircumflex.ss15</string>
+      <string>Lacute.ss15</string>
+      <string>uni013B.ss15</string>
+      <string>Ldot.ss15</string>
     </array>
     <key>public.openTypeMeta</key>
     <dict>
