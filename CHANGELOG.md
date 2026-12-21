@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.005
+- **`ss15` narrow capitals:** new 3-cell C E F J L together with the narrow N O U X Y from ss06–ss12, in one set, with their accented forms (Ç É Ĵ Ĺ Ļ Ŀ and more). Ł and Ľ keep their width, which their slash and wedge need
+- **Abbreviation ligatures** (`dlig`): Pvt. Ltd. Co. St. Str. Rd. Est. Estd. Std. Regd. Recd. Ld. Bd. Pd. Mr. Mrs. Dr. The capitals stay full size and the last letter is raised small over a bar or a dot that takes the place of the period. They form at the start of a word only, and with `ss15` on they use the narrow capitals
+- **Small 8** (⁸ ₈, ⅛ ⅜ ⅝ ⅞) redrawn with a pinched top and the counter low, so it keeps the 8's build
+- 674 glyphs, 543 characters
+
 ## 2.004
 - **Figures:** superiors and inferiors (`sups`, `subs`, `sinf`), numerators and denominators (`numr`, `dnom`) and fractions (`frac`, so 3/4 becomes a stacked fraction), all from the existing small digits. New small signs ⁿ ⁺ ⁻ ⁼ ⁽ ⁾ and ₊ ₋ ₌ ₍ ₎ (Ca²⁺, x⁽ⁿ⁺¹⁾), and the fractions ⅛ ⅜ ⅝ ⅞. The small 8 (⁸ ₈) is redrawn with an open waist so it reads at its size
 - **Ligatures:** ffi ffl fb fh fk tt join on by default (`liga`), and Th joins as a discretionary ligature (`dlig`)
