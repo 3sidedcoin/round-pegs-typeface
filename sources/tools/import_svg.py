@@ -8,7 +8,7 @@ cell of right sidebearing, like the Latin digits.
     python3 -I sources/tools/import_svg.py [--top N] NAME[=GLYPH]:U+XXXX[:after] ...
 
 NAME is the SVG basename in sources/svg (also the glyph name, unless =GLYPH
-gives another, e.g. ampersand-alt=ampersand.ss13), U+XXXX its code point (or -
+gives another, e.g. ampersand-alt=ampersand.ss08), U+XXXX its code point (or -
 for an unencoded alternate), and the optional third part a glyph to insert it
 after in the glyph order (defaults to the end).  An existing glyph of that name
 is replaced.

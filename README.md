@@ -3,7 +3,7 @@
 <!-- auto:pic-header -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/header-dark.png">
-  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 2.005: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
+  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 2.006: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
 </picture>
 <!-- /auto -->
 
@@ -15,12 +15,12 @@ since 2.000 lowercase letters have their own shapes.
 
 Designed by Tejas at [3 Sided Coin](https://3sided.co.in). Originally made for the game *Shade, Shade, Hide!!!*, then extended and released as a free, open typeface.
 
-**Version <!-- auto:version -->2.005<!-- /auto -->: <!-- auto:glyphs -->674<!-- /auto --> glyphs, <!-- auto:chars -->543<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
+**Version <!-- auto:version -->2.006<!-- /auto -->: <!-- auto:glyphs -->674<!-- /auto --> glyphs, <!-- auto:chars -->543<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
 
 <!-- auto:pic-demo -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/demo-dark.gif">
-  <img src="documentation/specimens/demo-light.gif" width="800" alt="Animation cycling one line, PIXEL BALLOON, LYNX VOLT. 2011, through four states: kerning and contextual alternates off, kerning on, contextual alternates on (the default), and all 15 stylistic sets on. Letters that changed from the previous state are in colour.">
+  <img src="documentation/specimens/demo-light.gif" width="800" alt="Animation cycling one line, PIXEL BALLOON, LYNX VOLT. 2011, through four states: kerning and contextual alternates off, kerning on, contextual alternates on (the default), and all 10 stylistic sets on. Letters that changed from the previous state are in colour.">
 </picture>
 <!-- /auto -->
 
@@ -31,7 +31,7 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-changes -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/changes-dark.png">
-  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 2.004 to 2.005, drawn in colour: 48 new glyphs (P_v_t_period L_d_period L_d_period (ss15) B_d_period S_t_d_period S_t_r_period P_d_period R_d_period R_e_c_d_period R_e_c_d_period (ss15) R_e_g_d_period R_e_g_d_period (ss15) E_s_t_period E_s_t_period (ss15) S_t_period L_t_d_period E_s_t_d_period E_s_t_d_period (ss15) C_o_period M_r_s_period M_r_period D_r_period C_o_period (ss15) C (ss15) E (ss15) F (ss15) J (ss15) L (ss15) Ç (ss15) Ć (ss15) Ĉ (ss15) Ċ (ss15) Č (ss15) È (ss15) É (ss15) Ê (ss15) Ë (ss15) Ē (ss15) Ĕ (ss15) Ė (ss15) Ę (ss15) Ě (ss15) Ȩ (ss15) Ẽ (ss15) Ĵ (ss15) Ĺ (ss15) Ļ (ss15) Ŀ (ss15)) and 7 redrawn (⁸ ₈ 8 (numr) ⅛ ⅜ ⅝ ⅞).">
+  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 2.004 to 2.006, drawn in colour: 48 new glyphs (P_v_t_period L_d_period L_d_period (ss10) B_d_period S_t_d_period S_t_r_period P_d_period R_d_period R_e_c_d_period R_e_c_d_period (ss10) R_e_g_d_period R_e_g_d_period (ss10) E_s_t_period E_s_t_period (ss10) S_t_period L_t_d_period E_s_t_d_period E_s_t_d_period (ss10) C_o_period M_r_s_period M_r_period D_r_period C_o_period (ss10) C (ss10) E (ss10) F (ss10) J (ss10) L (ss10) Ç (ss10) Ć (ss10) Ĉ (ss10) Ċ (ss10) Č (ss10) È (ss10) É (ss10) Ê (ss10) Ë (ss10) Ē (ss10) Ĕ (ss10) Ė (ss10) Ę (ss10) Ě (ss10) Ȩ (ss10) Ẽ (ss10) Ĵ (ss10) Ĺ (ss10) Ļ (ss10) Ŀ (ss10)) and 7 redrawn (⁸ ₈ 8 (numr) ⅛ ⅜ ⅝ ⅞).">
 </picture>
 <!-- /auto -->
 
@@ -91,16 +91,16 @@ Combining accents attach to any letter through OpenType `mark`, and a second acc
 
 Stacked accents (Lithuanian Ė́, Ū́ and similar) rise to 1.25 em above the baseline, above the 1.0 em ascender; very tight line-heights may clip them. A few tall glyphs (∑ ∏ ∫ ℓ ↕ and the fractions) run 1 cell below the baseline to 6 above, so use a line-height of at least 1.4.
 
-### <!-- auto:sets -->15<!-- /auto --> stylistic sets
+### <!-- auto:sets -->10<!-- /auto --> stylistic sets
 
 <!-- auto:pic-stylistic-sets -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/stylistic-sets-dark.png">
-  <img src="documentation/specimens/stylistic-sets-light.png" width="800" alt="Stylistic sets ss01 to ss15, one per row: the set's name, the default and the alternate shape, then a sample word with and without the set (ss01 Alternate R: RIVER; ss02 Alternate 1: 1111; ss03 Alternate B: BABY; ss04 Alternate P: PEPPER; ss05 Slim I: I, II; ss06 Narrow Y: YAY; ss07 Narrow X: TAXI; ss08 Narrow N: NINE; ss09 Slashed zero: 2000; ss10 Closed four: 44; ss11 Narrow O: ZONE; ss12 Narrow U: UNDO; ss13 Alternate ampersand: R&D; ss14 Alternate K: KAYAK; ss15 Narrow capitals: FLUENCY). Alternate shapes are shown in colour.">
+  <img src="documentation/specimens/stylistic-sets-light.png" width="800" alt="Stylistic sets ss01 to ss10, one per row: the set's name, the default and the alternate shape, then a sample word with and without the set (ss01 Alternate R: RIVER; ss02 Alternate 1: 1111; ss03 Alternate B: BABY; ss04 Alternate P: PEPPER; ss05 Slim I: I, II; ss06 Slashed zero: 2000; ss07 Closed four: 44; ss08 Alternate ampersand: R&D; ss09 Alternate K: KAYAK; ss10 Narrow capitals: JOLLY FLUX). Alternate shapes are shown in colour.">
 </picture>
 <!-- /auto -->
 
-**Stylistic alternates**, each in its own set so you can mix them: `ss01` alternate R, `ss02` alternate 1 (with matching ¹ and ₁), `ss03` alternate B, `ss04` alternate P (all three with a square top-left and a notched right side), `ss05` slim I (one cell wide), `ss06` narrow Y, `ss07` narrow X, `ss08` narrow N, `ss09` slashed zero, `ss10` closed four, `ss11` narrow O, `ss12` narrow U, `ss13` alternate ampersand, `ss14` alternate K and `ss15` narrow capitals (3-cell C E F J L with the narrow N O U X Y, all in one set; the abbreviation ligatures follow it). The accented forms of R, I, Y, N, O, U, K, C, E, J and L have alternates too. In CSS: `font-feature-settings: "ss01", "ss05";`.
+**Stylistic alternates**, each in its own set so you can mix them: `ss01` alternate R, `ss02` alternate 1 (with matching ¹ and ₁), `ss03` alternate B, `ss04` alternate P (all three with a square top-left and a notched right side), `ss05` slim I (one cell wide), `ss06` slashed zero, `ss07` closed four, `ss08` alternate ampersand, `ss09` alternate K and `ss10` narrow capitals (C E F J L N O U X Y, all one cell narrower, in one set; the abbreviation ligatures follow it). The accented forms of R, I, Y, N, O, U, K, C, E, J and L have alternates too. In CSS: `font-feature-settings: "ss01", "ss05";`.
 
 ### In use
 
@@ -118,7 +118,7 @@ Latin letters, Latin and Gujarati digits and the arrows share one grid, so a boa
 <!-- auto:pic-languages -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/languages-dark.png">
-  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 349 languages fully supported, and 16 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 2.005.">
+  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 349 languages fully supported, and 16 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 2.006.">
 </picture>
 <!-- /auto -->
 
@@ -138,7 +138,7 @@ Latin Core and Latin Kernel in full, and 97 of the 110 characters in Google Font
 <!-- auto:pic-charset -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/charset-dark.png">
-  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 2.005: every glyph with ink, 671 in all, grouped as letters (80), accented letters (213), figures (39), gujarati digits (10), punctuation (52), currency (25), maths (35), arrows (12), symbols (38), accents and marks (29), alternates (138). Glyphs added since 2.004 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 48 new, 7 redrawn.">
+  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 2.006: every glyph with ink, 671 in all, grouped as letters (80), accented letters (213), figures (39), gujarati digits (10), punctuation (52), currency (25), maths (35), arrows (12), symbols (38), accents and marks (29), alternates (138). Glyphs added since 2.004 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 48 new, 7 redrawn.">
 </picture>
 <!-- /auto -->
 

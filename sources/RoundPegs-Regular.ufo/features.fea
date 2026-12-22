@@ -36,18 +36,18 @@ feature mark {
   pos base J <anchor 512 0> mark @RIGHT;
   pos base K <anchor 256 0> mark @TOP;
   pos base K <anchor 512 0> mark @RIGHT;
-  pos base K.ss14 <anchor 256 0> mark @TOP;
-  pos base K.ss14 <anchor 512 0> mark @RIGHT;
-  pos base C.ss15 <anchor 192 0> mark @TOP;
-  pos base C.ss15 <anchor 384 0> mark @RIGHT;
-  pos base E.ss15 <anchor 192 0> mark @TOP;
-  pos base E.ss15 <anchor 384 0> mark @RIGHT;
-  pos base F.ss15 <anchor 192 0> mark @TOP;
-  pos base F.ss15 <anchor 384 0> mark @RIGHT;
-  pos base J.ss15 <anchor 192 0> mark @TOP;
-  pos base J.ss15 <anchor 384 0> mark @RIGHT;
-  pos base L.ss15 <anchor 192 0> mark @TOP;
-  pos base L.ss15 <anchor 384 0> mark @RIGHT;
+  pos base K.ss09 <anchor 256 0> mark @TOP;
+  pos base K.ss09 <anchor 512 0> mark @RIGHT;
+  pos base C.ss10 <anchor 192 0> mark @TOP;
+  pos base C.ss10 <anchor 384 0> mark @RIGHT;
+  pos base E.ss10 <anchor 192 0> mark @TOP;
+  pos base E.ss10 <anchor 384 0> mark @RIGHT;
+  pos base F.ss10 <anchor 192 0> mark @TOP;
+  pos base F.ss10 <anchor 384 0> mark @RIGHT;
+  pos base J.ss10 <anchor 192 0> mark @TOP;
+  pos base J.ss10 <anchor 384 0> mark @RIGHT;
+  pos base L.ss10 <anchor 192 0> mark @TOP;
+  pos base L.ss10 <anchor 384 0> mark @RIGHT;
   pos base L <anchor 256 0> mark @TOP;
   pos base L <anchor 512 0> mark @RIGHT;
   pos base M <anchor 320 0> mark @TOP;
@@ -86,16 +86,16 @@ feature mark {
   pos base P.ss04 <anchor 512 0> mark @RIGHT;
   pos base I.ss05 <anchor 64 0> mark @TOP;
   pos base I.ss05 <anchor 128 0> mark @RIGHT;
-  pos base Y.ss06 <anchor 192 0> mark @TOP;
-  pos base Y.ss06 <anchor 384 0> mark @RIGHT;
-  pos base X.ss07 <anchor 192 0> mark @TOP;
-  pos base X.ss07 <anchor 384 0> mark @RIGHT;
-  pos base N.ss08 <anchor 256 0> mark @TOP;
-  pos base N.ss08 <anchor 512 0> mark @RIGHT;
-  pos base O.ss11 <anchor 256 0> mark @TOP;
-  pos base O.ss11 <anchor 512 0> mark @RIGHT;
-  pos base U.ss12 <anchor 256 0> mark @TOP;
-  pos base U.ss12 <anchor 512 0> mark @RIGHT;
+  pos base Y.ss10 <anchor 192 0> mark @TOP;
+  pos base Y.ss10 <anchor 384 0> mark @RIGHT;
+  pos base X.ss10 <anchor 192 0> mark @TOP;
+  pos base X.ss10 <anchor 384 0> mark @RIGHT;
+  pos base N.ss10 <anchor 256 0> mark @TOP;
+  pos base N.ss10 <anchor 512 0> mark @RIGHT;
+  pos base O.ss10 <anchor 256 0> mark @TOP;
+  pos base O.ss10 <anchor 512 0> mark @RIGHT;
+  pos base U.ss10 <anchor 256 0> mark @TOP;
+  pos base U.ss10 <anchor 512 0> mark @RIGHT;
   pos base Aogonek <anchor 256 0> mark @TOP;
   pos base Aogonek <anchor 512 0> mark @RIGHT;
   pos base Edotaccent <anchor 256 256> mark @TOP;
@@ -119,7 +119,7 @@ feature mkmk {
 } mkmk;
 
 table GDEF {
-  GlyphClassDef [A B C D E F G H I J K L M N O P Q R S T U V W X Y Z R.ss01 B.ss03 P.ss04 I.ss05 Y.ss06 X.ss07 N.ss08 O.ss11 U.ss12 K.ss14 C.ss15 E.ss15 F.ss15 J.ss15 L.ss15 Aogonek Edotaccent Eogonek Iogonek Idotaccent Umacron Uogonek uni25CC a b c d e f g h i j k l m n o p q r s t u v w x y z dotlessi uni0237 aogonek eogonek iogonek uogonek umacron edotaccent], [f_f f_i f_l f_f_i f_f_l f_b f_h f_k t_t T_h k_s R_e_c_d_period R_e_g_d_period E_s_t_d_period P_v_t_period S_t_d_period E_s_t_period S_t_r_period L_t_d_period L_d_period B_d_period P_d_period R_d_period S_t_period C_o_period M_r_s_period M_r_period D_r_period L_d_period.ss15 R_e_c_d_period.ss15 R_e_g_d_period.ss15 E_s_t_period.ss15 E_s_t_d_period.ss15 C_o_period.ss15], [gravecomb acutecomb uni0302 tildecomb uni0308 uni0304 uni0306 uni0307 uni030B uni030C uni030A uni0326 uni0327 uni0328], ;
+  GlyphClassDef [A B C D E F G H I J K L M N O P Q R S T U V W X Y Z R.ss01 B.ss03 P.ss04 I.ss05 Y.ss10 X.ss10 N.ss10 O.ss10 U.ss10 K.ss09 C.ss10 E.ss10 F.ss10 J.ss10 L.ss10 Aogonek Edotaccent Eogonek Iogonek Idotaccent Umacron Uogonek uni25CC a b c d e f g h i j k l m n o p q r s t u v w x y z dotlessi uni0237 aogonek eogonek iogonek uogonek umacron edotaccent], [f_f f_i f_l f_f_i f_f_l f_b f_h f_k t_t T_h k_s R_e_c_d_period R_e_g_d_period E_s_t_d_period P_v_t_period S_t_d_period E_s_t_period S_t_r_period L_t_d_period L_d_period B_d_period P_d_period R_d_period S_t_period C_o_period M_r_s_period M_r_period D_r_period L_d_period.ss10 R_e_c_d_period.ss10 R_e_g_d_period.ss10 E_s_t_period.ss10 E_s_t_d_period.ss10 C_o_period.ss10], [gravecomb acutecomb uni0302 tildecomb uni0308 uni0304 uni0306 uni0307 uni030B uni030C uni030A uni0326 uni0327 uni0328], ;
 } GDEF;
 feature ss01 {
   featureNames { name "Alternate R"; };
@@ -162,149 +162,92 @@ feature ss05 {
 } ss05;
 
 feature ss06 {
-  featureNames { name "Narrow Y"; };
-  sub Y by Y.ss06;
-  sub Yacute by Yacute.ss06;
-  sub Ycircumflex by Ycircumflex.ss06;
-  sub Ydieresis by Ydieresis.ss06;
-  sub uni0232 by uni0232.ss06;
-  sub Ygrave by Ygrave.ss06;
+  featureNames { name "Slashed zero"; };
+  sub zero by zero.ss06;
 } ss06;
 
 feature ss07 {
-  featureNames { name "Narrow X"; };
-  sub X by X.ss07;
+  featureNames { name "Closed four"; };
+  sub four by four.ss07;
 } ss07;
 
 feature ss08 {
-  featureNames { name "Narrow N"; };
-  sub N by N.ss08;
-  sub Ntilde by Ntilde.ss08;
-  sub Nacute by Nacute.ss08;
-  sub uni0145 by uni0145.ss08;
-  sub Ncaron by Ncaron.ss08;
-  sub uni01F8 by uni01F8.ss08;
+  featureNames { name "Alternate ampersand"; };
+  sub ampersand by ampersand.ss08;
 } ss08;
 
 feature ss09 {
-  featureNames { name "Slashed zero"; };
-  sub zero by zero.ss09;
+  featureNames { name "Alternate K"; };
+  sub K by K.ss09;
+  sub uni0136 by uni0136.ss09;
+  sub uni01E8 by uni01E8.ss09;
 } ss09;
 
 feature ss10 {
-  featureNames { name "Closed four"; };
-  sub four by four.ss10;
-} ss10;
-
-feature ss11 {
-  featureNames { name "Narrow O"; };
-  sub O by O.ss11;
-  sub Ograve by Ograve.ss11;
-  sub Oacute by Oacute.ss11;
-  sub Ocircumflex by Ocircumflex.ss11;
-  sub Otilde by Otilde.ss11;
-  sub Odieresis by Odieresis.ss11;
-  sub Omacron by Omacron.ss11;
-  sub Obreve by Obreve.ss11;
-  sub Ohungarumlaut by Ohungarumlaut.ss11;
-  sub uni01D1 by uni01D1.ss11;
-  sub uni01EA by uni01EA.ss11;
-  sub uni022E by uni022E.ss11;
-} ss11;
-
-feature ss12 {
-  featureNames { name "Narrow U"; };
-  sub U by U.ss12;
-  sub Ugrave by Ugrave.ss12;
-  sub Uacute by Uacute.ss12;
-  sub Ucircumflex by Ucircumflex.ss12;
-  sub Udieresis by Udieresis.ss12;
-  sub Utilde by Utilde.ss12;
-  sub Umacron by Umacron.ss12;
-  sub Ubreve by Ubreve.ss12;
-  sub Uring by Uring.ss12;
-  sub Uhungarumlaut by Uhungarumlaut.ss12;
-  sub Uogonek by Uogonek.ss12;
-  sub uni01D3 by uni01D3.ss12;
-} ss12;
-
-feature ss13 {
-  featureNames { name "Alternate ampersand"; };
-  sub ampersand by ampersand.ss13;
-} ss13;
-
-feature ss14 {
-  featureNames { name "Alternate K"; };
-  sub K by K.ss14;
-  sub uni0136 by uni0136.ss14;
-  sub uni01E8 by uni01E8.ss14;
-} ss14;
-
-feature ss15 {
   featureNames { name "Narrow capitals"; };
-  sub C by C.ss15;
-  sub Cacute by Cacute.ss15;
-  sub Ccaron by Ccaron.ss15;
-  sub Ccedilla by Ccedilla.ss15;
-  sub Ccircumflex by Ccircumflex.ss15;
-  sub Cdotaccent by Cdotaccent.ss15;
-  sub E by E.ss15;
-  sub Eacute by Eacute.ss15;
-  sub Ebreve by Ebreve.ss15;
-  sub Ecaron by Ecaron.ss15;
-  sub Ecircumflex by Ecircumflex.ss15;
-  sub Edieresis by Edieresis.ss15;
-  sub Edotaccent by Edotaccent.ss15;
-  sub Egrave by Egrave.ss15;
-  sub Emacron by Emacron.ss15;
-  sub Eogonek by Eogonek.ss15;
-  sub F by F.ss15;
-  sub J by J.ss15;
-  sub Jcircumflex by Jcircumflex.ss15;
-  sub L by L.ss15;
-  sub Lacute by Lacute.ss15;
-  sub Ldot by Ldot.ss15;
-  sub N by N.ss08;
-  sub Nacute by Nacute.ss08;
-  sub Ncaron by Ncaron.ss08;
-  sub Ntilde by Ntilde.ss08;
-  sub O by O.ss11;
-  sub Oacute by Oacute.ss11;
-  sub Obreve by Obreve.ss11;
-  sub Ocircumflex by Ocircumflex.ss11;
-  sub Odieresis by Odieresis.ss11;
-  sub Ograve by Ograve.ss11;
-  sub Ohungarumlaut by Ohungarumlaut.ss11;
-  sub Omacron by Omacron.ss11;
-  sub Otilde by Otilde.ss11;
-  sub U by U.ss12;
-  sub Uacute by Uacute.ss12;
-  sub Ubreve by Ubreve.ss12;
-  sub Ucircumflex by Ucircumflex.ss12;
-  sub Udieresis by Udieresis.ss12;
-  sub Ugrave by Ugrave.ss12;
-  sub Uhungarumlaut by Uhungarumlaut.ss12;
-  sub Umacron by Umacron.ss12;
-  sub Uogonek by Uogonek.ss12;
-  sub Uring by Uring.ss12;
-  sub Utilde by Utilde.ss12;
-  sub X by X.ss07;
-  sub Y by Y.ss06;
-  sub Yacute by Yacute.ss06;
-  sub Ycircumflex by Ycircumflex.ss06;
-  sub Ydieresis by Ydieresis.ss06;
-  sub Ygrave by Ygrave.ss06;
-  sub uni013B by uni013B.ss15;
-  sub uni0145 by uni0145.ss08;
-  sub uni01D1 by uni01D1.ss11;
-  sub uni01D3 by uni01D3.ss12;
-  sub uni01EA by uni01EA.ss11;
-  sub uni01F8 by uni01F8.ss08;
-  sub uni0228 by uni0228.ss15;
-  sub uni022E by uni022E.ss11;
-  sub uni0232 by uni0232.ss06;
-  sub uni1EBC by uni1EBC.ss15;
-} ss15;
+  sub C by C.ss10;
+  sub Cacute by Cacute.ss10;
+  sub Ccaron by Ccaron.ss10;
+  sub Ccedilla by Ccedilla.ss10;
+  sub Ccircumflex by Ccircumflex.ss10;
+  sub Cdotaccent by Cdotaccent.ss10;
+  sub E by E.ss10;
+  sub Eacute by Eacute.ss10;
+  sub Ebreve by Ebreve.ss10;
+  sub Ecaron by Ecaron.ss10;
+  sub Ecircumflex by Ecircumflex.ss10;
+  sub Edieresis by Edieresis.ss10;
+  sub Edotaccent by Edotaccent.ss10;
+  sub Egrave by Egrave.ss10;
+  sub Emacron by Emacron.ss10;
+  sub Eogonek by Eogonek.ss10;
+  sub F by F.ss10;
+  sub J by J.ss10;
+  sub Jcircumflex by Jcircumflex.ss10;
+  sub L by L.ss10;
+  sub Lacute by Lacute.ss10;
+  sub Ldot by Ldot.ss10;
+  sub N by N.ss10;
+  sub Nacute by Nacute.ss10;
+  sub Ncaron by Ncaron.ss10;
+  sub Ntilde by Ntilde.ss10;
+  sub O by O.ss10;
+  sub Oacute by Oacute.ss10;
+  sub Obreve by Obreve.ss10;
+  sub Ocircumflex by Ocircumflex.ss10;
+  sub Odieresis by Odieresis.ss10;
+  sub Ograve by Ograve.ss10;
+  sub Ohungarumlaut by Ohungarumlaut.ss10;
+  sub Omacron by Omacron.ss10;
+  sub Otilde by Otilde.ss10;
+  sub U by U.ss10;
+  sub Uacute by Uacute.ss10;
+  sub Ubreve by Ubreve.ss10;
+  sub Ucircumflex by Ucircumflex.ss10;
+  sub Udieresis by Udieresis.ss10;
+  sub Ugrave by Ugrave.ss10;
+  sub Uhungarumlaut by Uhungarumlaut.ss10;
+  sub Umacron by Umacron.ss10;
+  sub Uogonek by Uogonek.ss10;
+  sub Uring by Uring.ss10;
+  sub Utilde by Utilde.ss10;
+  sub X by X.ss10;
+  sub Y by Y.ss10;
+  sub Yacute by Yacute.ss10;
+  sub Ycircumflex by Ycircumflex.ss10;
+  sub Ydieresis by Ydieresis.ss10;
+  sub Ygrave by Ygrave.ss10;
+  sub uni013B by uni013B.ss10;
+  sub uni0145 by uni0145.ss10;
+  sub uni01D1 by uni01D1.ss10;
+  sub uni01D3 by uni01D3.ss10;
+  sub uni01EA by uni01EA.ss10;
+  sub uni01F8 by uni01F8.ss10;
+  sub uni0228 by uni0228.ss10;
+  sub uni022E by uni022E.ss10;
+  sub uni0232 by uni0232.ss10;
+  sub uni1EBC by uni1EBC.ss10;
+} ss10;
 
 feature liga {
   sub f f i by f_f_i;
@@ -319,43 +262,43 @@ feature liga {
 } liga;
 
 # Abbreviations (tejas's drawings, 2026-12-21): the typed period becomes the bar under d, the dot under t/T/o.
-# Only at the start of a word, so Best. or MoSt. stay as letters. ss15 swaps in the narrow-capital versions afterwards.
-@DL_PRE = [A AE Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring Atilde B B.ss03 C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent D Dcaron E Eacute Ebreve Ecaron Ecircumflex Edieresis Edotaccent Egrave Emacron Eng Eogonek Eth Ezh F G Gbar Gbreve Gcaron Gcircumflex Gdotaccent H Hbar Hcircumflex I I.ss05 IJ Iacute Iacute.ss05 Ibreve Ibreve.ss05 Icircumflex Icircumflex.ss05 Idieresis Idieresis.ss05 Idotaccent Idotaccent.ss05 Igrave Igrave.ss05 Imacron Imacron.ss05 Iogonek Iogonek.ss05 Itilde Itilde.ss05 J Jcircumflex K K.ss14 L L.short Lacute Lcaron Ldot Lslash M N N.ss08 Nacute Nacute.ss08 Ncaron Ncaron.ss08 Ntilde Ntilde.ss08 O O.ss11 OE Oacute Oacute.ss11 Obreve Obreve.ss11 Ocircumflex Ocircumflex.ss11 Odieresis Odieresis.ss11 Ograve Ograve.ss11 Ohungarumlaut Ohungarumlaut.ss11 Omacron Omacron.ss11 Oslash Oslashacute Otilde Otilde.ss11 P P.ss04 Q R R.ss01 Racute Racute.ss01 Rcaron Rcaron.ss01 S Sacute Scaron Scedilla Scircumflex T Tbar Tcaron Thorn U U.ss12 Uacute Uacute.ss12 Ubreve Ubreve.ss12 Ucircumflex Ucircumflex.ss12 Udieresis Udieresis.ss12 Ugrave Ugrave.ss12 Uhungarumlaut Uhungarumlaut.ss12 Umacron Umacron.ss12 Uogonek Uogonek.ss12 Uring Uring.ss12 Utilde Utilde.ss12 V W Wacute Wcircumflex Wdieresis Wgrave X X.ss07 Y Y.ss06 Yacute Yacute.ss06 Ycircumflex Ycircumflex.ss06 Ydieresis Ydieresis.ss06 Ygrave Ygrave.ss06 Z Zacute Zcaron Zdotaccent caron circumflex florin mu ordfeminine ordmasculine pi quoteleft quotesingle uni0122 uni0136 uni0136.ss14 uni013B uni0145 uni0145.ss08 uni0156 uni0156.ss01 uni0162 uni01CD uni01CF uni01CF.ss05 uni01D1 uni01D1.ss11 uni01D3 uni01D3.ss12 uni01E8 uni01E8.ss14 uni01EA uni01EA.ss11 uni01EE uni01F4 uni01F8 uni01F8.ss08 uni0218 uni021A uni021E uni0226 uni0228 uni022E uni022E.ss11 uni0232 uni0232.ss06 uni1E9E uni1EBC uni2113 uni2126 uni2206 C.ss15 Ccedilla.ss15 Cacute.ss15 Ccircumflex.ss15 Cdotaccent.ss15 Ccaron.ss15 E.ss15 Egrave.ss15 Eacute.ss15 Ecircumflex.ss15 Edieresis.ss15 Emacron.ss15 Ebreve.ss15 Edotaccent.ss15 Eogonek.ss15 Ecaron.ss15 uni0228.ss15 uni1EBC.ss15 F.ss15 J.ss15 Jcircumflex.ss15 L.ss15 Lacute.ss15 uni013B.ss15 Ldot.ss15 a b c d e f g h i j k l m n o p q r s t u v w x y z];
+# Only at the start of a word, so Best. or MoSt. stay as letters. ss10 swaps in the narrow-capital versions afterwards.
+@DL_PRE = [A AE Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring Atilde B B.ss03 C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent D Dcaron E Eacute Ebreve Ecaron Ecircumflex Edieresis Edotaccent Egrave Emacron Eng Eogonek Eth Ezh F G Gbar Gbreve Gcaron Gcircumflex Gdotaccent H Hbar Hcircumflex I I.ss05 IJ Iacute Iacute.ss05 Ibreve Ibreve.ss05 Icircumflex Icircumflex.ss05 Idieresis Idieresis.ss05 Idotaccent Idotaccent.ss05 Igrave Igrave.ss05 Imacron Imacron.ss05 Iogonek Iogonek.ss05 Itilde Itilde.ss05 J Jcircumflex K K.ss09 L L.short Lacute Lcaron Ldot Lslash M N N.ss10 Nacute Nacute.ss10 Ncaron Ncaron.ss10 Ntilde Ntilde.ss10 O O.ss10 OE Oacute Oacute.ss10 Obreve Obreve.ss10 Ocircumflex Ocircumflex.ss10 Odieresis Odieresis.ss10 Ograve Ograve.ss10 Ohungarumlaut Ohungarumlaut.ss10 Omacron Omacron.ss10 Oslash Oslashacute Otilde Otilde.ss10 P P.ss04 Q R R.ss01 Racute Racute.ss01 Rcaron Rcaron.ss01 S Sacute Scaron Scedilla Scircumflex T Tbar Tcaron Thorn U U.ss10 Uacute Uacute.ss10 Ubreve Ubreve.ss10 Ucircumflex Ucircumflex.ss10 Udieresis Udieresis.ss10 Ugrave Ugrave.ss10 Uhungarumlaut Uhungarumlaut.ss10 Umacron Umacron.ss10 Uogonek Uogonek.ss10 Uring Uring.ss10 Utilde Utilde.ss10 V W Wacute Wcircumflex Wdieresis Wgrave X X.ss10 Y Y.ss10 Yacute Yacute.ss10 Ycircumflex Ycircumflex.ss10 Ydieresis Ydieresis.ss10 Ygrave Ygrave.ss10 Z Zacute Zcaron Zdotaccent caron circumflex florin mu ordfeminine ordmasculine pi quoteleft quotesingle uni0122 uni0136 uni0136.ss09 uni013B uni0145 uni0145.ss10 uni0156 uni0156.ss01 uni0162 uni01CD uni01CF uni01CF.ss05 uni01D1 uni01D1.ss10 uni01D3 uni01D3.ss10 uni01E8 uni01E8.ss09 uni01EA uni01EA.ss10 uni01EE uni01F4 uni01F8 uni01F8.ss10 uni0218 uni021A uni021E uni0226 uni0228 uni022E uni022E.ss10 uni0232 uni0232.ss10 uni1E9E uni1EBC uni2113 uni2126 uni2206 C.ss10 Ccedilla.ss10 Cacute.ss10 Ccircumflex.ss10 Cdotaccent.ss10 Ccaron.ss10 E.ss10 Egrave.ss10 Eacute.ss10 Ecircumflex.ss10 Edieresis.ss10 Emacron.ss10 Ebreve.ss10 Edotaccent.ss10 Eogonek.ss10 Ecaron.ss10 uni0228.ss10 uni1EBC.ss10 F.ss10 J.ss10 Jcircumflex.ss10 L.ss10 Lacute.ss10 uni013B.ss10 Ldot.ss10 a b c d e f g h i j k l m n o p q r s t u v w x y z];
 lookup dlig_abbr {
   ignore sub @DL_PRE M' r' s' period';
   ignore sub @DL_PRE M' r' period';
   ignore sub @DL_PRE D' r' period';
   ignore sub @DL_PRE R' e' c' d' period';
   ignore sub @DL_PRE R' e' g' d' period';
-  ignore sub @DL_PRE [E E.ss15]' s' t' d' period';
+  ignore sub @DL_PRE [E E.ss10]' s' t' d' period';
   ignore sub @DL_PRE P' v' t' period';
   ignore sub @DL_PRE S' t' d' period';
-  ignore sub @DL_PRE [E E.ss15]' s' t' period';
+  ignore sub @DL_PRE [E E.ss10]' s' t' period';
   ignore sub @DL_PRE S' t' r' period';
-  ignore sub @DL_PRE [L L.ss15]' t' d' period';
-  ignore sub @DL_PRE [L L.ss15]' d' period';
+  ignore sub @DL_PRE [L L.ss10]' t' d' period';
+  ignore sub @DL_PRE [L L.ss10]' d' period';
   ignore sub @DL_PRE B' d' period';
   ignore sub @DL_PRE P' d' period';
   ignore sub @DL_PRE R' d' period';
   ignore sub @DL_PRE S' t' period';
-  ignore sub @DL_PRE [C C.ss15]' o' period';
+  ignore sub @DL_PRE [C C.ss10]' o' period';
   sub M' r' s' period' by M_r_s_period;
   sub M' r' period' by M_r_period;
   sub D' r' period' by D_r_period;
   sub R' e' c' d' period' by R_e_c_d_period;
   sub R' e' g' d' period' by R_e_g_d_period;
-  sub [E E.ss15]' s' t' d' period' by E_s_t_d_period;
+  sub [E E.ss10]' s' t' d' period' by E_s_t_d_period;
   sub P' v' t' period' by P_v_t_period;
   sub S' t' d' period' by S_t_d_period;
-  sub [E E.ss15]' s' t' period' by E_s_t_period;
+  sub [E E.ss10]' s' t' period' by E_s_t_period;
   sub S' t' r' period' by S_t_r_period;
-  sub [L L.ss15]' t' d' period' by L_t_d_period;
-  sub [L L.ss15]' d' period' by L_d_period;
+  sub [L L.ss10]' t' d' period' by L_t_d_period;
+  sub [L L.ss10]' d' period' by L_d_period;
   sub B' d' period' by B_d_period;
   sub P' d' period' by P_d_period;
   sub R' d' period' by R_d_period;
   sub S' t' period' by S_t_period;
-  sub [C C.ss15]' o' period' by C_o_period;
+  sub [C C.ss10]' o' period' by C_o_period;
 } dlig_abbr;
 
 feature dlig {
@@ -364,15 +307,15 @@ feature dlig {
   sub k s by k_s;
 } dlig;
 
-feature ss15 {
+feature ss10 {
   # after the abbreviation dligs: their capitals follow the narrow set
-  sub L_d_period by L_d_period.ss15;
-  sub R_e_c_d_period by R_e_c_d_period.ss15;
-  sub R_e_g_d_period by R_e_g_d_period.ss15;
-  sub E_s_t_period by E_s_t_period.ss15;
-  sub E_s_t_d_period by E_s_t_d_period.ss15;
-  sub C_o_period by C_o_period.ss15;
-} ss15;
+  sub L_d_period by L_d_period.ss10;
+  sub R_e_c_d_period by R_e_c_d_period.ss10;
+  sub R_e_g_d_period by R_e_g_d_period.ss10;
+  sub E_s_t_period by E_s_t_period.ss10;
+  sub E_s_t_d_period by E_s_t_d_period.ss10;
+  sub C_o_period by C_o_period.ss10;
+} ss10;
 
 # Superscript and subscript figures from the existing small digits (2026-12-18)
 @FIG = [zero one two three four five six seven eight nine];
@@ -446,11 +389,11 @@ feature tnum {
   sub one.ss02.pnum by one.ss02;
 } tnum;
 
-@LETTER = [A AE Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring Atilde B B.ss03 C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent D Dcaron E Eacute Ebreve Ecaron Ecircumflex Edieresis Edotaccent Egrave Emacron Eng Eogonek Eth Ezh F G Gbar Gbreve Gcaron Gcircumflex Gdotaccent H Hbar Hcircumflex I I.ss05 IJ Iacute Iacute.ss05 Ibreve Ibreve.ss05 Icircumflex Icircumflex.ss05 Idieresis Idieresis.ss05 Idotaccent Idotaccent.ss05 Igrave Igrave.ss05 Imacron Imacron.ss05 Iogonek Iogonek.ss05 Itilde Itilde.ss05 J Jcircumflex K K.ss14 L L.short Lacute Lcaron Ldot Lslash M N N.ss08 Nacute Nacute.ss08 Ncaron Ncaron.ss08 Ntilde Ntilde.ss08 O O.ss11 OE Oacute Oacute.ss11 Obreve Obreve.ss11 Ocircumflex Ocircumflex.ss11 Odieresis Odieresis.ss11 Ograve Ograve.ss11 Ohungarumlaut Ohungarumlaut.ss11 Omacron Omacron.ss11 Oslash Oslashacute Otilde Otilde.ss11 P P.ss04 Q R R.ss01 Racute Racute.ss01 Rcaron Rcaron.ss01 S Sacute Scaron Scedilla Scircumflex T Tbar Tcaron Thorn U U.ss12 Uacute Uacute.ss12 Ubreve Ubreve.ss12 Ucircumflex Ucircumflex.ss12 Udieresis Udieresis.ss12 Ugrave Ugrave.ss12 Uhungarumlaut Uhungarumlaut.ss12 Umacron Umacron.ss12 Uogonek Uogonek.ss12 Uring Uring.ss12 Utilde Utilde.ss12 V W Wacute Wcircumflex Wdieresis Wgrave X X.ss07 Y Y.ss06 Yacute Yacute.ss06 Ycircumflex Ycircumflex.ss06 Ydieresis Ydieresis.ss06 Ygrave Ygrave.ss06 Z Zacute Zcaron Zdotaccent caron circumflex florin mu ordfeminine ordmasculine pi quoteleft quotesingle uni0122 uni0136 uni0136.ss14 uni013B uni0145 uni0145.ss08 uni0156 uni0156.ss01 uni0162 uni01CD uni01CF uni01CF.ss05 uni01D1 uni01D1.ss11 uni01D3 uni01D3.ss12 uni01E8 uni01E8.ss14 uni01EA uni01EA.ss11 uni01EE uni01F4 uni01F8 uni01F8.ss08 uni0218 uni021A uni021E uni0226 uni0228 uni022E uni022E.ss11 uni0232 uni0232.ss06 uni1E9E uni1EBC uni2113 uni2126 uni2206 C.ss15 Ccedilla.ss15 Cacute.ss15 Ccircumflex.ss15 Cdotaccent.ss15 Ccaron.ss15 E.ss15 Egrave.ss15 Eacute.ss15 Ecircumflex.ss15 Edieresis.ss15 Emacron.ss15 Ebreve.ss15 Edotaccent.ss15 Eogonek.ss15 Ecaron.ss15 uni0228.ss15 uni1EBC.ss15 F.ss15 J.ss15 Jcircumflex.ss15 L.ss15 Lacute.ss15 uni013B.ss15 Ldot.ss15];
+@LETTER = [A AE Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring Atilde B B.ss03 C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent D Dcaron E Eacute Ebreve Ecaron Ecircumflex Edieresis Edotaccent Egrave Emacron Eng Eogonek Eth Ezh F G Gbar Gbreve Gcaron Gcircumflex Gdotaccent H Hbar Hcircumflex I I.ss05 IJ Iacute Iacute.ss05 Ibreve Ibreve.ss05 Icircumflex Icircumflex.ss05 Idieresis Idieresis.ss05 Idotaccent Idotaccent.ss05 Igrave Igrave.ss05 Imacron Imacron.ss05 Iogonek Iogonek.ss05 Itilde Itilde.ss05 J Jcircumflex K K.ss09 L L.short Lacute Lcaron Ldot Lslash M N N.ss10 Nacute Nacute.ss10 Ncaron Ncaron.ss10 Ntilde Ntilde.ss10 O O.ss10 OE Oacute Oacute.ss10 Obreve Obreve.ss10 Ocircumflex Ocircumflex.ss10 Odieresis Odieresis.ss10 Ograve Ograve.ss10 Ohungarumlaut Ohungarumlaut.ss10 Omacron Omacron.ss10 Oslash Oslashacute Otilde Otilde.ss10 P P.ss04 Q R R.ss01 Racute Racute.ss01 Rcaron Rcaron.ss01 S Sacute Scaron Scedilla Scircumflex T Tbar Tcaron Thorn U U.ss10 Uacute Uacute.ss10 Ubreve Ubreve.ss10 Ucircumflex Ucircumflex.ss10 Udieresis Udieresis.ss10 Ugrave Ugrave.ss10 Uhungarumlaut Uhungarumlaut.ss10 Umacron Umacron.ss10 Uogonek Uogonek.ss10 Uring Uring.ss10 Utilde Utilde.ss10 V W Wacute Wcircumflex Wdieresis Wgrave X X.ss10 Y Y.ss10 Yacute Yacute.ss10 Ycircumflex Ycircumflex.ss10 Ydieresis Ydieresis.ss10 Ygrave Ygrave.ss10 Z Zacute Zcaron Zdotaccent caron circumflex florin mu ordfeminine ordmasculine pi quoteleft quotesingle uni0122 uni0136 uni0136.ss09 uni013B uni0145 uni0145.ss10 uni0156 uni0156.ss01 uni0162 uni01CD uni01CF uni01CF.ss05 uni01D1 uni01D1.ss10 uni01D3 uni01D3.ss10 uni01E8 uni01E8.ss09 uni01EA uni01EA.ss10 uni01EE uni01F4 uni01F8 uni01F8.ss10 uni0218 uni021A uni021E uni0226 uni0228 uni022E uni022E.ss10 uni0232 uni0232.ss10 uni1E9E uni1EBC uni2113 uni2126 uni2206 C.ss10 Ccedilla.ss10 Cacute.ss10 Ccircumflex.ss10 Cdotaccent.ss10 Ccaron.ss10 E.ss10 Egrave.ss10 Eacute.ss10 Ecircumflex.ss10 Edieresis.ss10 Emacron.ss10 Ebreve.ss10 Edotaccent.ss10 Eogonek.ss10 Ecaron.ss10 uni0228.ss10 uni1EBC.ss10 F.ss10 J.ss10 Jcircumflex.ss10 L.ss10 Lacute.ss10 uni013B.ss10 Ldot.ss10];
 feature calt {
   sub L' L by L.short;
-  sub O' O by O.ss11;
-  sub O.ss11 O' by O.ss11;
+  sub O' O by O.ss10;
+  sub O.ss10 O' by O.ss10;
   sub @LETTER I' @LETTER by I.ss05;
   sub @LETTER Igrave' @LETTER by Igrave.ss05;
   sub @LETTER Iacute' @LETTER by Iacute.ss05;
@@ -467,16 +410,16 @@ feature calt {
 
 @K_A = [A Agrave Aacute Acircumflex Atilde Adieresis Aring Amacron Abreve Aogonek uni01CD uni0226];
 @K_B = [B];
-@K_C = [C Ccedilla Cacute Ccircumflex Cdotaccent Ccaron C.ss15 Ccedilla.ss15 Cacute.ss15 Ccircumflex.ss15 Cdotaccent.ss15 Ccaron.ss15];
+@K_C = [C Ccedilla Cacute Ccircumflex Cdotaccent Ccaron C.ss10 Ccedilla.ss10 Cacute.ss10 Ccircumflex.ss10 Cdotaccent.ss10 Ccaron.ss10];
 @K_D = [D Dcaron];
-@K_E = [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Eogonek Ecaron uni0228 uni1EBC E.ss15 Egrave.ss15 Eacute.ss15 Ecircumflex.ss15 Edieresis.ss15 Emacron.ss15 Ebreve.ss15 Edotaccent.ss15 Eogonek.ss15 Ecaron.ss15 uni0228.ss15 uni1EBC.ss15];
-@K_F = [F F.ss15];
+@K_E = [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Eogonek Ecaron uni0228 uni1EBC E.ss10 Egrave.ss10 Eacute.ss10 Ecircumflex.ss10 Edieresis.ss10 Emacron.ss10 Ebreve.ss10 Edotaccent.ss10 Eogonek.ss10 Ecaron.ss10 uni0228.ss10 uni1EBC.ss10];
+@K_F = [F F.ss10];
 @K_G = [G Gcircumflex Gbreve Gdotaccent uni0122 Gcaron uni01F4];
 @K_H = [H Hcircumflex uni021E];
 @K_I = [I Igrave Iacute Icircumflex Idieresis Itilde Imacron Ibreve Iogonek Idotaccent uni01CF];
 @K_J = [J Jcircumflex];
-@K_K = [K uni0136 uni01E8 K.ss14 uni0136.ss14 uni01E8.ss14];
-@K_L = [L Lacute uni013B L.ss15 Lacute.ss15 uni013B.ss15];  # not Lcaron: its wedge would touch T, V and Y
+@K_K = [K uni0136 uni01E8 K.ss09 uni0136.ss09 uni01E8.ss09];
+@K_L = [L Lacute uni013B L.ss10 Lacute.ss10 uni013B.ss10];  # not Lcaron: its wedge would touch T, V and Y
 @K_M = [M];
 @K_N = [N Ntilde Nacute uni0145 Ncaron uni01F8];
 @K_O = [O Ograve Oacute Ocircumflex Otilde Odieresis Omacron Obreve Ohungarumlaut uni01D1 uni01EA uni022E];
@@ -489,7 +432,7 @@ feature calt {
 @K_V = [V];
 @K_W = [W Wcircumflex Wgrave Wacute Wdieresis];
 @K_X = [X];
-@K_Y = [Y Yacute Ycircumflex Ydieresis uni0232 Ygrave Y.ss06 Yacute.ss06 Ycircumflex.ss06 Ydieresis.ss06 uni0232.ss06 Ygrave.ss06];
+@K_Y = [Y Yacute Ycircumflex Ydieresis uni0232 Ygrave Y.ss10 Yacute.ss10 Ycircumflex.ss10 Ydieresis.ss10 uni0232.ss10 Ygrave.ss10];
 @K_Z = [Z Zacute Zdotaccent Zcaron];
 
 feature kern {
@@ -553,18 +496,18 @@ feature kern {
   pos Ygrave period -128;
   pos P.ss04 comma -256;
   pos P.ss04 period -128;
-  pos Y.ss06 comma -256;
-  pos Y.ss06 period -128;
-  pos Yacute.ss06 comma -256;
-  pos Yacute.ss06 period -128;
-  pos Ycircumflex.ss06 comma -256;
-  pos Ycircumflex.ss06 period -128;
-  pos Ydieresis.ss06 comma -256;
-  pos Ydieresis.ss06 period -128;
-  pos Ygrave.ss06 comma -256;
-  pos Ygrave.ss06 period -128;
-  pos uni0232.ss06 comma -256;
-  pos uni0232.ss06 period -128;
+  pos Y.ss10 comma -256;
+  pos Y.ss10 period -128;
+  pos Yacute.ss10 comma -256;
+  pos Yacute.ss10 period -128;
+  pos Ycircumflex.ss10 comma -256;
+  pos Ycircumflex.ss10 period -128;
+  pos Ydieresis.ss10 comma -256;
+  pos Ydieresis.ss10 period -128;
+  pos Ygrave.ss10 comma -256;
+  pos Ygrave.ss10 period -128;
+  pos uni0232.ss10 comma -256;
+  pos uni0232.ss10 period -128;
   pos seven comma -256;
   pos seven period -128;
   pos uni0232 comma -256;
@@ -737,7 +680,7 @@ feature mkmk {
 feature kern {
   lookup lc_kern {
     pos @K_T @LC_T -128;   # T before x-height letters and d: gap 0
-    pos [Y Yacute Ycircumflex Ydieresis uni0232 Ygrave] @LC_X -128;   # Y before x-height letters: gap 0 (not the ss06 narrow Y: its arm reaches the x-height and would touch)
+    pos [Y Yacute Ycircumflex Ydieresis uni0232 Ygrave] @LC_X -128;   # Y before x-height letters: gap 0 (not the narrow Y (ss10): its arm reaches the x-height and would touch)
     pos @K_F @LC_X -128;   # F and P before x-height letters: gap 0
     pos @K_P @LC_X_P -128; # ... except y after P, which keeps the 1-cell gap
     pos [f f_f] @LC_FO -128;  # x-height letters tuck under the f's hook, 1 cell from the crossbar
@@ -755,11 +698,11 @@ feature kern {
     pos [dcaron lcaron tcaron] [period comma] -256;  # as after r and f
     pos [a e g m n o p q z ae oe oslash eng uni01E5] [quoteright quotesingle] -128;  # don’t: the apostrophe steps up from the x-height corner; only letters whose top-right cell is empty, so nothing crowds it (tejas, 2026-12-17). Accented letters keep the gap, their marks would touch
     pos [quoteright quotesingle] [a c g m n o p r s ae oe oslash uni0292 uni01E5] -128;  # o’clock, we’re: the next letter moves 1 cell in, only where its top-left cell is empty (tejas, 2026-12-17)
-    pos [l lacute uni013C lcaron L L.short Lacute uni013B Lcaron L.ss15 Lacute.ss15 uni013B.ss15] hyphen -128;  # the hyphen steps over the foot: 1 cell from the stem, like after other letters (tejas, 2026-12-18)
+    pos [l lacute uni013C lcaron L L.short Lacute uni013B Lcaron L.ss10 Lacute.ss10 uni013B.ss10] hyphen -128;  # the hyphen steps over the foot: 1 cell from the stem, like after other letters (tejas, 2026-12-18)
     pos @FIG_NUMR fraction.frac -256;  # the fraction bar tucks under the last numerator, as in the drawn ¼
     pos [@K_P @K_V @K_Y @K_T @K_J seven r racute rcaron uni0157] semicolon -128;  # ; like , : the dot and the comma's head sit 1 cell from the letter
     pos [@K_F f f_f dcaron lcaron tcaron] semicolon -256;  # the ; tucks under the F's middle bar, the f's hook and the ď ľ ť wedge, 1 cell clear
-    pos [L L.short Lacute uni013B L.ss15 Lacute.ss15 uni013B.ss15] [quoteright quotesingle quotedbl quoteleft quotedblleft quotedblright] -256;  # L’Oréal: the quote moves in over the end of the foot, 2 cells from the stem (−384 read as Ľ, tejas 2026-12-18)
+    pos [L L.short Lacute uni013B L.ss10 Lacute.ss10 uni013B.ss10] [quoteright quotesingle quotedbl quoteleft quotedblleft quotedblright] -256;  # L’Oréal: the quote moves in over the end of the foot, 2 cells from the stem (−384 read as Ľ, tejas 2026-12-18)
     pos [l lacute uni013C] [quoteright quotesingle quotedbl quoteleft quotedblleft quotedblright] -128;  # l’: the quote over the foot, 1 cell from the stem
     pos slash [a c e g o q s ae oe oslash uni0292 uni01E5] -128;  # and/or: round-shouldered x-height letters move in under the slash's upper half; letters with a left stem or top-left arm (m n p r u v w x y z) stay, closer felt tight (tejas, 2026-12-18)
     pos slash slash -128;  # //: 2 cells apart per row, 1 diagonally (−256 read as #, tejas 2026-12-18)
@@ -769,7 +712,7 @@ feature kern {
     pos [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5] [T uni0162 Tcaron] -128;  # aT: x-height letters 1 cell closer under the T's bar (not Ț: its comma below meets descenders; not Y: oY felt too tight, tejas 2026-12-18)
     pos [a e g m n o p q z ae oe oslash eng uni01E5] @K_V -128;  # aV: only letters whose top-right cell is empty, as before the apostrophe
     pos [one one.pnum one.ss02 one.ss02.pnum] [@K_T @K_V @K_Y] -128;  # 1Y: the gap comes from the 1's narrow top, not its tabular width; digit pairs stay unkerned so columns line up
-    pos [L L.short Lacute uni013B L.ss15 Lacute.ss15 uni013B.ss15] seven -128;  # L7: the 7's bar over the L's foot
+    pos [L L.short Lacute uni013B L.ss10 Lacute.ss10 uni013B.ss10] seven -128;  # L7: the 7's bar over the L's foot
     pos [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5 b h k l] [iacute igrave] -64;  # día, país: the accented i's stem sits half a cell in under its wider mark; this brings it back to the 1-cell gap of plain i
     pos [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5 b h k l] [icircumflex idieresis imacron] -128;
     pos [a c e g m n o p q r s u v w x y z ae oe oslash eng uni0292 uni01E5 b h k l] [itilde ibreve] -192;

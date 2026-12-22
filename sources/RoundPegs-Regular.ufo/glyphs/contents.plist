@@ -34,32 +34,32 @@
     <string>B__d_period.glif</string>
     <key>C</key>
     <string>C_.glif</string>
-    <key>C.ss15</key>
-    <string>C_.ss15.glif</string>
+    <key>C.ss10</key>
+    <string>C_.ss10.glif</string>
     <key>C_o_period</key>
     <string>C__o_period.glif</string>
-    <key>C_o_period.ss15</key>
-    <string>C__o_period.ss15.glif</string>
+    <key>C_o_period.ss10</key>
+    <string>C__o_period.ss10.glif</string>
     <key>Cacute</key>
     <string>C_acute.glif</string>
-    <key>Cacute.ss15</key>
-    <string>C_acute.ss15.glif</string>
+    <key>Cacute.ss10</key>
+    <string>C_acute.ss10.glif</string>
     <key>Ccaron</key>
     <string>C_caron.glif</string>
-    <key>Ccaron.ss15</key>
-    <string>C_caron.ss15.glif</string>
+    <key>Ccaron.ss10</key>
+    <string>C_caron.ss10.glif</string>
     <key>Ccedilla</key>
     <string>C_cedilla.glif</string>
-    <key>Ccedilla.ss15</key>
-    <string>C_cedilla.ss15.glif</string>
+    <key>Ccedilla.ss10</key>
+    <string>C_cedilla.ss10.glif</string>
     <key>Ccircumflex</key>
     <string>C_circumflex.glif</string>
-    <key>Ccircumflex.ss15</key>
-    <string>C_circumflex.ss15.glif</string>
+    <key>Ccircumflex.ss10</key>
+    <string>C_circumflex.ss10.glif</string>
     <key>Cdotaccent</key>
     <string>C_dotaccent.glif</string>
-    <key>Cdotaccent.ss15</key>
-    <string>C_dotaccent.ss15.glif</string>
+    <key>Cdotaccent.ss10</key>
+    <string>C_dotaccent.ss10.glif</string>
     <key>D</key>
     <string>D_.glif</string>
     <key>D_r_period</key>
@@ -68,54 +68,54 @@
     <string>D_caron.glif</string>
     <key>E</key>
     <string>E_.glif</string>
-    <key>E.ss15</key>
-    <string>E_.ss15.glif</string>
+    <key>E.ss10</key>
+    <string>E_.ss10.glif</string>
     <key>E_s_t_d_period</key>
     <string>E__s_t_d_period.glif</string>
-    <key>E_s_t_d_period.ss15</key>
-    <string>E__s_t_d_period.ss15.glif</string>
+    <key>E_s_t_d_period.ss10</key>
+    <string>E__s_t_d_period.ss10.glif</string>
     <key>E_s_t_period</key>
     <string>E__s_t_period.glif</string>
-    <key>E_s_t_period.ss15</key>
-    <string>E__s_t_period.ss15.glif</string>
+    <key>E_s_t_period.ss10</key>
+    <string>E__s_t_period.ss10.glif</string>
     <key>Eacute</key>
     <string>E_acute.glif</string>
-    <key>Eacute.ss15</key>
-    <string>E_acute.ss15.glif</string>
+    <key>Eacute.ss10</key>
+    <string>E_acute.ss10.glif</string>
     <key>Ebreve</key>
     <string>E_breve.glif</string>
-    <key>Ebreve.ss15</key>
-    <string>E_breve.ss15.glif</string>
+    <key>Ebreve.ss10</key>
+    <string>E_breve.ss10.glif</string>
     <key>Ecaron</key>
     <string>E_caron.glif</string>
-    <key>Ecaron.ss15</key>
-    <string>E_caron.ss15.glif</string>
+    <key>Ecaron.ss10</key>
+    <string>E_caron.ss10.glif</string>
     <key>Ecircumflex</key>
     <string>E_circumflex.glif</string>
-    <key>Ecircumflex.ss15</key>
-    <string>E_circumflex.ss15.glif</string>
+    <key>Ecircumflex.ss10</key>
+    <string>E_circumflex.ss10.glif</string>
     <key>Edieresis</key>
     <string>E_dieresis.glif</string>
-    <key>Edieresis.ss15</key>
-    <string>E_dieresis.ss15.glif</string>
+    <key>Edieresis.ss10</key>
+    <string>E_dieresis.ss10.glif</string>
     <key>Edotaccent</key>
     <string>E_dotaccent.glif</string>
-    <key>Edotaccent.ss15</key>
-    <string>E_dotaccent.ss15.glif</string>
+    <key>Edotaccent.ss10</key>
+    <string>E_dotaccent.ss10.glif</string>
     <key>Egrave</key>
     <string>E_grave.glif</string>
-    <key>Egrave.ss15</key>
-    <string>E_grave.ss15.glif</string>
+    <key>Egrave.ss10</key>
+    <string>E_grave.ss10.glif</string>
     <key>Emacron</key>
     <string>E_macron.glif</string>
-    <key>Emacron.ss15</key>
-    <string>E_macron.ss15.glif</string>
+    <key>Emacron.ss10</key>
+    <string>E_macron.ss10.glif</string>
     <key>Eng</key>
     <string>E_ng.glif</string>
     <key>Eogonek</key>
     <string>E_ogonek.glif</string>
-    <key>Eogonek.ss15</key>
-    <string>E_ogonek.ss15.glif</string>
+    <key>Eogonek.ss10</key>
+    <string>E_ogonek.ss10.glif</string>
     <key>Eth</key>
     <string>E_th.glif</string>
     <key>Euro</key>
@@ -124,8 +124,8 @@
     <string>E_zh.glif</string>
     <key>F</key>
     <string>F_.glif</string>
-    <key>F.ss15</key>
-    <string>F_.ss15.glif</string>
+    <key>F.ss10</key>
+    <string>F_.ss10.glif</string>
     <key>G</key>
     <string>G_.glif</string>
     <key>Gbar</key>
@@ -192,38 +192,38 @@
     <string>I_tilde.ss05.glif</string>
     <key>J</key>
     <string>J_.glif</string>
-    <key>J.ss15</key>
-    <string>J_.ss15.glif</string>
+    <key>J.ss10</key>
+    <string>J_.ss10.glif</string>
     <key>Jcircumflex</key>
     <string>J_circumflex.glif</string>
-    <key>Jcircumflex.ss15</key>
-    <string>J_circumflex.ss15.glif</string>
+    <key>Jcircumflex.ss10</key>
+    <string>J_circumflex.ss10.glif</string>
     <key>K</key>
     <string>K_.glif</string>
-    <key>K.ss14</key>
-    <string>K_.ss14.glif</string>
+    <key>K.ss09</key>
+    <string>K_.ss09.glif</string>
     <key>L</key>
     <string>L_.glif</string>
     <key>L.short</key>
     <string>L_.short.glif</string>
-    <key>L.ss15</key>
-    <string>L_.ss15.glif</string>
+    <key>L.ss10</key>
+    <string>L_.ss10.glif</string>
     <key>L_d_period</key>
     <string>L__d_period.glif</string>
-    <key>L_d_period.ss15</key>
-    <string>L__d_period.ss15.glif</string>
+    <key>L_d_period.ss10</key>
+    <string>L__d_period.ss10.glif</string>
     <key>L_t_d_period</key>
     <string>L__t_d_period.glif</string>
     <key>Lacute</key>
     <string>L_acute.glif</string>
-    <key>Lacute.ss15</key>
-    <string>L_acute.ss15.glif</string>
+    <key>Lacute.ss10</key>
+    <string>L_acute.ss10.glif</string>
     <key>Lcaron</key>
     <string>L_caron.glif</string>
     <key>Ldot</key>
     <string>L_dot.glif</string>
-    <key>Ldot.ss15</key>
-    <string>L_dot.ss15.glif</string>
+    <key>Ldot.ss10</key>
+    <string>L_dot.ss10.glif</string>
     <key>Lslash</key>
     <string>L_slash.glif</string>
     <key>M</key>
@@ -234,62 +234,62 @@
     <string>M__r_s_period.glif</string>
     <key>N</key>
     <string>N_.glif</string>
-    <key>N.ss08</key>
-    <string>N_.ss08.glif</string>
+    <key>N.ss10</key>
+    <string>N_.ss10.glif</string>
     <key>Nacute</key>
     <string>N_acute.glif</string>
-    <key>Nacute.ss08</key>
-    <string>N_acute.ss08.glif</string>
+    <key>Nacute.ss10</key>
+    <string>N_acute.ss10.glif</string>
     <key>Ncaron</key>
     <string>N_caron.glif</string>
-    <key>Ncaron.ss08</key>
-    <string>N_caron.ss08.glif</string>
+    <key>Ncaron.ss10</key>
+    <string>N_caron.ss10.glif</string>
     <key>Ntilde</key>
     <string>N_tilde.glif</string>
-    <key>Ntilde.ss08</key>
-    <string>N_tilde.ss08.glif</string>
+    <key>Ntilde.ss10</key>
+    <string>N_tilde.ss10.glif</string>
     <key>O</key>
     <string>O_.glif</string>
-    <key>O.ss11</key>
-    <string>O_.ss11.glif</string>
+    <key>O.ss10</key>
+    <string>O_.ss10.glif</string>
     <key>OE</key>
     <string>O_E_.glif</string>
     <key>Oacute</key>
     <string>O_acute.glif</string>
-    <key>Oacute.ss11</key>
-    <string>O_acute.ss11.glif</string>
+    <key>Oacute.ss10</key>
+    <string>O_acute.ss10.glif</string>
     <key>Obreve</key>
     <string>O_breve.glif</string>
-    <key>Obreve.ss11</key>
-    <string>O_breve.ss11.glif</string>
+    <key>Obreve.ss10</key>
+    <string>O_breve.ss10.glif</string>
     <key>Ocircumflex</key>
     <string>O_circumflex.glif</string>
-    <key>Ocircumflex.ss11</key>
-    <string>O_circumflex.ss11.glif</string>
+    <key>Ocircumflex.ss10</key>
+    <string>O_circumflex.ss10.glif</string>
     <key>Odieresis</key>
     <string>O_dieresis.glif</string>
-    <key>Odieresis.ss11</key>
-    <string>O_dieresis.ss11.glif</string>
+    <key>Odieresis.ss10</key>
+    <string>O_dieresis.ss10.glif</string>
     <key>Ograve</key>
     <string>O_grave.glif</string>
-    <key>Ograve.ss11</key>
-    <string>O_grave.ss11.glif</string>
+    <key>Ograve.ss10</key>
+    <string>O_grave.ss10.glif</string>
     <key>Ohungarumlaut</key>
     <string>O_hungarumlaut.glif</string>
-    <key>Ohungarumlaut.ss11</key>
-    <string>O_hungarumlaut.ss11.glif</string>
+    <key>Ohungarumlaut.ss10</key>
+    <string>O_hungarumlaut.ss10.glif</string>
     <key>Omacron</key>
     <string>O_macron.glif</string>
-    <key>Omacron.ss11</key>
-    <string>O_macron.ss11.glif</string>
+    <key>Omacron.ss10</key>
+    <string>O_macron.ss10.glif</string>
     <key>Oslash</key>
     <string>O_slash.glif</string>
     <key>Oslashacute</key>
     <string>O_slashacute.glif</string>
     <key>Otilde</key>
     <string>O_tilde.glif</string>
-    <key>Otilde.ss11</key>
-    <string>O_tilde.ss11.glif</string>
+    <key>Otilde.ss10</key>
+    <string>O_tilde.ss10.glif</string>
     <key>P</key>
     <string>P_.glif</string>
     <key>P.ss04</key>
@@ -308,12 +308,12 @@
     <string>R__d_period.glif</string>
     <key>R_e_c_d_period</key>
     <string>R__e_c_d_period.glif</string>
-    <key>R_e_c_d_period.ss15</key>
-    <string>R__e_c_d_period.ss15.glif</string>
+    <key>R_e_c_d_period.ss10</key>
+    <string>R__e_c_d_period.ss10.glif</string>
     <key>R_e_g_d_period</key>
     <string>R__e_g_d_period.glif</string>
-    <key>R_e_g_d_period.ss15</key>
-    <string>R__e_g_d_period.ss15.glif</string>
+    <key>R_e_g_d_period.ss10</key>
+    <string>R__e_g_d_period.ss10.glif</string>
     <key>Racute</key>
     <string>R_acute.glif</string>
     <key>Racute.ss01</key>
@@ -350,48 +350,48 @@
     <string>T_horn.glif</string>
     <key>U</key>
     <string>U_.glif</string>
-    <key>U.ss12</key>
-    <string>U_.ss12.glif</string>
+    <key>U.ss10</key>
+    <string>U_.ss10.glif</string>
     <key>Uacute</key>
     <string>U_acute.glif</string>
-    <key>Uacute.ss12</key>
-    <string>U_acute.ss12.glif</string>
+    <key>Uacute.ss10</key>
+    <string>U_acute.ss10.glif</string>
     <key>Ubreve</key>
     <string>U_breve.glif</string>
-    <key>Ubreve.ss12</key>
-    <string>U_breve.ss12.glif</string>
+    <key>Ubreve.ss10</key>
+    <string>U_breve.ss10.glif</string>
     <key>Ucircumflex</key>
     <string>U_circumflex.glif</string>
-    <key>Ucircumflex.ss12</key>
-    <string>U_circumflex.ss12.glif</string>
+    <key>Ucircumflex.ss10</key>
+    <string>U_circumflex.ss10.glif</string>
     <key>Udieresis</key>
     <string>U_dieresis.glif</string>
-    <key>Udieresis.ss12</key>
-    <string>U_dieresis.ss12.glif</string>
+    <key>Udieresis.ss10</key>
+    <string>U_dieresis.ss10.glif</string>
     <key>Ugrave</key>
     <string>U_grave.glif</string>
-    <key>Ugrave.ss12</key>
-    <string>U_grave.ss12.glif</string>
+    <key>Ugrave.ss10</key>
+    <string>U_grave.ss10.glif</string>
     <key>Uhungarumlaut</key>
     <string>U_hungarumlaut.glif</string>
-    <key>Uhungarumlaut.ss12</key>
-    <string>U_hungarumlaut.ss12.glif</string>
+    <key>Uhungarumlaut.ss10</key>
+    <string>U_hungarumlaut.ss10.glif</string>
     <key>Umacron</key>
     <string>U_macron.glif</string>
-    <key>Umacron.ss12</key>
-    <string>U_macron.ss12.glif</string>
+    <key>Umacron.ss10</key>
+    <string>U_macron.ss10.glif</string>
     <key>Uogonek</key>
     <string>U_ogonek.glif</string>
-    <key>Uogonek.ss12</key>
-    <string>U_ogonek.ss12.glif</string>
+    <key>Uogonek.ss10</key>
+    <string>U_ogonek.ss10.glif</string>
     <key>Uring</key>
     <string>U_ring.glif</string>
-    <key>Uring.ss12</key>
-    <string>U_ring.ss12.glif</string>
+    <key>Uring.ss10</key>
+    <string>U_ring.ss10.glif</string>
     <key>Utilde</key>
     <string>U_tilde.glif</string>
-    <key>Utilde.ss12</key>
-    <string>U_tilde.ss12.glif</string>
+    <key>Utilde.ss10</key>
+    <string>U_tilde.ss10.glif</string>
     <key>V</key>
     <string>V_.glif</string>
     <key>W</key>
@@ -406,28 +406,28 @@
     <string>W_grave.glif</string>
     <key>X</key>
     <string>X_.glif</string>
-    <key>X.ss07</key>
-    <string>X_.ss07.glif</string>
+    <key>X.ss10</key>
+    <string>X_.ss10.glif</string>
     <key>Y</key>
     <string>Y_.glif</string>
-    <key>Y.ss06</key>
-    <string>Y_.ss06.glif</string>
+    <key>Y.ss10</key>
+    <string>Y_.ss10.glif</string>
     <key>Yacute</key>
     <string>Y_acute.glif</string>
-    <key>Yacute.ss06</key>
-    <string>Y_acute.ss06.glif</string>
+    <key>Yacute.ss10</key>
+    <string>Y_acute.ss10.glif</string>
     <key>Ycircumflex</key>
     <string>Y_circumflex.glif</string>
-    <key>Ycircumflex.ss06</key>
-    <string>Y_circumflex.ss06.glif</string>
+    <key>Ycircumflex.ss10</key>
+    <string>Y_circumflex.ss10.glif</string>
     <key>Ydieresis</key>
     <string>Y_dieresis.glif</string>
-    <key>Ydieresis.ss06</key>
-    <string>Y_dieresis.ss06.glif</string>
+    <key>Ydieresis.ss10</key>
+    <string>Y_dieresis.ss10.glif</string>
     <key>Ygrave</key>
     <string>Y_grave.glif</string>
-    <key>Ygrave.ss06</key>
-    <string>Y_grave.ss06.glif</string>
+    <key>Ygrave.ss10</key>
+    <string>Y_grave.ss10.glif</string>
     <key>Z</key>
     <string>Z_.glif</string>
     <key>Zacute</key>
@@ -458,8 +458,8 @@
     <string>amacron.glif</string>
     <key>ampersand</key>
     <string>ampersand.glif</string>
-    <key>ampersand.ss13</key>
-    <string>ampersand.ss13.glif</string>
+    <key>ampersand.ss08</key>
+    <string>ampersand.ss08.glif</string>
     <key>aogonek</key>
     <string>aogonek.glif</string>
     <key>approxequal</key>
@@ -664,8 +664,8 @@
     <string>four.glif</string>
     <key>four.numr</key>
     <string>four.numr.glif</string>
-    <key>four.ss10</key>
-    <string>four.ss10.glif</string>
+    <key>four.ss07</key>
+    <string>four.ss07.glif</string>
     <key>fourinferior</key>
     <string>fourinferior.glif</string>
     <key>foursuperior</key>
@@ -1040,20 +1040,20 @@
     <string>uni0123.glif</string>
     <key>uni0136</key>
     <string>uni0136.glif</string>
-    <key>uni0136.ss14</key>
-    <string>uni0136.ss14.glif</string>
+    <key>uni0136.ss09</key>
+    <string>uni0136.ss09.glif</string>
     <key>uni0137</key>
     <string>uni0137.glif</string>
     <key>uni013B</key>
     <string>uni013B_.glif</string>
-    <key>uni013B.ss15</key>
-    <string>uni013B_.ss15.glif</string>
+    <key>uni013B.ss10</key>
+    <string>uni013B_.ss10.glif</string>
     <key>uni013C</key>
     <string>uni013C_.glif</string>
     <key>uni0145</key>
     <string>uni0145.glif</string>
-    <key>uni0145.ss08</key>
-    <string>uni0145.ss08.glif</string>
+    <key>uni0145.ss10</key>
+    <string>uni0145.ss10.glif</string>
     <key>uni0146</key>
     <string>uni0146.glif</string>
     <key>uni0156</key>
@@ -1078,28 +1078,28 @@
     <string>uni01D_0.glif</string>
     <key>uni01D1</key>
     <string>uni01D_1.glif</string>
-    <key>uni01D1.ss11</key>
-    <string>uni01D_1.ss11.glif</string>
+    <key>uni01D1.ss10</key>
+    <string>uni01D_1.ss10.glif</string>
     <key>uni01D2</key>
     <string>uni01D_2.glif</string>
     <key>uni01D3</key>
     <string>uni01D_3.glif</string>
-    <key>uni01D3.ss12</key>
-    <string>uni01D_3.ss12.glif</string>
+    <key>uni01D3.ss10</key>
+    <string>uni01D_3.ss10.glif</string>
     <key>uni01D4</key>
     <string>uni01D_4.glif</string>
     <key>uni01E5</key>
     <string>uni01E_5.glif</string>
     <key>uni01E8</key>
     <string>uni01E_8.glif</string>
-    <key>uni01E8.ss14</key>
-    <string>uni01E_8.ss14.glif</string>
+    <key>uni01E8.ss09</key>
+    <string>uni01E_8.ss09.glif</string>
     <key>uni01E9</key>
     <string>uni01E_9.glif</string>
     <key>uni01EA</key>
     <string>uni01E_A_.glif</string>
-    <key>uni01EA.ss11</key>
-    <string>uni01E_A_.ss11.glif</string>
+    <key>uni01EA.ss10</key>
+    <string>uni01E_A_.ss10.glif</string>
     <key>uni01EB</key>
     <string>uni01E_B_.glif</string>
     <key>uni01EE</key>
@@ -1112,8 +1112,8 @@
     <string>uni01F_5.glif</string>
     <key>uni01F8</key>
     <string>uni01F_8.glif</string>
-    <key>uni01F8.ss08</key>
-    <string>uni01F_8.ss08.glif</string>
+    <key>uni01F8.ss10</key>
+    <string>uni01F_8.ss10.glif</string>
     <key>uni01F9</key>
     <string>uni01F_9.glif</string>
     <key>uni0218</key>
@@ -1134,20 +1134,20 @@
     <string>uni0227.glif</string>
     <key>uni0228</key>
     <string>uni0228.glif</string>
-    <key>uni0228.ss15</key>
-    <string>uni0228.ss15.glif</string>
+    <key>uni0228.ss10</key>
+    <string>uni0228.ss10.glif</string>
     <key>uni0229</key>
     <string>uni0229.glif</string>
     <key>uni022E</key>
     <string>uni022E_.glif</string>
-    <key>uni022E.ss11</key>
-    <string>uni022E_.ss11.glif</string>
+    <key>uni022E.ss10</key>
+    <string>uni022E_.ss10.glif</string>
     <key>uni022F</key>
     <string>uni022F_.glif</string>
     <key>uni0232</key>
     <string>uni0232.glif</string>
-    <key>uni0232.ss06</key>
-    <string>uni0232.ss06.glif</string>
+    <key>uni0232.ss10</key>
+    <string>uni0232.ss10.glif</string>
     <key>uni0233</key>
     <string>uni0233.glif</string>
     <key>uni0237</key>
@@ -1202,8 +1202,8 @@
     <string>uni1E_9E_.glif</string>
     <key>uni1EBC</key>
     <string>uni1E_B_C_.glif</string>
-    <key>uni1EBC.ss15</key>
-    <string>uni1E_B_C_.ss15.glif</string>
+    <key>uni1EBC.ss10</key>
+    <string>uni1E_B_C_.ss10.glif</string>
     <key>uni1EBD</key>
     <string>uni1E_B_D_.glif</string>
     <key>uni207A</key>
@@ -1344,8 +1344,8 @@
     <string>zero.glif</string>
     <key>zero.numr</key>
     <string>zero.numr.glif</string>
-    <key>zero.ss09</key>
-    <string>zero.ss09.glif</string>
+    <key>zero.ss06</key>
+    <string>zero.ss06.glif</string>
     <key>zeroinferior</key>
     <string>zeroinferior.glif</string>
     <key>zerosuperior</key>
