@@ -8,6 +8,7 @@
 - Ľ takes a slanted wedge beside the stem (`caron.alt`: two cells joined diagonally, top right to lower left, 1 cell clear of the stem) instead of the caron above, as Slovak expects. It is drawn to differ from the straight apostrophe. Ľ is left out of the L kerning class, because at gap 0 the wedge would touch T, V and Y. The prime ′ and double prime ″ use the same wedge, so they differ from the straight quotes ' and ".
 - The ring (since 2.007) is the degree sign: 3 cells wide with an open centre, 1 cell above the letter. The solid square it replaced was the heaviest mark in the font.
 - Extended Latin (since 2.007): see [Extended Latin](#extended-latin).
+- Russian (since 3.0): see [Russian](#russian).
 - Lowercase (since 2.000): see [Lowercase](#lowercase). Until 2.000 lowercase mapped to the capitals.
 
 ## Widths
@@ -56,3 +57,15 @@ Added in 2.007 by `sources/tools/add_latin_extended.py`: 128 letters, each a com
 - The dot of ỵ goes under the whole tail, so the letter is 7 cells tall and reaches 4 cells below the baseline, 1 past the default line. Beside the tail it read as a full stop. Text that uses it needs a looser line.
 - The combining dot below (U+0323) and line below (U+0331) follow the same rules on letters without a drawn form: under a tail, the dot sits under the tail (g̣ p̣).
 - Kerning is inherited from the base letter. A pair is left out where the mark would touch the neighbour (Pṽ, Yẍ), and where the new ring would sit on the arm of the Y (Yů, Yẘ). With `ss05`, the slim accented I still meets a neighbour's mark at the same height, as it did before 2.007.
+
+## Russian
+
+Added in 3.0. The drawings are in `sources/svg/cyrillic/` (one SVG per glyph name, baseline at y=20) and go into the UFO with `sources/tools/add_cyrillic.py`, which also writes the Russian part of `features.fea`.
+
+- Capitals are 5 cells tall and stand on the baseline, У and Ч included. The legs of Д, the tails of Ц and Щ and the stem of Ф go 2 cells below it, the depth of the Latin descenders.
+- Lowercase has a 3-cell x-height; б is 5 cells tall, and в з ъ ы ь э я are 4, like the Latin a, because 3 rows leave no room for their counters or their waist. д ц щ and ф go 1 cell below the baseline.
+- з and в have a flat top and a waist on the right, so they don't read as a reversed c and a D. э has its top bar pushed to the left, so it doesn't read as a 2. ф is the o with a bar through it, and Ф a square bowl with a longer bar.
+- Letters that look the same in Latin share its glyph: А В Е К М Н О Р С Т Х Ё and а е о р с у х ё. They follow its stylistic sets, `calt` rules and kerning.
+- Й and й are И and и with the breve of Ğ, centred, with the same gap as on Ğ and ğ.
+- A combining mark above is centred on the letter, on a half cell where the width asks for it, with the gap it has on Latin letters.
+- Kerning follows the nearest Latin letter. Small letters stop where the bar of Г or Т ends (gap 0) and never go under it; only a period, comma or semicolon does. Г and г take punctuation like r, т like T and У like Y. The comma stops short of the period's place, because its tail would touch the stem. After У only д and л move in, because the others would touch. Р keeps the pairs it has as the Latin P (Ра, Ро) and adds д л ф. в з й ъ ы ь э я keep the 1-cell gap after Г and Т, because their top row or breve would meet the bar.

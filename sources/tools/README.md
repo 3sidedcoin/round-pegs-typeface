@@ -8,6 +8,8 @@
 
 `add_latin_extended.py` adds the 128 extended Latin letters, the combining dot and line below and the new ring (2.007), with their alternates, anchors and kerning. It runs once, on a 2.006 UFO. It also adds the new letters to classes and lookups inside the lowercase block, so don't rerun `add_lowercase.py` after it.
 
+`add_cyrillic.py` adds the Russian alphabet (3.0) from `sources/svg/cyrillic/`: the drawings, Й й, the letters shared with Latin, the anchors and the kerning. It runs once, on a 2.007 UFO.
+
 The scripts here are history, kept for transparency, not part of the normal build:
 
 - `build.py` imports the glyph SVGs in `../svg` into a copy of the earlier game-version OTF of this typeface. That file is **not** in this repository; set `ROUND_PEGS_BASE_OTF` to a copy if you have one.

@@ -2,6 +2,7 @@
 <glyph name="edieresis" format="2">
   <advance width="640"/>
   <unicode hex="00EB"/>
+  <unicode hex="0451"/>
   <outline>
     <contour>
       <point x="192.0" y="544.0" type="curve" smooth="yes"/>
