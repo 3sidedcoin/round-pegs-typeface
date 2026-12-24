@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.100
+- **African letters.** 14 more pairs, in capitals and lowercase: Ɓ Ɔ Ɗ Ǝ Ə Ɛ Ɩ Ɨ Ƙ Ɲ Ʋ Ƴ Ʉ, 25 new drawings, with ǝ sharing the shape of ə, and the saltillo Ꞌ ꞌ sharing the straight apostrophe's. They cover Hausa, Fulah, Bambara, Twi, Lingala and many other African languages, and complete Azerbaijani
+- **Palochka** Ӏ ӏ, the slim I, for Chechen, Ingush, Avar, Kabardian, Adyghe and other languages of the Caucasus
+- Tone marks and marks below sit on every new letter (ɛ́ ɔ̀ ə̂ ɛ̣), and ɨ drops its dot under a mark above
+- Kerning follows the nearest existing letter. Small letters tuck under the hook of ɗ, as after f, and Ɲ and ɲ, whose tail hangs under the letter before, open up after a letter with a descender
+- The slim I also forms between the new capitals (`calt`)
+- **’s** (it’s, that’s): the s moves in 1 cell more after the curly apostrophe
+- Existing glyphs and spacing are unchanged, and so is all other kerning
+- 906 glyphs, 769 characters; fully supported languages go from 418 to 705
+
 ## 3.000
 - **Russian.** The whole alphabet, А–Я with Ё and Й, in capitals and lowercase: 44 new drawings, Й and й built from И and и with the breve, and the letters that look the same in both scripts shared with Latin (А В Е К М Н О Р С Т Х and а е о р с у х, with Ё ё)
 - The stress accent (U+0301), and any other combining mark above, sits on every Russian letter (мо́ре, язы́к)

@@ -242,6 +242,7 @@ ALL_OFF = {"kern": False, "calt": False}
 # --------------------------------------------------------------------------- images
 
 CYRILLIC = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ"
+AFRICAN = "ƁƆƊƎƏƐƖƗƘƝƲƳɄ", "ɓɔɗǝəɛɩɨƙɲʋƴʉ"      # capitals, lowercase
 
 
 def make_header(font, stats):
@@ -257,19 +258,21 @@ def make_header(font, stats):
     c.text(MARGIN, c.y, CYRILLIC, 64)
     c.y += 32 + px(640, 64)
     c.text(MARGIN, c.y, CYRILLIC.lower(), 64)
-    c.y += 32 + px(640, 64)
+    c.y += 32 + px(1024, 64)     # tails above, the hook of Ƙ below
+    c.text(MARGIN, c.y, " ".join(AFRICAN), 64)
+    c.y += 32 + px(1024, 64)     # the tail of ɲ hangs below the line
     c.text(MARGIN, c.y, "0123456789 ૦૧૨૩૪૫૬૭૮૯ ←↑→↓", 64)
     c.y += 32 + px(1152, 64)     # the ring of Å rises above the capitals
     c.text(MARGIN, c.y, "ÆØÅ ĖŪ́ ẞ ½ € ₹ ♥ ✓", 64)
     c.y += 64 + px(640, LABEL)
-    c.label(MARGIN, c.y, f"version {font.version} · {stats['glyphs']} glyphs · {stats['chars']} characters · SIL Open Font License 1.1")
+    c.label(MARGIN, c.y, f"version {font.version} · {stats['languages']} languages · {stats['chars']} characters · {stats['glyphs']} glyphs · SIL OFL 1.1")
     alt = (f"Round Pegs {font.version}: the name set large in the font's rounded pixel capitals, then the alphabet, "
-           f"the lowercase, the Russian alphabet in capitals and lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.")
+           f"the lowercase, the Russian alphabet in capitals and lowercase, the African Latin letters, Latin and Gujarati digits, arrows and a line of accented letters and symbols.")
     save("header", c.images(), alt)
 
 
 LETTER_PAIRS = ["LV", "LY", "LT", "ST", "Ta", "Yo", "Fd", "Ju", "7a", "fo", "ff", "oj", "rs", "ťa",
-                "Го", "Ти", "Уд", "Рд"]
+                "Го", "Ти", "Уд", "Рд", "Tɔ", "Ƴa", "ɗa", "ƖY"]
 PUNCT = ".,"
 
 
@@ -278,15 +281,16 @@ def punct_pairs(font):
 
     Capitals come first, each with its period pair then its comma pair (F. F, J. J, ...), then lowercase (r. r,),
     then figures before the punctuation (7. 7,), then punctuation before figures and lowercase (.4 ,4 ... .f ,f).
-    The Russian letters with their own drawing follow the Latin ones.
+    The Russian letters with their own drawing and the African ones follow the Latin ones.
     Accented letters kern like their base letter, so the picture leaves them out."""
     kerns = lambda t: changes(font, t, {}, {"kern": False})
     base = []
     caps = [chr(c) for c in range(ord("A"), ord("Z") + 1)]
     lower = [chr(c) for c in range(ord("a"), ord("z") + 1)]
+    african = [c for c in "".join(AFRICAN) if c != "ǝ"]
     russian = [c for c in CYRILLIC + CYRILLIC.lower() if font.cmap[ord(c)].startswith("uni04")]
     figs = [chr(c) for c in range(ord("0"), ord("9") + 1)]
-    for ch in caps + lower + russian + figs:
+    for ch in caps + lower + russian + african + figs:
         base += [ch + p for p in PUNCT if kerns(ch + p)]
     for ch in figs + lower:
         base += [p + ch for p in PUNCT if kerns(p + ch)]
@@ -324,7 +328,7 @@ def make_kerning(font):
            "and comma pairs " + " ".join(punct) + ". With kerning on, the second shape of each pair moves in (shown in colour): "
            "V, Y and T sit flush against the foot of L, the T's bar tucks over the S, lowercase meets T, Y, F, P, J and 7, "
            "o tucks under the hook of f and ff meets, j's hook tucks under the o, s tucks under the arm of r, "
-           "a tucks under the wedge of ť, Russian letters meet the bar of Г and Т and д tucks in after У and Р, a period or comma tucks in after "
+           "a tucks under the wedge of ť, Russian letters meet the bar of Г and Т and д tucks in after У and Р, African letters follow their nearest Latin letter and tuck under the hook of ɗ, a period or comma tucks in after "
            + join_and(before) + ", and " + join_and(after) + " tuck in after a period or comma.")
     save("kerning", c.images(), alt)
     return letters + punct
@@ -561,7 +565,7 @@ def make_in_use(font):
 
 # --- character set
 
-GROUPS = ["Letters", "Accented letters", "Russian", "Figures", "Gujarati digits", "Punctuation", "Currency", "Maths",
+GROUPS = ["Letters", "Accented letters", "African letters", "Russian", "Figures", "Gujarati digits", "Punctuation", "Currency", "Maths",
           "Arrows", "Symbols", "Accents and marks", "Alternates"]
 
 
@@ -571,6 +575,8 @@ def group_of(cp):
     name = unicodedata.name(ch, "")
     if 0x0AE6 <= cp <= 0x0AEF:
         return "Gujarati digits"
+    if ch in "".join(AFRICAN):
+        return "African letters"
     if 0x0400 <= cp <= 0x04FF:
         return "Russian"
     if 0x2190 <= cp <= 0x21FF or 0x27F0 <= cp <= 0x27FF or 0x2B00 <= cp <= 0x2BFF:
@@ -602,7 +608,7 @@ def glyph_groups(font):
         if n in (".notdef",):
             continue
         cps = rev.get(n)
-        if not cps:
+        if not cps or n == "I.ss05":     # the slim I is also the palochka
             if font.bounds(n):
                 groups["Alternates"].append((n, None))
             continue
@@ -964,6 +970,8 @@ def main():
     if prev_path and prev_path.endswith(".previous.ttf"):
         os.remove(prev_path)
 
+    full, more, sgv = language_counts(FONT)
+    stats["languages"] = full
     make_header(font, stats)
     changed = make_changes(font, prev, delta)
     pairs = make_kerning(font)
@@ -973,7 +981,6 @@ def main():
     sets = make_sets(font)
     make_in_use(font)
     groups = make_charset(font, delta)
-    full, more, sgv = language_counts(FONT)
     make_languages(font, full, more, sgv)
     make_demo(font)
 
