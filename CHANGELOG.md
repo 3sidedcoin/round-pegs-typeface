@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.000
+- **Russian.** The whole alphabet, А–Я with Ё and Й, in capitals and lowercase: 44 new drawings, Й and й built from И and и with the breve, and the letters that look the same in both scripts shared with Latin (А В Е К М Н О Р С Т Х and а е о р с у х, with Ё ё)
+- The stress accent (U+0301), and any other combining mark above, sits on every Russian letter (мо́ре, язы́к)
+- Kerning follows the nearest Latin letters. Small letters after Г and Т stop where the bar ends, д and л move in after У and Р, and ф after Р. A period, comma or semicolon is spaced after Г and г as after r, after т as after T, and after У as after Y
+- The shared letters follow their stylistic sets in Russian text too: `ss03` for В, `ss04` for Р, `ss09` for К, and `ss10` for С Е О Х
+- Existing glyphs, spacing and kerning are unchanged
+- 880 glyphs, 739 characters; fully supported languages go from 411 to 418
+
 ## 2.007
 - **Extended Latin:** 128 more accented letters, built from the existing letters and marks: dot above (Ḃ Ḋ Ḟ Ṁ Ṗ Ṡ Ṫ), dot below (Ạ Ḍ Ḥ Ḷ Ṃ Ṇ Ọ Ṛ Ṣ Ṭ), line below (Ḏ Ḵ Ḻ Ṉ Ṟ Ṯ), Ḫ, Ǽ, Ǣ, Ẑ, Ỹ and more, in capitals and lowercase. They complete Igbo's and Yoruba's dotted letters, traditional Irish, and the romanisation of Sanskrit and Gujarati, and take the fully supported languages from 349 to 411
 - **New ring:** Å å Ů ů (and ˚ and the combining ring) now carry a small open ring, the same drawing as the degree sign, 1 cell above the letter, in place of the solid square. **Text already set with these letters changes appearance**, and Å and Ů rise 1 cell higher. ů after Y is no longer kerned, because the ring would sit on the Y's arm

@@ -3,7 +3,7 @@
 <!-- auto:pic-header -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/header-dark.png">
-  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 2.007: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
+  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 3.000: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, the Russian alphabet in capitals and lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
 </picture>
 <!-- /auto -->
 
@@ -11,11 +11,11 @@
 fillets where cells join diagonally. It is drawn on a grid of whole and half cells
 (8 cells to the em, capitals 5 cells tall, lowercase 3 cells with 5-cell ascenders and
 2-cell descenders), so it stays crisp at 16px multiples. Until 2.000 it was capitals-only;
-since 2.000 lowercase letters have their own shapes.
+since 2.000 lowercase letters have their own shapes, and since 3.0 it sets Russian too.
 
 Designed by Tejas at [3 Sided Coin](https://3sided.co.in). Originally made for the game *Shade, Shade, Hide!!!*, then extended and released as a free, open typeface.
 
-**Version <!-- auto:version -->2.007<!-- /auto -->: <!-- auto:glyphs -->834<!-- /auto --> glyphs, <!-- auto:chars -->673<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
+**Version <!-- auto:version -->3.000<!-- /auto -->: <!-- auto:glyphs -->880<!-- /auto --> glyphs, <!-- auto:chars -->739<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
 
 <!-- auto:pic-demo -->
 <picture>
@@ -31,11 +31,11 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-changes -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/changes-dark.png">
-  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 2.006 to 2.007, drawn in colour: 160 new glyphs (Ḃ ḃ Ḋ ḋ Ḟ ḟ Ḣ ḣ Ṁ ṁ Ṅ ṅ Ṗ ṗ Ṙ ṙ Ṡ ṡ Ṫ ṫ Ẇ ẇ Ẋ ẋ Ẏ ẏ ẛ Ạ ạ Ḅ ḅ Ḍ ḍ Ẹ ẹ Ḥ ḥ Ị ị Ḳ ḳ Ḷ ḷ Ṃ ṃ Ṇ ṇ Ọ ọ Ṛ ṛ Ṣ ṣ Ṭ ṭ Ụ ụ Ṿ ṿ Ẉ ẉ Ỵ ỵ Ẓ ẓ Ậ ậ Ặ ặ Ệ ệ Ḹ ḹ Ộ ộ Ṝ ṝ Ṩ ṩ Ḇ ḇ Ḏ ḏ ẖ Ḵ ḵ Ḻ ḻ Ṉ ṉ Ṟ ṟ Ṯ ṯ Ẕ ẕ Ḱ ḱ Ḿ ḿ Ṕ ṕ Ǽ ǽ Ḡ ḡ Ǣ ǣ Ḧ ḧ ẗ Ẍ ẍ Ḑ ḑ Ḩ ḩ Ṽ ṽ Ỹ ỹ ǰ ẘ ẙ Ẑ ẑ Ḫ ḫ Ị (ss05) Ṙ (ss01) Ṛ (ss01) Ṝ (ss01) Ṟ (ss01) Ḃ (ss03) Ḅ (ss03) Ḇ (ss03) Ṗ (ss04) Ṕ (ss04) Ḳ (ss09) Ḵ (ss09) Ḱ (ss09) Ḟ (ss10) Ṅ (ss10) Ẋ (ss10) Ẏ (ss10) Ẹ (ss10) Ḷ (ss10) Ṇ (ss10) Ọ (ss10) Ụ (ss10) Ỵ (ss10) Ệ (ss10) Ḹ (ss10) Ộ (ss10) Ḻ (ss10) Ṉ (ss10) Ẍ (ss10) Ỹ (ss10) ̣ ̱) and 7 redrawn (å ů Å Ů Ů (ss10) ˚ ̊).">
+  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 2.007 to 3.000, drawn in colour: 46 new glyphs (Б Г Д Ж З И Й Л П У Ф Ц Ч Ш Щ Ъ Ы Ь Э Ю Я б в г д ж з и й к л м н п т ф ц ч ш щ ъ ы ь э ю я).">
 </picture>
 <!-- /auto -->
 
-<!-- auto:new-count -->160<!-- /auto --> new and <!-- auto:redrawn-count -->7<!-- /auto --> redrawn glyphs since <!-- auto:since -->2.006<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
+<!-- auto:new-count -->46<!-- /auto --> new and <!-- auto:redrawn-count -->0<!-- /auto --> redrawn glyphs since <!-- auto:since -->2.007<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Features
 
@@ -44,13 +44,15 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-kerning -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/kerning-dark.png">
-  <img src="documentation/specimens/kerning-light.png" width="800" alt="Kerning off and on, side by side, for the pairs the font kerns: LV, LY, LT, ST, Ta, Yo, Fd, Ju, 7a, fo, oj, rs, ťa, and the period and comma pairs F. F, J. J, P. P, T. T, V. V, Y. Y, f. f, r. r, 7. 7, .4 ,4 .7 ,7 .9 ,9 .f ,f. With kerning on, the second shape of each pair moves in (shown in colour): V, Y and T sit flush against the foot of L, the T's bar tucks over the S, lowercase meets T, Y, F, P, J and 7, o tucks under the hook of f and ff meets, j's hook tucks under the o, s tucks under the arm of r, a tucks under the wedge of ť, a period or comma tucks in after F, J, P, T, V, Y, f, r and 7, and 4, 7, 9 and f tuck in after a period or comma.">
+  <img src="documentation/specimens/kerning-light.png" width="800" alt="Kerning off and on, side by side, for the pairs the font kerns: LV, LY, LT, ST, Ta, Yo, Fd, Ju, 7a, fo, oj, rs, ťa, Го, Ти, Уд, Рд, and the period and comma pairs F. F, J. J, P. P, T. T, V. V, Y. Y, f. f, r. r, Г. Г, У. У, г. г, т. т, 7. 7, .4 ,4 .7 ,7 .9 ,9 .f ,f. With kerning on, the second shape of each pair moves in (shown in colour): V, Y and T sit flush against the foot of L, the T's bar tucks over the S, lowercase meets T, Y, F, P, J and 7, o tucks under the hook of f and ff meets, j's hook tucks under the o, s tucks under the arm of r, a tucks under the wedge of ť, Russian letters meet the bar of Г and Т and д tucks in after У and Р, a period or comma tucks in after F, J, P, T, V, Y, f, r, Г, У, г, т and 7, and 4, 7, 9 and f tuck in after a period or comma.">
 </picture>
 <!-- /auto -->
 
 Every glyph has a 1-cell gap on its right, so most pairs need no kerning. The `kern` feature moves in the pairs that would otherwise gape: LV, LT and LY sit flush, the T's bar tucks over the S, a period or comma tucks in after F, J, P, T, V, Y and 7 (F. F, J. J, P. P, T. T, V. V, Y. Y, 7. 7,), and 4, 7 and 9 tuck in after a period or comma (.4 ,4 .7 ,7 .9 ,9). The accented forms (Ý Ŷ Ÿ Ỳ Ȳ Ĵ Ť Ţ Ț, and Ĺ Ļ, Ś Š Ş Ŝ Ș) kern the same way as their base letters; Ľ does not, because its wedge would touch.
 
 Lowercase follows the same grid. T, Y, F and P meet a following x-height letter (and d) at gap 0, and so do J and 7 (Ta, Yo, Fd, Ju, 7am). An x-height letter tucks under the hook of f (fo) and ff meets; j's hook tucks under the letter before it (oj); s tucks under the arm of r (rs); and a letter after ď, ľ or ť tucks under the wedge (ťa). A period or comma tucks in after r and f, and before f. Letters with an accent above keep the normal gap wherever the accent would touch, and no two glyphs ever touch.
+
+Russian follows the rules of the nearest Latin letters. Small letters after Г and Т stop where the bar ends (Го, Ти), and д and л tuck in after У and Р (Уд, Рд). A period or comma goes under the bar of Г and г, as after r, and moves in after т and У as it does after T and Y.
 
 ### Contextual alternates
 
@@ -87,7 +89,7 @@ Lowercase follows the same grid. T, Y, F and P meet a following x-height letter 
 </picture>
 <!-- /auto -->
 
-Combining accents attach to any letter through OpenType `mark`, and a second accent stacks on a dot above through `mkmk`, as Lithuanian needs. The dot below and line below attach to any letter too, and a tone mark stacks above a letter with a dot below, as in Yoruba ẹ́ ọ̀. On lowercase, i and j drop their dot under an accent above (`ccmp`), also past an ogonek (Lithuanian į̀ į́ į̃) and in Dutch íj́. ď, ľ, ť and Ľ carry a slanted wedge beside the stem instead of a caron above, as Czech and Slovak expect; the prime ′ and double prime ″ use the same wedge, so 5′ 11″ is told apart from 5' 11".
+Combining accents attach to any letter through OpenType `mark`, and a second accent stacks on a dot above through `mkmk`, as Lithuanian needs. The dot below and line below attach to any letter too, and a tone mark stacks above a letter with a dot below, as in Yoruba ẹ́ ọ̀. On lowercase, i and j drop their dot under an accent above (`ccmp`), also past an ogonek (Lithuanian į̀ į́ į̃) and in Dutch íj́. The stress accent sits on every Russian letter the same way (мо́ре, язы́к). ď, ľ, ť and Ľ carry a slanted wedge beside the stem instead of a caron above, as Czech and Slovak expect; the prime ′ and double prime ″ use the same wedge, so 5′ 11″ is told apart from 5' 11".
 
 Stacked accents (Lithuanian Ė́, Ū́ and similar) rise to 1.25 em above the baseline, above the 1.0 em ascender; very tight line-heights may clip them. The ring on Å and Ů rises to 1.125 em, and the dot under ỵ falls to 0.5 em below the baseline. A few tall glyphs (∑ ∏ ∫ ℓ ↕ and the fractions) run 1 cell below the baseline to 6 above, so use a line-height of at least 1.4.
 
@@ -111,23 +113,24 @@ Stacked accents (Lithuanian Ė́, Ū́ and similar) rise to 1.25 em above the ba
 </picture>
 <!-- /auto -->
 
-Latin letters, Latin and Gujarati digits and the arrows share one grid, so a board or a sign can mix them and keep its columns.
+Latin and Russian letters, Latin and Gujarati digits and the arrows share one grid, so a board or a sign can mix them and keep its columns.
 
 ## Coverage
 
 <!-- auto:pic-languages -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/languages-dark.png">
-  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 411 languages fully supported, and 13 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 2.007.">
+  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 418 languages fully supported, and 14 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 3.000.">
 </picture>
 <!-- /auto -->
 
-<!-- auto:languages -->411<!-- /auto --> languages fully supported, plus <!-- auto:languages-more -->13<!-- /auto --> more with all main letters, checked with shaperglot.
+<!-- auto:languages -->418<!-- /auto --> languages fully supported, plus <!-- auto:languages-more -->14<!-- /auto --> more with all main letters, checked with shaperglot.
 
 Latin Core and Latin Kernel in full, and 97 of the 110 characters in Google Fonts' optional Latin Plus set.
 
-- **Latin:** the Google Fonts Latin Core and Latin Kernel sets in full, and all of Windows-1252. Accented capitals and lowercase are composed from consistent marks, with combining marks positioned through OpenType `mark`. Fully supports <!-- auto:languages -->411<!-- /auto --> languages (shaperglot), including Finnish, Norwegian, Northern Sami, Irish and Lithuanian (with tone-mark stacking).
+- **Latin:** the Google Fonts Latin Core and Latin Kernel sets in full, and all of Windows-1252. Accented capitals and lowercase are composed from consistent marks, with combining marks positioned through OpenType `mark`. Fully supports <!-- auto:languages -->418<!-- /auto --> languages (shaperglot), including Finnish, Norwegian, Northern Sami, Irish and Lithuanian (with tone-mark stacking).
 - **Letters:** capitals and lowercase a–z with ı and ȷ, ẞ Æ Œ Ø Ł Ħ Þ Ð Ŋ Ŧ Ǥ Ʒ Ǯ and the rest of the European Latin range, plus the letters with a dot above, a dot below or a line below (Ṁ Ṡ Ḍ Ḥ Ṇ Ṛ Ṣ Ṭ Ḏ Ṯ and more) used in Igbo and Yoruba, in traditional Irish and in the romanisation of Sanskrit and Gujarati. Every lowercase letter has its own shape, including ß æ œ ø ð þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ ſ.
+- **Russian:** all 33 letters in capitals and lowercase, with their own drawings where they differ from Latin, the stress accent of dictionaries and textbooks, and kerning.
 - **Numbers:** lining, tabular figures, fractions ¼ ½ ¾ ⅓ ⅔ ⅛ ⅜ ⅝ ⅞ and any other through `frac`, superscripts ⁰–⁹ ⁺ ⁻ ⁼ ⁽ ⁾ ⁿ and subscripts ₀–₉ ₊ ₋ ₌ ₍ ₎ (also through `sups`, `subs`, `sinf`, `numr` and `dnom`), and Gujarati digits ૦–૯ (U+0AE6–U+0AEF) on the same tabular width.
 - **Math and science:** + − × ÷ = ≠ ≈ ± ≤ ≥ ∅ ∫ ∞ ∂ ∏ ∑ √ ∆ π Ω ℓ ℮ ℃ ℉ № ⟨ ⟩, with the degree sign, primes ′ ″ and the fraction slash ⁄.
 - **Arrows and shapes:** ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙, ■ □ ▲ ▼ ▶ ◀ ◆ ◇ ◊ ▪ Ⓓ ♥ ❤ and ✓.
@@ -138,7 +141,7 @@ Latin Core and Latin Kernel in full, and 97 of the 110 characters in Google Font
 <!-- auto:pic-charset -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/charset-dark.png">
-  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 2.007: every glyph with ink, 831 in all, grouped as letters (80), accented letters (341), figures (39), gujarati digits (10), punctuation (52), currency (25), maths (35), arrows (12), symbols (38), accents and marks (31), alternates (168). Glyphs added since 2.006 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 160 new, 7 redrawn.">
+  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 3.000: every glyph with ink, 877 in all, grouped as letters (80), accented letters (341), russian (46), figures (39), gujarati digits (10), punctuation (52), currency (25), maths (35), arrows (12), symbols (38), accents and marks (31), alternates (168). Glyphs added since 2.007 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 46 new, 0 redrawn.">
 </picture>
 <!-- /auto -->
 

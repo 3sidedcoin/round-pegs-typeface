@@ -241,6 +241,9 @@ ALL_OFF = {"kern": False, "calt": False}
 
 # --------------------------------------------------------------------------- images
 
+CYRILLIC = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ"
+
+
 def make_header(font, stats):
     c = Canvas(font)
     big = 192
@@ -250,18 +253,23 @@ def make_header(font, stats):
     c.text(MARGIN, c.y, "ABCDEFGHIJKLMNOPQRSTUVWXYZ", 64)
     c.y += 32 + px(640, 64)
     c.text(MARGIN, c.y, "abcdefghijklmnopqrstuvwxyz", 64)
+    c.y += 32 + px(1024, 64)     # the breve of Й rises above the capitals
+    c.text(MARGIN, c.y, CYRILLIC, 64)
+    c.y += 32 + px(640, 64)
+    c.text(MARGIN, c.y, CYRILLIC.lower(), 64)
     c.y += 32 + px(640, 64)
     c.text(MARGIN, c.y, "0123456789 ૦૧૨૩૪૫૬૭૮૯ ←↑→↓", 64)
-    c.y += 32 + px(640, 64)
+    c.y += 32 + px(1152, 64)     # the ring of Å rises above the capitals
     c.text(MARGIN, c.y, "ÆØÅ ĖŪ́ ẞ ½ € ₹ ♥ ✓", 64)
     c.y += 64 + px(640, LABEL)
     c.label(MARGIN, c.y, f"version {font.version} · {stats['glyphs']} glyphs · {stats['chars']} characters · SIL Open Font License 1.1")
     alt = (f"Round Pegs {font.version}: the name set large in the font's rounded pixel capitals, then the alphabet, "
-           f"the lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.")
+           f"the lowercase, the Russian alphabet in capitals and lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.")
     save("header", c.images(), alt)
 
 
-LETTER_PAIRS = ["LV", "LY", "LT", "ST", "Ta", "Yo", "Fd", "Ju", "7a", "fo", "ff", "oj", "rs", "ťa"]
+LETTER_PAIRS = ["LV", "LY", "LT", "ST", "Ta", "Yo", "Fd", "Ju", "7a", "fo", "ff", "oj", "rs", "ťa",
+                "Го", "Ти", "Уд", "Рд"]
 PUNCT = ".,"
 
 
@@ -270,13 +278,15 @@ def punct_pairs(font):
 
     Capitals come first, each with its period pair then its comma pair (F. F, J. J, ...), then lowercase (r. r,),
     then figures before the punctuation (7. 7,), then punctuation before figures and lowercase (.4 ,4 ... .f ,f).
+    The Russian letters with their own drawing follow the Latin ones.
     Accented letters kern like their base letter, so the picture leaves them out."""
     kerns = lambda t: changes(font, t, {}, {"kern": False})
     base = []
     caps = [chr(c) for c in range(ord("A"), ord("Z") + 1)]
     lower = [chr(c) for c in range(ord("a"), ord("z") + 1)]
+    russian = [c for c in CYRILLIC + CYRILLIC.lower() if font.cmap[ord(c)].startswith("uni04")]
     figs = [chr(c) for c in range(ord("0"), ord("9") + 1)]
-    for ch in caps + lower + figs:
+    for ch in caps + lower + russian + figs:
         base += [ch + p for p in PUNCT if kerns(ch + p)]
     for ch in figs + lower:
         base += [p + ch for p in PUNCT if kerns(p + ch)]
@@ -314,7 +324,7 @@ def make_kerning(font):
            "and comma pairs " + " ".join(punct) + ". With kerning on, the second shape of each pair moves in (shown in colour): "
            "V, Y and T sit flush against the foot of L, the T's bar tucks over the S, lowercase meets T, Y, F, P, J and 7, "
            "o tucks under the hook of f and ff meets, j's hook tucks under the o, s tucks under the arm of r, "
-           "a tucks under the wedge of ť, a period or comma tucks in after "
+           "a tucks under the wedge of ť, Russian letters meet the bar of Г and Т and д tucks in after У and Р, a period or comma tucks in after "
            + join_and(before) + ", and " + join_and(after) + " tuck in after a period or comma.")
     save("kerning", c.images(), alt)
     return letters + punct
@@ -551,7 +561,7 @@ def make_in_use(font):
 
 # --- character set
 
-GROUPS = ["Letters", "Accented letters", "Figures", "Gujarati digits", "Punctuation", "Currency", "Maths",
+GROUPS = ["Letters", "Accented letters", "Russian", "Figures", "Gujarati digits", "Punctuation", "Currency", "Maths",
           "Arrows", "Symbols", "Accents and marks", "Alternates"]
 
 
@@ -561,6 +571,8 @@ def group_of(cp):
     name = unicodedata.name(ch, "")
     if 0x0AE6 <= cp <= 0x0AEF:
         return "Gujarati digits"
+    if 0x0400 <= cp <= 0x04FF:
+        return "Russian"
     if 0x2190 <= cp <= 0x21FF or 0x27F0 <= cp <= 0x27FF or 0x2B00 <= cp <= 0x2BFF:
         return "Arrows"
     if cat.startswith("M") or cat == "Sk" or (cat == "Lm" and cp in range(0x02B0, 0x0300)):
@@ -756,7 +768,8 @@ def language_counts(path):
     counts = collections.Counter()
     for lang in shaperglot.Languages():
         counts[str(checker.check(lang).support_level)] += 1
-    return counts["supported"], counts["incomplete"], version("shaperglot")
+    # "complete" is a language with nothing at all left to add; the README counts it as fully supported
+    return counts["supported"] + counts["complete"], counts["incomplete"], version("shaperglot")
 
 
 def make_languages(font, full, more, sgv):

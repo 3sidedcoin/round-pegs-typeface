@@ -210,7 +210,7 @@ feature mkmk {
 } mkmk;
 
 table GDEF {
-  GlyphClassDef [uni1E02 uni1E03 uni1E0A uni1E0B uni1E1E uni1E1F uni1E22 uni1E23 uni1E40 uni1E41 uni1E44 uni1E45 uni1E56 uni1E57 uni1E58 uni1E59 uni1E60 uni1E61 uni1E6A uni1E6B uni1E86 uni1E87 uni1E8A uni1E8B uni1E8E uni1E8F uni1E9B uni1EA0 uni1EA1 uni1E04 uni1E05 uni1E0C uni1E0D uni1EB8 uni1EB9 uni1E24 uni1E25 uni1ECA uni1ECB uni1E32 uni1E33 uni1E36 uni1E37 uni1E42 uni1E43 uni1E46 uni1E47 uni1ECC uni1ECD uni1E5A uni1E5B uni1E62 uni1E63 uni1E6C uni1E6D uni1EE4 uni1EE5 uni1E7E uni1E7F uni1E88 uni1E89 uni1EF4 uni1EF5 uni1E92 uni1E93 uni1EAC uni1EAD uni1EB6 uni1EB7 uni1EC6 uni1EC7 uni1E38 uni1E39 uni1ED8 uni1ED9 uni1E5C uni1E5D uni1E68 uni1E69 uni1E06 uni1E07 uni1E0E uni1E0F uni1E96 uni1E34 uni1E35 uni1E3A uni1E3B uni1E48 uni1E49 uni1E5E uni1E5F uni1E6E uni1E6F uni1E94 uni1E95 uni1E30 uni1E31 uni1E3E uni1E3F uni1E54 uni1E55 uni01FC uni01FD uni1E20 uni1E21 uni01E2 uni01E3 uni1E26 uni1E27 uni1E97 uni1E8C uni1E8D uni1E10 uni1E11 uni1E28 uni1E29 uni1E7C uni1E7D uni1EF8 uni1EF9 uni01F0 uni1E98 uni1E99 uni1E90 uni1E91 uni1E2A uni1E2B uni1ECA.ss05 uni1E58.ss01 uni1E5A.ss01 uni1E5C.ss01 uni1E5E.ss01 uni1E02.ss03 uni1E04.ss03 uni1E06.ss03 uni1E56.ss04 uni1E54.ss04 uni1E32.ss09 uni1E34.ss09 uni1E30.ss09 uni1E1E.ss10 uni1E44.ss10 uni1E8A.ss10 uni1E8E.ss10 uni1EB8.ss10 uni1E36.ss10 uni1E46.ss10 uni1ECC.ss10 uni1EE4.ss10 uni1EF4.ss10 uni1EC6.ss10 uni1E38.ss10 uni1ED8.ss10 uni1E3A.ss10 uni1E48.ss10 uni1E8C.ss10 uni1EF8.ss10 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z R.ss01 B.ss03 P.ss04 I.ss05 Y.ss10 X.ss10 N.ss10 O.ss10 U.ss10 K.ss09 C.ss10 E.ss10 F.ss10 J.ss10 L.ss10 Aogonek Edotaccent Eogonek Iogonek Idotaccent Umacron Uogonek uni25CC a b c d e f g h i j k l m n o p q r s t u v w x y z dotlessi uni0237 aogonek eogonek iogonek uogonek umacron edotaccent], [f_f f_i f_l f_f_i f_f_l f_b f_h f_k t_t T_h k_s R_e_c_d_period R_e_g_d_period E_s_t_d_period P_v_t_period S_t_d_period E_s_t_period S_t_r_period L_t_d_period L_d_period B_d_period P_d_period R_d_period S_t_period C_o_period M_r_s_period M_r_period D_r_period L_d_period.ss10 R_e_c_d_period.ss10 R_e_g_d_period.ss10 E_s_t_period.ss10 E_s_t_d_period.ss10 C_o_period.ss10], [uni0323 uni0331 gravecomb acutecomb uni0302 tildecomb uni0308 uni0304 uni0306 uni0307 uni030B uni030C uni030A uni0326 uni0327 uni0328], ;
+  GlyphClassDef [uni0411 uni0413 uni0414 uni0416 uni0417 uni0418 uni0419 uni041B uni041F uni0423 uni0424 uni0426 uni0427 uni0428 uni0429 uni042A uni042B uni042C uni042D uni042E uni042F uni0431 uni0432 uni0433 uni0434 uni0436 uni0437 uni0438 uni0439 uni043A uni043B uni043C uni043D uni043F uni0442 uni0444 uni0446 uni0447 uni0448 uni0449 uni044A uni044B uni044C uni044D uni044E uni044F uni1E02 uni1E03 uni1E0A uni1E0B uni1E1E uni1E1F uni1E22 uni1E23 uni1E40 uni1E41 uni1E44 uni1E45 uni1E56 uni1E57 uni1E58 uni1E59 uni1E60 uni1E61 uni1E6A uni1E6B uni1E86 uni1E87 uni1E8A uni1E8B uni1E8E uni1E8F uni1E9B uni1EA0 uni1EA1 uni1E04 uni1E05 uni1E0C uni1E0D uni1EB8 uni1EB9 uni1E24 uni1E25 uni1ECA uni1ECB uni1E32 uni1E33 uni1E36 uni1E37 uni1E42 uni1E43 uni1E46 uni1E47 uni1ECC uni1ECD uni1E5A uni1E5B uni1E62 uni1E63 uni1E6C uni1E6D uni1EE4 uni1EE5 uni1E7E uni1E7F uni1E88 uni1E89 uni1EF4 uni1EF5 uni1E92 uni1E93 uni1EAC uni1EAD uni1EB6 uni1EB7 uni1EC6 uni1EC7 uni1E38 uni1E39 uni1ED8 uni1ED9 uni1E5C uni1E5D uni1E68 uni1E69 uni1E06 uni1E07 uni1E0E uni1E0F uni1E96 uni1E34 uni1E35 uni1E3A uni1E3B uni1E48 uni1E49 uni1E5E uni1E5F uni1E6E uni1E6F uni1E94 uni1E95 uni1E30 uni1E31 uni1E3E uni1E3F uni1E54 uni1E55 uni01FC uni01FD uni1E20 uni1E21 uni01E2 uni01E3 uni1E26 uni1E27 uni1E97 uni1E8C uni1E8D uni1E10 uni1E11 uni1E28 uni1E29 uni1E7C uni1E7D uni1EF8 uni1EF9 uni01F0 uni1E98 uni1E99 uni1E90 uni1E91 uni1E2A uni1E2B uni1ECA.ss05 uni1E58.ss01 uni1E5A.ss01 uni1E5C.ss01 uni1E5E.ss01 uni1E02.ss03 uni1E04.ss03 uni1E06.ss03 uni1E56.ss04 uni1E54.ss04 uni1E32.ss09 uni1E34.ss09 uni1E30.ss09 uni1E1E.ss10 uni1E44.ss10 uni1E8A.ss10 uni1E8E.ss10 uni1EB8.ss10 uni1E36.ss10 uni1E46.ss10 uni1ECC.ss10 uni1EE4.ss10 uni1EF4.ss10 uni1EC6.ss10 uni1E38.ss10 uni1ED8.ss10 uni1E3A.ss10 uni1E48.ss10 uni1E8C.ss10 uni1EF8.ss10 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z R.ss01 B.ss03 P.ss04 I.ss05 Y.ss10 X.ss10 N.ss10 O.ss10 U.ss10 K.ss09 C.ss10 E.ss10 F.ss10 J.ss10 L.ss10 Aogonek Edotaccent Eogonek Iogonek Idotaccent Umacron Uogonek uni25CC a b c d e f g h i j k l m n o p q r s t u v w x y z dotlessi uni0237 aogonek eogonek iogonek uogonek umacron edotaccent], [f_f f_i f_l f_f_i f_f_l f_b f_h f_k t_t T_h k_s R_e_c_d_period R_e_g_d_period E_s_t_d_period P_v_t_period S_t_d_period E_s_t_period S_t_r_period L_t_d_period L_d_period B_d_period P_d_period R_d_period S_t_period C_o_period M_r_s_period M_r_period D_r_period L_d_period.ss10 R_e_c_d_period.ss10 R_e_g_d_period.ss10 E_s_t_period.ss10 E_s_t_d_period.ss10 C_o_period.ss10], [uni0323 uni0331 gravecomb acutecomb uni0302 tildecomb uni0308 uni0304 uni0306 uni0307 uni030B uni030C uni030A uni0326 uni0327 uni0328], ;
 } GDEF;
 feature ss01 {
   featureNames { name "Alternate R"; };
@@ -776,6 +776,52 @@ feature mark {
     pos base uni1E99 <anchor 192 256> mark @LC_TOP;
     pos base uni1E91 <anchor 320 128> mark @LC_TOP;
     pos base uni1E2B <anchor 256 0> mark @LC_TOP;
+    pos base uni0411 <anchor 192 0> mark @LC_TOP;
+    pos base uni0413 <anchor 192 0> mark @LC_TOP;
+    pos base uni0414 <anchor 256 0> mark @LC_TOP;
+    pos base uni0416 <anchor 320 0> mark @LC_TOP;
+    pos base uni0417 <anchor 256 0> mark @LC_TOP;
+    pos base uni0418 <anchor 320 0> mark @LC_TOP;
+    pos base uni0419 <anchor 320 384> mark @LC_TOP;
+    pos base uni041B <anchor 256 0> mark @LC_TOP;
+    pos base uni041F <anchor 256 0> mark @LC_TOP;
+    pos base uni0423 <anchor 256 0> mark @LC_TOP;
+    pos base uni0424 <anchor 320 0> mark @LC_TOP;
+    pos base uni0426 <anchor 256 0> mark @LC_TOP;
+    pos base uni0427 <anchor 256 0> mark @LC_TOP;
+    pos base uni0428 <anchor 320 0> mark @LC_TOP;
+    pos base uni0429 <anchor 384 0> mark @LC_TOP;
+    pos base uni042A <anchor 256 0> mark @LC_TOP;
+    pos base uni042B <anchor 320 0> mark @LC_TOP;
+    pos base uni042C <anchor 192 0> mark @LC_TOP;
+    pos base uni042D <anchor 256 0> mark @LC_TOP;
+    pos base uni042E <anchor 384 0> mark @LC_TOP;
+    pos base uni042F <anchor 256 0> mark @LC_TOP;
+    pos base uni0431 <anchor 256 0> mark @LC_TOP;
+    pos base uni0432 <anchor 256 -128> mark @LC_TOP;
+    pos base uni0433 <anchor 192 -256> mark @LC_TOP;
+    pos base uni0434 <anchor 256 -256> mark @LC_TOP;
+    pos base uni0436 <anchor 320 -256> mark @LC_TOP;
+    pos base uni0437 <anchor 192 -128> mark @LC_TOP;
+    pos base uni0438 <anchor 256 -256> mark @LC_TOP;
+    pos base uni0439 <anchor 256 128> mark @LC_TOP;
+    pos base uni043A <anchor 192 -256> mark @LC_TOP;
+    pos base uni043B <anchor 256 -256> mark @LC_TOP;
+    pos base uni043C <anchor 320 -256> mark @LC_TOP;
+    pos base uni043D <anchor 256 -256> mark @LC_TOP;
+    pos base uni043F <anchor 256 -256> mark @LC_TOP;
+    pos base uni0442 <anchor 192 -256> mark @LC_TOP;
+    pos base uni0444 <anchor 320 -128> mark @LC_TOP;
+    pos base uni0446 <anchor 256 -256> mark @LC_TOP;
+    pos base uni0447 <anchor 192 -256> mark @LC_TOP;
+    pos base uni0448 <anchor 320 -256> mark @LC_TOP;
+    pos base uni0449 <anchor 384 -256> mark @LC_TOP;
+    pos base uni044A <anchor 256 -128> mark @LC_TOP;
+    pos base uni044B <anchor 320 -128> mark @LC_TOP;
+    pos base uni044C <anchor 192 -128> mark @LC_TOP;
+    pos base uni044D <anchor 256 -128> mark @LC_TOP;
+    pos base uni044E <anchor 384 -256> mark @LC_TOP;
+    pos base uni044F <anchor 192 -128> mark @LC_TOP;
   } lc_mark_top;
   lookup lc_mark_bottom {
     pos base a <anchor 256 0> mark @LC_BOTTOM;
@@ -1649,3 +1695,22 @@ feature kern {
   } ext_kern;
 } kern;
 # --- end extended Latin ---
+
+# --- Russian (generated by sources/tools/add_cyrillic.py) ---
+# each letter follows the rule of the nearest Latin letter; the pairs of the shared letters are above
+feature kern {
+  lookup cyr_kern {
+    lookupflag IgnoreMarks;
+    enum pos [uni0413] [a uni0431 uni0433 uni0434 e edieresis uni0436 uni0438 uni043A uni043B uni043C uni043D o uni043F p c uni0442 y uni0444 x uni0446 uni0447 uni0448 uni0449 uni044E] -128;
+    enum pos [T] [uni0431 uni0433 uni0434 uni0436 uni0438 uni043A uni043B uni043C uni043D uni043F uni0442 uni0444 uni0446 uni0447 uni0448 uni0449 uni044E] -128;
+    enum pos [uni0423] [uni0434 uni043B] -128;
+    enum pos [P] [uni0434 uni043B uni0444] -128;
+    enum pos [uni0413] [period comma semicolon] -256;
+    enum pos [uni0433] [period comma] -256;
+    enum pos [uni0433] [semicolon] -128;
+    enum pos [uni0442] [period comma semicolon] -128;
+    enum pos [uni0423] [period semicolon] -128;
+    enum pos [uni0423] [comma] -256;
+  } cyr_kern;
+} kern;
+# --- end Russian ---

@@ -1,6 +1,7 @@
-Round Pegs — language coverage (Latin script, checked with shaperglot 1.2.2 on v2.007)
+Round Pegs — language coverage (Latin and Cyrillic scripts, checked with shaperglot 1.2.2 on v3.000)
 
-FULLY COVERED (411)
+FULLY COVERED (418)
+Abaza
 Abua
 Achinese
 Achuar-Shiwiar
@@ -71,6 +72,7 @@ Colognian
 Comorian, Ngazidja
 Cornish
 Corsican
+Crimean Turkish, Cyrillic
 Crioulo, Upper Guinea
 Croatian
 Czech
@@ -87,6 +89,7 @@ Ekpeye
 Elfdalian
 Embu
 English
+Erzya
 Esan
 Esperanto
 Estonian
@@ -171,6 +174,7 @@ Kombe
 Kongo
 Konjo
 Kuanyama
+Kumyk
 Kunama
 Kurdish (Latin)
 Kuria
@@ -232,6 +236,7 @@ Mirandese
 Mixe, Totontepec
 Mizo (Latin)
 Mohawk
+Moksha
 Montenegrin (Latin)
 Morisyen
 Muscogee
@@ -247,6 +252,7 @@ Ngindo
 Ngulu
 Nigerian Pidgin
 Niuean
+Nogai
 Nomatsiguenga
 North Ndebele
 Northern Sami
@@ -299,6 +305,7 @@ Romany
 Rombo
 Ronga
 Rundi
+Russian
 Rwa
 Réunion Creole French
 Saho
@@ -413,8 +420,9 @@ Záparo
 ut-Hun
 ut-Ma’in
 
-COVERED EXCEPT A FEW AUXILIARY LETTERS (13)
+COVERED EXCEPT A FEW AUXILIARY LETTERS (14)
 Acoli
+Bulgarian
 Galician
 Gawwada
 Hanga
