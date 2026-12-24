@@ -356,6 +356,7 @@ def features():
     L.append(f"@LC_S = {lc_s};")
     L.append("feature kern {")
     L.append("  lookup lc_kern {")
+    L.append("    pos quoteright s -256;  # it’s: the s has nothing at its top left, so it moves in 1 cell more than the letters below; the straight quote is narrower, there it would touch (tejas, 2026-12-24)")
     L.append("    pos @K_T @LC_T -128;   # T before x-height letters and d: gap 0")
     L.append("    pos [Y Yacute Ycircumflex Ydieresis uni0232 Ygrave] @LC_X -128;   # Y before x-height letters: gap 0 (not the narrow Y (ss10): its arm reaches the x-height and would touch)")
     L.append("    pos @K_F @LC_X -128;   # F and P before x-height letters: gap 0")

@@ -6,7 +6,8 @@
 - Tone marks and marks below sit on every new letter (ɛ́ ɔ̀ ə̂ ɛ̣), and ɨ drops its dot under a mark above
 - Kerning follows the nearest existing letter. Small letters tuck under the hook of ɗ, as after f, and Ɲ and ɲ, whose tail hangs under the letter before, open up after a letter with a descender
 - The slim I also forms between the new capitals (`calt`)
-- Existing glyphs, spacing and kerning are unchanged
+- **’s** (it’s, that’s): the s moves in 1 cell more after the curly apostrophe
+- Existing glyphs and spacing are unchanged, and so is all other kerning
 - 906 glyphs, 769 characters; fully supported languages go from 418 to 705
 
 ## 3.000
