@@ -10,6 +10,8 @@
 
 `add_cyrillic.py` adds the Russian alphabet (3.0) from `sources/svg/cyrillic/`: the drawings, Й й, the letters shared with Latin, the anchors and the kerning. It runs once, on a 2.007 UFO.
 
+`add_african.py` adds the African Latin letters and the palochka (3.1) from `sources/svg/african/`: the drawings, the shared letters, the dotless ɨ, the anchors and the kerning. It runs once, on a 3.0 UFO.
+
 The scripts here are history, kept for transparency, not part of the normal build:
 
 - `build.py` imports the glyph SVGs in `../svg` into a copy of the earlier game-version OTF of this typeface. That file is **not** in this repository; set `ROUND_PEGS_BASE_OTF` to a copy if you have one.

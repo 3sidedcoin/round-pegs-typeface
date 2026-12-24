@@ -9,6 +9,7 @@
 - The ring (since 2.007) is the degree sign: 3 cells wide with an open centre, 1 cell above the letter. The solid square it replaced was the heaviest mark in the font.
 - Extended Latin (since 2.007): see [Extended Latin](#extended-latin).
 - Russian (since 3.0): see [Russian](#russian).
+- African letters (since 3.1): see [African letters](#african-letters).
 - Lowercase (since 2.000): see [Lowercase](#lowercase). Until 2.000 lowercase mapped to the capitals.
 
 ## Widths
@@ -69,3 +70,17 @@ Added in 3.0. The drawings are in `sources/svg/cyrillic/` (one SVG per glyph nam
 - Й and й are И and и with the breve of Ğ, centred, with the same gap as on Ğ and ğ.
 - A combining mark above is centred on the letter, on a half cell where the width asks for it, with the gap it has on Latin letters.
 - Kerning follows the nearest Latin letter. Small letters stop where the bar of Г or Т ends (gap 0) and never go under it; only a period, comma or semicolon does. Г and г take punctuation like r, т like T and У like Y. The comma stops short of the period's place, because its tail would touch the stem. After У only д and л move in, because the others would touch. Р keeps the pairs it has as the Latin P (Ра, Ро) and adds д л ф. в з й ъ ы ь э я keep the 1-cell gap after Г and Т, because their top row or breve would meet the bar.
+
+## African letters
+
+Added in 3.1. The drawings are in `sources/svg/african/` (one SVG per glyph name, baseline at y=20, or y=24 for the four with a hook above the capitals) and go into the UFO with `sources/tools/add_african.py`, which also writes the African part of `features.fea`.
+
+- Capitals are 5 cells tall. ɔ ɩ ɲ keep the 3-cell x-height; ɛ ə ʉ ʋ ƴ are 4, like the a, because 3 rows leave no room for their shape.
+- Hooks: ɓ ɗ Ƙ ƙ carry theirs 1 cell above the capitals, on the stem and all at one height, so they line up in words like ɓaƙi. Ɓ and Ɗ have theirs at the top left, inside the cap height. Ƴ ƴ hook to the right, Ʋ ʋ curl inward. Most fonts put the hook of Ƙ on its arm; here it is on the stem, to match ƙ.
+- Ɔ and Ɛ end in a small upward turn, and ɛ has a slanted top, so it reads as neither a c nor a rupee sign.
+- Ǝ is 3 cells wide with square corners. A true mirror of the E would be almost the 3. ǝ shares the glyph of ə.
+- Ɨ is 5 cells wide with a full bar; there is no slim form. ɨ is an i with a crossbar, and `uni0268.dotless` is the form under a mark above.
+- The saltillo Ꞌ ꞌ is the straight apostrophe, and the palochka Ӏ ӏ the slim I (`I.ss05`). Ɩ is the l's shape, so that it differs from both I and the palochka.
+- The tail of Ɲ and ɲ hangs 2 cells left of the letter, under the one before it.
+- Kerning follows the nearest existing letter (ɔ as o, Ƴ as Y, Ɩ as L, Ʋ as V, and so on), and a move that would make two letters touch is left out. x-height letters and a period or comma move 1 cell in under the hook of ɗ. Ɲ and ɲ after a letter or sign that goes below the baseline move away by 1 or 2 cells, until the tail is clear. ƳA and ʋe keep the 1-cell gap, as YA and ve do.
+- A letter with a tone mark has no code point of its own, so a contextual rule takes the move back where the mark would meet the neighbour (T before ɔ̃).

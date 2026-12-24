@@ -1,16 +1,26 @@
-Round Pegs — language coverage (Latin and Cyrillic scripts, checked with shaperglot 1.2.2 on v3.000)
+Round Pegs — language coverage (Latin and Cyrillic scripts, checked with shaperglot 1.2.2 on v3.100)
 
-FULLY COVERED (418)
+FULLY COVERED (705)
 Abaza
+Abron
 Abua
 Achinese
 Achuar-Shiwiar
+Adangme
 Adara
+Adele
+Adioukrou
+Adyghe
 Afar
 Afrikaans
+Agatu
+Aghem
 Aguaruna
+Agwagwune
 Ahtna
 Ainu (Latin)
+Akoose
+Akuapem Twi
 Alago
 Albanian
 Alekano
@@ -19,46 +29,90 @@ Amahuaca
 Amarakaeri
 Amis
 Anaang
+Anufo
+Anyin
 Ao Naga
+Arabela
 Arabic, Chadian Spoken
 Aragonese
 Aromanian
+Ashe
 Ashéninka Perené
 Asturian
 Asu
+Avaric
+Avokaya
+Awa-Cuaiquer
 Awak
+Awing
+Ayizo Gbe
 Aymara
+Azerbaijani
+Baatonum
+Bacama
+Bafia
+Bafut
+Baga Sitemu
+Baka, Cameroon/Gabon
+Baka, DRC/South Sudan
+Balanta-Ganja
 Balinese
+Bambara
+Bana
 Banda, West Central
 Bangwinji
 Banjar
+Baoulé
 Bapuku
 Bari
+Basa
 Basque
+Bassari
 Batak Toba
 Bedawiyet
 Bekwarra
 Bemba
 Bena
 Bench
+Beng
 Benga
+Berom
+Bhele
+Biali
 Bikol
 Bilen
+Bimoba
 Bini
 Bislama
 Bokobaru
+Bomu
+Bongo
+Bora
 Bosnian
+Bozo, Hainyaxo
 Breton
 Bube
+Buginese
+Bulu
+Bura-Pabir
+Burak
+Bété, Daloa
+Bété, Guiberoua
 Cahungwarya
+Cakfem-Mushere
 Candoshi-Shapra
+Carib
 Cashibo-Cacataibo
 Cashinahua
 Catalan
 Cebuano
+Central-Eastern Niger Fulfulde
+Cerma
 Chachi
 Chamorro
 Chavacano, Philippines (Latin)
+Chayahuita
+Chechen
 Cheyenne
 Chickasaw
 Chiduruma
@@ -67,7 +121,9 @@ Chimborazo Highland Quichua
 Chin, Falam
 Chinantec, Ojitlán
 Chokwe
+Chumburung
 Chuukese
+Cishingini
 Colognian
 Comorian, Ngazidja
 Cornish
@@ -77,60 +133,112 @@ Crioulo, Upper Guinea
 Croatian
 Czech
 C’Lela
+Daba
+Dagaare, Southern
 Danish
+Dargwa
 Dawro
+Dazaga
+Deg
 Delaware
+Delo
+Dendi
+Denya
+Dghwede
+Dida, Yocoboué
+Didinga
 Dikaka
+Dogon, Toro So
+Duala
 Dutch
+Duya
+Dyan
+Dyula
+Dza
 Ebira
+Ede Cabe
+Ede Ica
+Ede Idaca
+Ede Ije
 Efik
+Ejagham
 Ekajuk
 Ekpeye
 Elfdalian
+Elip
 Embu
+Engenni
 English
 Erzya
 Esan
 Esperanto
 Estonian
+Etkywan
+Etulo
+Ewondo
 Ezaa
+Fanti
 Faroese
 Fijian
 Filipino
 Finnish
+Frafra
 French
 Friulian
+Fulah
+Fulfulde, Adamawa
+Fulfulde, Borgu
+Fulfulde, Western Niger
 Fuliiru
+Ga
 Gagauz
 Gamo
 Ganda
 Garifuna
+Gbari
 Gbaya, Sudan
+Gbaya-Mbodomo
 German
 Gheg Albanian
+Ghomala
+Gikyode
 Gilbertese
+Goemai
 Gofa
+Gonja
+Gor
 Gourmanchéma
 Guadeloupean Creole French, Martinique (Latin)
 Guarani
+Gude
+Gulay
+Gumuz
+Gun
+Guro
 Gusii
+Gwak
 Gwichʼin
 Gyele
 Hadiyya
 Haitian Creole
+Hanga
 Hani
 Harari
+Hausa
 Hawaiian
+Hdi
 Hiligaynon
 Hmong
 Hmong, Northern Qiandong
 Hmong, Southern Qiandong
 Hopi
 Huastec, San Luís Potosí
+Huitoto, Murui
 Hungarian
 Hyam
 Ibani
 Icelandic
+Idoma
 Igede
 Ijo, Southeast
 Ika
@@ -139,67 +247,116 @@ Ikwo
 Iloko
 Inari Sami
 Indonesian
+Ingush
 Innu
 Interlingua
 Iraqw
 Irish
 Italian
+Iten
 Ivbie North-Okpela-Arhe
 Izere
 Izii
 Jamaican Creole English
 Javanese
+Jenaama Bozo
 Jibu
 Jju
 Jola-Fonyi
 Jukun Takum
+Jur Modo
+Kabalai
+Kabardian
+Kabba
 Kabuverdianu
 Kaingang
+Kako
 Kalanga
 Kalenjin
 Kamba
+Kamuku
+Kamwe
 Kaonde
 Kaqchikel, Central
+Karaboro, Eastern
+Karamojong
+Karekare
 Karelian
 Kashubian
+Keliko
+Kenyang
 Khasi
+Kibaku
 Kikuyu
 Kimbundu
+Kimré
 Kinyarwanda
 Kirike
 Kirmanjki
+Kissi, Northern
+Kita Maninkakan
 Kituba
 Klingon (Latin)
+Koma
 Kombe
 Kongo
 Konjo
+Konkomba
+Koro Wachi
+Kouya
+Koyra Chiini
+Koyraboro Senni
+Krache
+Krio
+Krumen, Plapo
+Krumen, Tepo
 Kuanyama
+Kukele
+Kulango, Bouna
 Kumyk
 Kunama
 Kurdish (Latin)
 Kuria
+Kusaal
 Kutep
 Kutu
+Kwanja
+Kwasio
 Kwere
 Kʼicheʼ
 Ladin
 Ladino (Latin)
+Lak
+Lamang
 Lamba
+Lamnso’
+Langi
 Lango, Uganda
 Latgalian
 Latin
 Latvian
 Lele
+Lendu
+Lese
+Lezghian
+Ligbi
 Ligurian
+Limba, West-Central
+Limbum
+Lingala
 Lithuanian
+Lobala
+Logo
 Lojban (Latin)
 Lokaa
+Loko
 Lombard
 Lomwe
 Longuda
 Low German
 Lower Sorbian
 Lozi
+Luba-Katanga
 Luba-Lulua
 Luguru
 Lule Sami
@@ -208,65 +365,128 @@ Luvale
 Luwo
 Luxembourgish
 Luyia
+Maasina Fulfulde
 Machame
+Mada
 Madurese
+Mafa
 Makhuwa
 Makhuwa-Meetto
 Makonde
 Malay (Latin)
+Malba Birifor
 Maltese
 Mam
+Mamara Senoufo
+Mambila, Cameroon
 Mambila, Nigeria
+Mampruli
+Mandingo
 Mandinka
 Mandjak
+Mangbetu
+Maninka, Sankaran
+Maninkakan, Eastern
 Mankanya
 Manx
 Manyika
+Maore Comorian, Latin
 Maori
 Mapuche
 Marshallese
 Masaaba
+Masai
 Matsés (Latin)
 Mazatec, Ixcatlán
 Ma’di
+Mbe
 Mbembe, Cross River
+Mbo
+Mbugwe
+Mbuko
+Mbula-Bwazza
+Mende
+Merey
 Meru
+Metaʼ
+Mexican Mam
+Me’en
+Mi'kmaq
 Minangkabau
 Mirandese
 Mixe, Totontepec
+Mixtec, Metlatónoc
 Mizo (Latin)
+Mmaala
+Moba
 Mohawk
+Mokole
 Moksha
+Mongo
 Montenegrin (Latin)
 Morisyen
+Morokodo
+Mossi
+Mundang
+Murle
 Muscogee
+Muslim Tat
+Muslim Tat, Latin
+Muyang
+Mwaghavul
+Mwan
 Mwani
+Ménik
 Mískito
+Mündü
+Nafaanra
 Nahuatl, Central
 Nara
+Nawuri
 Ndamba
 Ndau
+Ndogo
 Ndonga
 Neapolitan
+Ngangam
+Ngas
+Ngbandi, Northern
+Ngiemboon
 Ngindo
+Ngiti
 Ngulu
+Nigerian Fulfulde
 Nigerian Pidgin
+Ninzo
 Niuean
+Nkonya
 Nogai
+Nomaande
 Nomatsiguenga
+Noon
+Noone
 North Ndebele
+Northern Bobo Madaré
+Northern Dagara
 Northern Sami
 Northern Sotho
 Norwegian
 Norwegian Bokmål
 Norwegian Nynorsk
 Novial
+Ntcham
+Nugunu
+Nuni, Northern
 Nupe-Nupe-Tako
+Nyabwa
+Nyamwezi
 Nyanja
 Nyankole
 Nyasa Tonga
 Nyemba
 Nyoro
+Nzakara
+Nzima
 Obolo
 Occitan
 Ogbah
@@ -275,9 +495,13 @@ Oromo
 Oroqen
 Otomi, Mezquital
 Otuho
+Paasaal
 Palauan
 Pampanga
+Pangu
 Papiamento
+Parkwa
+Pero
 Picard
 Piedmontese
 Pijin
@@ -288,6 +512,7 @@ Polish
 Pontic (Latin)
 Portuguese
 Prussian
+Pulaar
 Purepecha
 Páez
 Pökoot
@@ -303,11 +528,14 @@ Romanian
 Romansh
 Romany
 Rombo
+Ron
 Ronga
 Rundi
 Russian
 Rwa
 Réunion Creole French
+Saafi-Saafi
+Safaliba
 Saho
 Samburu
 Samoan
@@ -320,11 +548,15 @@ Sassarese Sardinian
 Scots
 Scottish Gaelic
 Secoya
+Sekpele
+Selee
 Sena
 Serbian (Latin)
 Seri
 Seselwa Creole French
 Shambala
+Sharanahua
+Sheko
 Shilluk
 Shipibo-Conibo
 Shona
@@ -333,68 +565,111 @@ Sicilian
 Sidamo
 Siksika
 Silesian
+Siona
+Sisaala, Tumulung
 Slovak
 Slovenian
 Soga
 Somali
+Soninke
+South Central Banda
 South Ndebele
+Southern Bobo Madaré
+Southern Nuni
 Southern Sami
+Southern Samo
 Southern Sotho
 Spanish
 Sranan Tongo
 Suba
 Sukuma
 Sundanese
+Suri, Tirmaga-Chai
+Susu
 Swahili
 Swahili, Congo
 Swati
 Swedish
 Swiss German
+Syenara Senoufo
 Sãotomense
+Sénoufo, Djimini
+Sénoufo, Supyire
+Tabassaran
 Tahitian
 Taita
 Takwane
+Tal
 Talinga-Bwisi
+Talysh (Latin)
+Tampulma
+Tangale
+Tarok
+Tasawaq
+Tedaga
 Tedim Chin
+Teke-Ebo
+Tera
 Tetum
 Tetun Dili
 Tiv
+Tiéyaxo Bozo
 Tlingit
 Toba
+Tojolabal
 Tok Pisin
 Tokelau
+Tomo Kan Dogon
 Tonga
 Tongan
 Tooro
 Toposa
 Totonac, Papantla
+Toura
+Toussian, Southern
+Tsakhur
+Tsakhur (Latin)
+Tsikimba
+Tsishingini
 Tsonga
 Tsuvadi
 Tswana
 Tula
 Tumbuka
+Tunen
 Turkish
 Turkmen (Latin)
 Tuvalu
+Tuwuli
 Tyap
 Tzeltal, Oxchuc
 Tzotzil, Chamula
+Téén
 Uab Meto
 Umbundu
 Upper Sorbian
+Urarina
 Uyghur (Latin)
 Uzbek
+Vagla
+Vai (Latin)
 Venetian
 Veps
 Vidunda
 Volapük
 Vunjo
 Võro
+Waama
+Waja
 Wallisian
 Walloon
 Walser
+Wamey
+Wan
+Wandala
 Waorani
 Waray
+Warji
 Warlpiri
 Wayuu
 Welsh
@@ -402,36 +677,55 @@ West Albay Bikol
 Western Frisian
 Wolaytta (Latin)
 Wolof
+Wè Northern
+Xaasongaxango
 Xavánte
 Xhosa
+Yagua
+Yalunka
+Yamba
+Yambeta
 Yaneshaʼ
+Yangben
+Yanomamö
 Yao
 Yapese
 Yasa
+Yemba
+Yoruba, Benin
 Yucateco
 Zaghawa
 Zande
+Zarma
 Zayse
 Zaza
 Zigula
+Zulgo-Gemzek
 Zulu
 Zuni
 Záparo
 ut-Hun
 ut-Ma’in
 
-COVERED EXCEPT A FEW AUXILIARY LETTERS (14)
+COVERED EXCEPT A FEW AUXILIARY LETTERS (21)
+Abidji
 Acoli
+Bissa
 Bulgarian
+Bushi
 Galician
 Gawwada
-Hanga
+Grebo
 Igbo
 Kalaallisut
+Kasem
+Kasem, Burkina Faso
 Lakota
+Lugbara
 Luo
 Malagasy
+Ndut
 Punu
-Tedaga
 Tsamai
 Wendat
+gevové
