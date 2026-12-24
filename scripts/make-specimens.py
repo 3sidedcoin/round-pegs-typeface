@@ -387,11 +387,13 @@ def make_figures(font):
     save("figures", c.images(), alt)
 
 
-MARKS = "\u0301\u0300\u0302\u0303\u0308\u030A\u030C\u0306\u0304\u0307\u030B\u0327\u0328\u0326"
+MARKS = "\u0301\u0300\u0302\u0303\u0308\u030A\u030C\u0306\u0304\u0307\u030B\u0327\u0323\u0331\u0328\u0326"
 MARK_BASES = "QXWMBZHKJ"
-# Lithuanian accented capitals with a tone mark, then a top accent stacked on a dot above (mkmk)
+# Lithuanian accented capitals with a tone mark, a top accent stacked on a dot above (mkmk)
 STACKS = ["E\u0307\u0301", "U\u0304\u0301", "I\u0307\u0301", "Q\u0307\u0301", "M\u0307\u0303", "X\u0307\u0300",
           "W\u0307\u0304", "K\u0307\u030C", "Z\u0307\u0302"]
+# Yoruba: a tone mark on a letter with a dot below
+YORUBA = ["\u1eb8\u0301", "\u1ecc\u0300", "\u1eb9\u0301", "\u1ecd\u0300"]
 
 
 # lowercase: i and j drop their dot under a combining accent (also past an ogonek, Lithuanian), and the
@@ -421,16 +423,19 @@ def make_marks(font):
             continue
         for j in range(len(MARK_BASES)):
             b = MARK_BASES[(k + j) % len(MARK_BASES)]
+            if b == "Q" and m in "\u0327\u0323\u0331":
+                continue  # the tail is in the way of a mark below
             if uses_gpos(font, b + m, "mark"):
                 singles.append(b + m); k += j + 1
                 break
-    singles = singles[:12]
-    stacks = [s for s in STACKS if font.has(s) and stacked(font, s)][:9]
+    singles = singles[:14]
+    stacks = [s for s in STACKS if font.has(s) and stacked(font, s)][:8]
+    stacks += [s for s in YORUBA if uses_gpos(font, s, "mark")]
     if not singles or not stacks:
         raise SystemExit("marks: nothing to show")
     lower = [s for s in LOWER_MARKS if font.has(s)]
     for title, items, extra in (("single marks: a capital + a combining accent, placed by mark", singles, 0),
-                                ("stacked marks: Lithuanian tone marks, and accents on a dot above (mkmk)", stacks, 1),
+                                ("stacked marks: accents on a dot above (mkmk), Lithuanian and Yoruba", stacks, 1),
                                 ("lowercase: i and j lose their dot under an accent (ccmp), and the wedge caron", lower, 0)):
         if not items:
             continue
@@ -446,7 +451,7 @@ def make_marks(font):
                                     s[0] + " with " + " and ".join(unicodedata.name(m).replace("COMBINING ", "").lower() for m in s[1:])
                                     for s in items)
     alt = ("Mark positioning. First row: capitals with a single combining accent placed by the font's mark feature (" +
-           names(singles) + "). Second row: two accents stacked, a tone mark over Lithuanian capitals and accents placed on a dot above by mark-to-mark positioning (" + names(stacks) +
+           names(singles) + "). Second row: two accents stacked, a tone mark over Lithuanian capitals and accents placed on a dot above by mark-to-mark positioning, and Yoruba tone marks on letters with a dot below (" + names(stacks) +
            "). Third row: lowercase i and j losing their dot under an accent, including past an ogonek (" + names(lower) +
            "), where ď ľ ť Ľ carry a slanted wedge beside the stem instead of a caron. Accents are shown in colour.")
     save("marks", c.images(), alt)
@@ -678,12 +683,13 @@ def make_changes_grid(font, prev, delta, items, c, size, cell):
     c.y += px(640, LABEL)
     c.label(MARGIN, c.y, f"{len(items)} glyphs new or redrawn in {font.version}")
     top = c.y + 2 * cell
-    rowh = px(1024, size) + 2 * cell
+    tall = px(max(1024, max((font.bounds(n) or (0, 0, 0, 0))[3] for n, _ in items)), size)   # the ring rises past the accents
+    rowh = tall + 3 * cell
     for i, (n, kind) in enumerate(items):
         x = MARGIN + (i % cols) * gw
-        base = top + (i // cols) * rowh + px(768, size)
+        base = top + (i // cols) * rowh + tall
         c.glyph(font.gid[n], x, base, size, "accent")
-    c.y = top + ((len(items) + cols - 1) // cols) * rowh
+    c.y = top + ((len(items) + cols - 1) // cols) * rowh + 2 * cell
     new = [describe(font, n) for n, k in items if k == "new"]
     red = [describe(font, n) for n, k in items if k == "redrawn"]
     alt = (f"What changed from {delta['prev']} to {font.version}, drawn in colour: "

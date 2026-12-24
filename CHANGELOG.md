@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.007
+- **Extended Latin:** 128 more accented letters, built from the existing letters and marks: dot above (Ḃ Ḋ Ḟ Ṁ Ṗ Ṡ Ṫ), dot below (Ạ Ḍ Ḥ Ḷ Ṃ Ṇ Ọ Ṛ Ṣ Ṭ), line below (Ḏ Ḵ Ḻ Ṉ Ṟ Ṯ), Ḫ, Ǽ, Ǣ, Ẑ, Ỹ and more, in capitals and lowercase. They complete Igbo's and Yoruba's dotted letters, traditional Irish, and the romanisation of Sanskrit and Gujarati, and take the fully supported languages from 349 to 411
+- **New ring:** Å å Ů ů (and ˚ and the combining ring) now carry a small open ring, the same drawing as the degree sign, 1 cell above the letter, in place of the solid square. **Text already set with these letters changes appearance**, and Å and Ů rise 1 cell higher. ů after Y is no longer kerned, because the ring would sit on the Y's arm
+- Combining dot below (U+0323) and line below (U+0331) attach to any letter, and a tone mark stacks above a letter with a dot below (Yoruba ẹ́ ọ̀)
+- The new letters follow `ss01`, `ss03`, `ss04`, `ss05`, `ss09` and `ss10`, and kern like their base letters unless the mark would touch
+- `usWinDescent` is now 512, so Windows doesn't clip the dot under ỵ. The line height is unchanged
+- 834 glyphs, 673 characters
+
 ## 2.006
 - **Stylistic sets renumbered.** The narrow Y, X, N, O and U (formerly `ss06`, `ss07`, `ss08`, `ss11`, `ss12`) now live only in the narrow-capitals set with C E F J L, and the sets close up to `ss01`–`ss10`: `ss06` slashed zero (was `ss09`), `ss07` closed four (was `ss10`), `ss08` alternate ampersand (was `ss13`), `ss09` alternate K (was `ss14`), `ss10` narrow capitals (was `ss15`). `ss01`–`ss05` are unchanged. Text set with the old numbers needs the new ones; the shapes are the same
 - 674 glyphs, 543 characters
