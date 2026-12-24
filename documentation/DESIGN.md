@@ -6,6 +6,8 @@
 - Convex corners: radius 1 unit. Concave fillets and four-pointed stars where cells join only diagonally (radius = half cell).
 - Accent marks are one canonical shape each, anchored to the base letter's frame centre (ogonek: right edge), and always land on half-cell offsets.
 - Ľ takes a slanted wedge beside the stem (`caron.alt`: two cells joined diagonally, top right to lower left, 1 cell clear of the stem) instead of the caron above, as Slovak expects. It is drawn to differ from the straight apostrophe. Ľ is left out of the L kerning class, because at gap 0 the wedge would touch T, V and Y. The prime ′ and double prime ″ use the same wedge, so they differ from the straight quotes ' and ".
+- The ring (since 2.007) is the degree sign: 3 cells wide with an open centre, 1 cell above the letter. The solid square it replaced was the heaviest mark in the font.
+- Extended Latin (since 2.007): see [Extended Latin](#extended-latin).
 - Lowercase (since 2.000): see [Lowercase](#lowercase). Until 2.000 lowercase mapped to the capitals.
 
 ## Widths
@@ -44,3 +46,13 @@ Added in 2.000. The drawings are in `sources/svg/lowercase/` (one SVG per letter
   - ď ľ ť before a plain x-height letter move in 1 cell, so the letter tucks under the wedge; a period or comma after them moves in 2 cells. Letters with a mark above, and tall letters, keep the normal gap.
   - A period or comma before f moves in 1 cell, as before 4. After f, both move in 2 cells, as after r: the period tucks under the hook.
   - y. v. w. k. are not kerned.
+
+## Extended Latin
+
+Added in 2.007 by `sources/tools/add_latin_extended.py`: 128 letters, each a component of its base letter plus the marks the capitals already use.
+
+- Marks are centred on the letter, on a half cell where the width asks for it, 1 cell above or below it.
+- On very narrow or lopsided letters the mark goes to an edge instead: the dot sits under the foot of ḷ ḹ and ṭ, under the stem of ṛ ṝ, and over the hook of ḟ and ẛ; the bar of ḹ and ḻ lines up with the letter's left edge.
+- The dot of ỵ goes under the whole tail, so the letter is 7 cells tall and reaches 4 cells below the baseline, 1 past the default line. Beside the tail it read as a full stop. Text that uses it needs a looser line.
+- The combining dot below (U+0323) and line below (U+0331) follow the same rules on letters without a drawn form: under a tail, the dot sits under the tail (g̣ p̣).
+- Kerning is inherited from the base letter. A pair is left out where the mark would touch the neighbour (Pṽ, Yẍ), and where the new ring would sit on the arm of the Y (Yů, Yẘ). With `ss05`, the slim accented I still meets a neighbour's mark at the same height, as it did before 2.007.

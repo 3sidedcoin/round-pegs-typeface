@@ -1,7 +1,10 @@
-Round Pegs — language coverage (Latin script, checked with shaperglot on v1.012; every Latin letter and mark was already in at v1.012 and none has been removed since, only symbols were added and S and 5 redrawn)
+Round Pegs — language coverage (Latin script, checked with shaperglot 1.2.2 on v2.007)
 
-FULLY COVERED (349)
+FULLY COVERED (411)
+Abua
 Achinese
+Achuar-Shiwiar
+Adara
 Afar
 Afrikaans
 Aguaruna
@@ -20,6 +23,7 @@ Arabic, Chadian Spoken
 Aragonese
 Aromanian
 Ashéninka Perené
+Asturian
 Asu
 Awak
 Aymara
@@ -32,16 +36,20 @@ Bari
 Basque
 Batak Toba
 Bedawiyet
+Bekwarra
 Bemba
 Bena
 Bench
 Benga
 Bikol
 Bilen
+Bini
 Bislama
 Bokobaru
 Bosnian
 Breton
+Bube
+Cahungwarya
 Candoshi-Shapra
 Cashibo-Cacataibo
 Cashinahua
@@ -51,9 +59,11 @@ Chachi
 Chamorro
 Chavacano, Philippines (Latin)
 Cheyenne
+Chickasaw
 Chiduruma
 Chiga
 Chimborazo Highland Quichua
+Chin, Falam
 Chinantec, Ojitlán
 Chokwe
 Chuukese
@@ -70,11 +80,17 @@ Dawro
 Delaware
 Dikaka
 Dutch
+Ebira
+Efik
+Ekajuk
+Ekpeye
 Elfdalian
 Embu
 English
+Esan
 Esperanto
 Estonian
+Ezaa
 Faroese
 Fijian
 Filipino
@@ -86,18 +102,21 @@ Gagauz
 Gamo
 Ganda
 Garifuna
+Gbaya, Sudan
 German
 Gheg Albanian
 Gilbertese
 Gofa
 Gourmanchéma
 Guadeloupean Creole French, Martinique (Latin)
+Guarani
 Gusii
 Gwichʼin
 Gyele
 Hadiyya
 Haitian Creole
 Hani
+Harari
 Hawaiian
 Hiligaynon
 Hmong
@@ -106,19 +125,33 @@ Hmong, Southern Qiandong
 Hopi
 Huastec, San Luís Potosí
 Hungarian
+Hyam
+Ibani
 Icelandic
+Igede
+Ijo, Southeast
+Ika
+Ikwere
+Ikwo
 Iloko
 Inari Sami
 Indonesian
 Innu
 Interlingua
 Iraqw
+Irish
 Italian
+Ivbie North-Okpela-Arhe
 Izere
+Izii
 Jamaican Creole English
 Javanese
+Jibu
+Jju
 Jola-Fonyi
+Jukun Takum
 Kabuverdianu
+Kaingang
 Kalanga
 Kalenjin
 Kamba
@@ -130,6 +163,7 @@ Khasi
 Kikuyu
 Kimbundu
 Kinyarwanda
+Kirike
 Kirmanjki
 Kituba
 Klingon (Latin)
@@ -138,7 +172,9 @@ Kongo
 Konjo
 Kuanyama
 Kunama
+Kurdish (Latin)
 Kuria
+Kutep
 Kutu
 Kwere
 Kʼicheʼ
@@ -153,8 +189,10 @@ Lele
 Ligurian
 Lithuanian
 Lojban (Latin)
+Lokaa
 Lombard
 Lomwe
+Longuda
 Low German
 Lower Sorbian
 Lozi
@@ -167,11 +205,13 @@ Luwo
 Luxembourgish
 Luyia
 Machame
+Madurese
 Makhuwa
 Makhuwa-Meetto
 Makonde
 Malay (Latin)
 Maltese
+Mam
 Mambila, Nigeria
 Mandinka
 Mandjak
@@ -180,13 +220,17 @@ Manx
 Manyika
 Maori
 Mapuche
+Marshallese
 Masaaba
 Matsés (Latin)
 Mazatec, Ixcatlán
+Ma’di
+Mbembe, Cross River
 Meru
 Minangkabau
 Mirandese
 Mixe, Totontepec
+Mizo (Latin)
 Mohawk
 Montenegrin (Latin)
 Morisyen
@@ -201,6 +245,7 @@ Ndonga
 Neapolitan
 Ngindo
 Ngulu
+Nigerian Pidgin
 Niuean
 Nomatsiguenga
 North Ndebele
@@ -210,16 +255,19 @@ Norwegian
 Norwegian Bokmål
 Norwegian Nynorsk
 Novial
+Nupe-Nupe-Tako
 Nyanja
 Nyankole
 Nyasa Tonga
 Nyemba
 Nyoro
+Obolo
 Occitan
 Ogbah
 Okiek
 Oromo
 Oroqen
+Otomi, Mezquital
 Otuho
 Palauan
 Pampanga
@@ -233,6 +281,7 @@ Pohnpeian
 Polish
 Pontic (Latin)
 Portuguese
+Prussian
 Purepecha
 Páez
 Pökoot
@@ -240,9 +289,13 @@ Quechua
 Qʼeqchiʼ
 Rarotongan
 Rendille
+Reshe
+Rigwe
 Rinconada Bikol
+Romani, Balkan
 Romanian
 Romansh
+Romany
 Rombo
 Ronga
 Rundi
@@ -258,6 +311,7 @@ Sapiny
 Sardinian
 Sassarese Sardinian
 Scots
+Scottish Gaelic
 Secoya
 Sena
 Serbian (Latin)
@@ -268,6 +322,7 @@ Shilluk
 Shipibo-Conibo
 Shona
 Shuar, Ecuador (Latin)
+Sicilian
 Sidamo
 Siksika
 Silesian
@@ -292,15 +347,19 @@ Sãotomense
 Tahitian
 Taita
 Takwane
+Talinga-Bwisi
 Tedim Chin
 Tetum
 Tetun Dili
 Tiv
+Tlingit
+Toba
 Tok Pisin
 Tokelau
 Tonga
 Tongan
 Tooro
+Toposa
 Totonac, Papantla
 Tsonga
 Tsuvadi
@@ -310,6 +369,7 @@ Tumbuka
 Turkish
 Turkmen (Latin)
 Tuvalu
+Tyap
 Tzeltal, Oxchuc
 Tzotzil, Chamula
 Uab Meto
@@ -350,21 +410,20 @@ Zigula
 Zulu
 Zuni
 Záparo
+ut-Hun
+ut-Ma’in
 
-COVERED EXCEPT A FEW AUXILIARY LETTERS (16)
+COVERED EXCEPT A FEW AUXILIARY LETTERS (13)
 Acoli
 Galician
 Gawwada
 Hanga
-Harari
-Irish
+Igbo
 Kalaallisut
-Kurdish (Latin)
 Lakota
 Luo
 Malagasy
-Nupe-Nupe-Tako
 Punu
-Scottish Gaelic
+Tedaga
 Tsamai
 Wendat

@@ -3,7 +3,7 @@
 <!-- auto:pic-header -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/header-dark.png">
-  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 2.006: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
+  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 2.007: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
 </picture>
 <!-- /auto -->
 
@@ -15,7 +15,7 @@ since 2.000 lowercase letters have their own shapes.
 
 Designed by Tejas at [3 Sided Coin](https://3sided.co.in). Originally made for the game *Shade, Shade, Hide!!!*, then extended and released as a free, open typeface.
 
-**Version <!-- auto:version -->2.006<!-- /auto -->: <!-- auto:glyphs -->674<!-- /auto --> glyphs, <!-- auto:chars -->543<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
+**Version <!-- auto:version -->2.007<!-- /auto -->: <!-- auto:glyphs -->834<!-- /auto --> glyphs, <!-- auto:chars -->673<!-- /auto --> characters.** The history of what was added is in [CHANGELOG.md](CHANGELOG.md).
 
 <!-- auto:pic-demo -->
 <picture>
@@ -31,11 +31,11 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-changes -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/changes-dark.png">
-  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 2.004 to 2.006, drawn in colour: 48 new glyphs (P_v_t_period L_d_period L_d_period (ss10) B_d_period S_t_d_period S_t_r_period P_d_period R_d_period R_e_c_d_period R_e_c_d_period (ss10) R_e_g_d_period R_e_g_d_period (ss10) E_s_t_period E_s_t_period (ss10) S_t_period L_t_d_period E_s_t_d_period E_s_t_d_period (ss10) C_o_period M_r_s_period M_r_period D_r_period C_o_period (ss10) C (ss10) E (ss10) F (ss10) J (ss10) L (ss10) Ç (ss10) Ć (ss10) Ĉ (ss10) Ċ (ss10) Č (ss10) È (ss10) É (ss10) Ê (ss10) Ë (ss10) Ē (ss10) Ĕ (ss10) Ė (ss10) Ę (ss10) Ě (ss10) Ȩ (ss10) Ẽ (ss10) Ĵ (ss10) Ĺ (ss10) Ļ (ss10) Ŀ (ss10)) and 7 redrawn (⁸ ₈ 8 (numr) ⅛ ⅜ ⅝ ⅞).">
+  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 2.006 to 2.007, drawn in colour: 160 new glyphs (Ḃ ḃ Ḋ ḋ Ḟ ḟ Ḣ ḣ Ṁ ṁ Ṅ ṅ Ṗ ṗ Ṙ ṙ Ṡ ṡ Ṫ ṫ Ẇ ẇ Ẋ ẋ Ẏ ẏ ẛ Ạ ạ Ḅ ḅ Ḍ ḍ Ẹ ẹ Ḥ ḥ Ị ị Ḳ ḳ Ḷ ḷ Ṃ ṃ Ṇ ṇ Ọ ọ Ṛ ṛ Ṣ ṣ Ṭ ṭ Ụ ụ Ṿ ṿ Ẉ ẉ Ỵ ỵ Ẓ ẓ Ậ ậ Ặ ặ Ệ ệ Ḹ ḹ Ộ ộ Ṝ ṝ Ṩ ṩ Ḇ ḇ Ḏ ḏ ẖ Ḵ ḵ Ḻ ḻ Ṉ ṉ Ṟ ṟ Ṯ ṯ Ẕ ẕ Ḱ ḱ Ḿ ḿ Ṕ ṕ Ǽ ǽ Ḡ ḡ Ǣ ǣ Ḧ ḧ ẗ Ẍ ẍ Ḑ ḑ Ḩ ḩ Ṽ ṽ Ỹ ỹ ǰ ẘ ẙ Ẑ ẑ Ḫ ḫ Ị (ss05) Ṙ (ss01) Ṛ (ss01) Ṝ (ss01) Ṟ (ss01) Ḃ (ss03) Ḅ (ss03) Ḇ (ss03) Ṗ (ss04) Ṕ (ss04) Ḳ (ss09) Ḵ (ss09) Ḱ (ss09) Ḟ (ss10) Ṅ (ss10) Ẋ (ss10) Ẏ (ss10) Ẹ (ss10) Ḷ (ss10) Ṇ (ss10) Ọ (ss10) Ụ (ss10) Ỵ (ss10) Ệ (ss10) Ḹ (ss10) Ộ (ss10) Ḻ (ss10) Ṉ (ss10) Ẍ (ss10) Ỹ (ss10) ̣ ̱) and 7 redrawn (å ů Å Ů Ů (ss10) ˚ ̊).">
 </picture>
 <!-- /auto -->
 
-<!-- auto:new-count -->48<!-- /auto --> new and <!-- auto:redrawn-count -->7<!-- /auto --> redrawn glyphs since <!-- auto:since -->2.004<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
+<!-- auto:new-count -->160<!-- /auto --> new and <!-- auto:redrawn-count -->7<!-- /auto --> redrawn glyphs since <!-- auto:since -->2.006<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Features
 
@@ -83,13 +83,13 @@ Lowercase follows the same grid. T, Y, F and P meet a following x-height letter 
 <!-- auto:pic-marks -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/marks-dark.png">
-  <img src="documentation/specimens/marks-light.png" width="800" alt="Mark positioning. First row: capitals with a single combining accent placed by the font's mark feature (Q with acute accent, X with grave accent, M with circumflex accent, B with tilde, Z with diaeresis, H with ring above, J with caron, Q with breve, X with macron, Ẇ, M with double acute accent, B with cedilla). Second row: two accents stacked, a tone mark over Lithuanian capitals and accents placed on a dot above by mark-to-mark positioning (E with dot above and acute accent, U with macron and acute accent, I with dot above and acute accent, Q with dot above and acute accent, M with dot above and tilde, X with dot above and grave accent, W with dot above and macron, K with dot above and caron). Third row: lowercase i and j losing their dot under an accent, including past an ogonek (j with acute accent, i with double acute accent, j with tilde, i with ogonek and grave accent, i with ogonek and acute accent, ď, ľ, ť, Ľ), where ď ľ ť Ľ carry a slanted wedge beside the stem instead of a caron. Accents are shown in colour.">
+  <img src="documentation/specimens/marks-light.png" width="800" alt="Mark positioning. First row: capitals with a single combining accent placed by the font's mark feature (Q with acute accent, X with grave accent, M with circumflex accent, B with tilde, Z with diaeresis, H with ring above, J with caron, Q with breve, X with macron, K with dot above, J with double acute accent, X with cedilla, J with dot below, X with macron below). Second row: two accents stacked, a tone mark over Lithuanian capitals and accents placed on a dot above by mark-to-mark positioning, and Yoruba tone marks on letters with a dot below (E with dot above and acute accent, U with macron and acute accent, I with dot above and acute accent, Q with dot above and acute accent, M with dot above and tilde, X with dot above and grave accent, W with dot above and macron, K with dot above and caron, Ẹ with acute accent, Ọ with grave accent, ẹ with acute accent, ọ with grave accent). Third row: lowercase i and j losing their dot under an accent, including past an ogonek (j with acute accent, i with double acute accent, j with tilde, i with ogonek and grave accent, i with ogonek and acute accent, ď, ľ, ť, Ľ), where ď ľ ť Ľ carry a slanted wedge beside the stem instead of a caron. Accents are shown in colour.">
 </picture>
 <!-- /auto -->
 
-Combining accents attach to any letter through OpenType `mark`, and a second accent stacks on a dot above through `mkmk`, as Lithuanian needs. On lowercase, i and j drop their dot under an accent above (`ccmp`), also past an ogonek (Lithuanian į̀ į́ į̃) and in Dutch íj́. ď, ľ, ť and Ľ carry a slanted wedge beside the stem instead of a caron above, as Czech and Slovak expect; the prime ′ and double prime ″ use the same wedge, so 5′ 11″ is told apart from 5' 11".
+Combining accents attach to any letter through OpenType `mark`, and a second accent stacks on a dot above through `mkmk`, as Lithuanian needs. The dot below and line below attach to any letter too, and a tone mark stacks above a letter with a dot below, as in Yoruba ẹ́ ọ̀. On lowercase, i and j drop their dot under an accent above (`ccmp`), also past an ogonek (Lithuanian į̀ į́ į̃) and in Dutch íj́. ď, ľ, ť and Ľ carry a slanted wedge beside the stem instead of a caron above, as Czech and Slovak expect; the prime ′ and double prime ″ use the same wedge, so 5′ 11″ is told apart from 5' 11".
 
-Stacked accents (Lithuanian Ė́, Ū́ and similar) rise to 1.25 em above the baseline, above the 1.0 em ascender; very tight line-heights may clip them. A few tall glyphs (∑ ∏ ∫ ℓ ↕ and the fractions) run 1 cell below the baseline to 6 above, so use a line-height of at least 1.4.
+Stacked accents (Lithuanian Ė́, Ū́ and similar) rise to 1.25 em above the baseline, above the 1.0 em ascender; very tight line-heights may clip them. The ring on Å and Ů rises to 1.125 em, and the dot under ỵ falls to 0.5 em below the baseline. A few tall glyphs (∑ ∏ ∫ ℓ ↕ and the fractions) run 1 cell below the baseline to 6 above, so use a line-height of at least 1.4.
 
 ### <!-- auto:sets -->10<!-- /auto --> stylistic sets
 
@@ -100,7 +100,7 @@ Stacked accents (Lithuanian Ė́, Ū́ and similar) rise to 1.25 em above the ba
 </picture>
 <!-- /auto -->
 
-**Stylistic alternates**, each in its own set so you can mix them: `ss01` alternate R, `ss02` alternate 1 (with matching ¹ and ₁), `ss03` alternate B, `ss04` alternate P (all three with a square top-left and a notched right side), `ss05` slim I (one cell wide), `ss06` slashed zero, `ss07` closed four, `ss08` alternate ampersand, `ss09` alternate K and `ss10` narrow capitals (C E F J L N O U X Y, all one cell narrower, in one set; the abbreviation ligatures follow it). The accented forms of R, I, Y, N, O, U, K, C, E, J and L have alternates too. In CSS: `font-feature-settings: "ss01", "ss05";`.
+**Stylistic alternates**, each in its own set so you can mix them: `ss01` alternate R, `ss02` alternate 1 (with matching ¹ and ₁), `ss03` alternate B, `ss04` alternate P (all three with a square top-left and a notched right side), `ss05` slim I (one cell wide), `ss06` slashed zero, `ss07` closed four, `ss08` alternate ampersand, `ss09` alternate K and `ss10` narrow capitals (C E F J L N O U X Y, all one cell narrower, in one set; the abbreviation ligatures follow it). The accented forms of these letters have alternates too. In CSS: `font-feature-settings: "ss01", "ss05";`.
 
 ### In use
 
@@ -118,16 +118,16 @@ Latin letters, Latin and Gujarati digits and the arrows share one grid, so a boa
 <!-- auto:pic-languages -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/languages-dark.png">
-  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 349 languages fully supported, and 16 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 2.006.">
+  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 411 languages fully supported, and 13 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 2.007.">
 </picture>
 <!-- /auto -->
 
-<!-- auto:languages -->349<!-- /auto --> languages fully supported, plus <!-- auto:languages-more -->16<!-- /auto --> more with all main letters, checked with shaperglot.
+<!-- auto:languages -->411<!-- /auto --> languages fully supported, plus <!-- auto:languages-more -->13<!-- /auto --> more with all main letters, checked with shaperglot.
 
 Latin Core and Latin Kernel in full, and 97 of the 110 characters in Google Fonts' optional Latin Plus set.
 
-- **Latin:** the Google Fonts Latin Core and Latin Kernel sets in full, and all of Windows-1252. Accented capitals and lowercase are composed from consistent marks, with combining marks positioned through OpenType `mark`. Fully supports <!-- auto:languages -->349<!-- /auto --> languages (shaperglot), including Finnish, Norwegian, Northern Sami and Lithuanian (with tone-mark stacking).
-- **Letters:** capitals and lowercase a–z with ı and ȷ, ẞ Æ Œ Ø Ł Ħ Þ Ð Ŋ Ŧ Ǥ Ʒ Ǯ and the rest of the European Latin range. Every lowercase letter has its own shape, including ß æ œ ø ð þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ ſ.
+- **Latin:** the Google Fonts Latin Core and Latin Kernel sets in full, and all of Windows-1252. Accented capitals and lowercase are composed from consistent marks, with combining marks positioned through OpenType `mark`. Fully supports <!-- auto:languages -->411<!-- /auto --> languages (shaperglot), including Finnish, Norwegian, Northern Sami, Irish and Lithuanian (with tone-mark stacking).
+- **Letters:** capitals and lowercase a–z with ı and ȷ, ẞ Æ Œ Ø Ł Ħ Þ Ð Ŋ Ŧ Ǥ Ʒ Ǯ and the rest of the European Latin range, plus the letters with a dot above, a dot below or a line below (Ṁ Ṡ Ḍ Ḥ Ṇ Ṛ Ṣ Ṭ Ḏ Ṯ and more) used in Igbo and Yoruba, in traditional Irish and in the romanisation of Sanskrit and Gujarati. Every lowercase letter has its own shape, including ß æ œ ø ð þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ ſ.
 - **Numbers:** lining, tabular figures, fractions ¼ ½ ¾ ⅓ ⅔ ⅛ ⅜ ⅝ ⅞ and any other through `frac`, superscripts ⁰–⁹ ⁺ ⁻ ⁼ ⁽ ⁾ ⁿ and subscripts ₀–₉ ₊ ₋ ₌ ₍ ₎ (also through `sups`, `subs`, `sinf`, `numr` and `dnom`), and Gujarati digits ૦–૯ (U+0AE6–U+0AEF) on the same tabular width.
 - **Math and science:** + − × ÷ = ≠ ≈ ± ≤ ≥ ∅ ∫ ∞ ∂ ∏ ∑ √ ∆ π Ω ℓ ℮ ℃ ℉ № ⟨ ⟩, with the degree sign, primes ′ ″ and the fraction slash ⁄.
 - **Arrows and shapes:** ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙, ■ □ ▲ ▼ ▶ ◀ ◆ ◇ ◊ ▪ Ⓓ ♥ ❤ and ✓.
@@ -138,7 +138,7 @@ Latin Core and Latin Kernel in full, and 97 of the 110 characters in Google Font
 <!-- auto:pic-charset -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/charset-dark.png">
-  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 2.006: every glyph with ink, 671 in all, grouped as letters (80), accented letters (213), figures (39), gujarati digits (10), punctuation (52), currency (25), maths (35), arrows (12), symbols (38), accents and marks (29), alternates (138). Glyphs added since 2.004 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 48 new, 7 redrawn.">
+  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 2.007: every glyph with ink, 831 in all, grouped as letters (80), accented letters (341), figures (39), gujarati digits (10), punctuation (52), currency (25), maths (35), arrows (12), symbols (38), accents and marks (31), alternates (168). Glyphs added since 2.006 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 160 new, 7 redrawn.">
 </picture>
 <!-- /auto -->
 
