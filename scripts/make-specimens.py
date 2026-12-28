@@ -542,7 +542,7 @@ def make_marks(font):
 
 
 SET_WORDS = {"ss01": "RIVER", "ss02": "1111", "ss03": "BABY", "ss04": "PEPPER", "ss05": "I, II", "ss06": "2000",
-             "ss07": "44", "ss08": "R&D", "ss09": "KAYAK", "ss10": "JOLLY FLUX"}
+             "ss07": "44", "ss08": "R&D", "ss09": "KAYAK", "ss10": "JOCELYN"}
 
 
 def stylistic_sets(font):
@@ -576,6 +576,8 @@ def make_sets(font):
         if not word:
             raise SystemExit(f"{tag}: add a sample word to SET_WORDS")
         require(font, word, {tag: True}, {}, tag)
+        if c.width(word, size) > xs[4] - xs[3] - 2 * cell or c.width(word, size, {tag: True}) > WIDTH - MARGIN - xs[4] + cell:
+            raise SystemExit(f"{tag}: {word!r} is too wide for its column; pick a shorter word in SET_WORDS")
         run0, run1 = font.shape(word), font.shape(word, {tag: True})
         k = next(i for i, (a, b) in enumerate(zip(run0, run1)) if a[0] != b[0])
         ch = word[run0[k][1]]

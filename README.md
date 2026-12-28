@@ -114,7 +114,7 @@ Stacked accents (Lithuanian Ė́, Ū́ and similar) rise to 1.25 em above the ba
 <!-- auto:pic-stylistic-sets -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/stylistic-sets-dark.png">
-  <img src="documentation/specimens/stylistic-sets-light.png" width="800" alt="Stylistic sets ss01 to ss10, one per row: the set's name, the default and the alternate shape, then a sample word with and without the set (ss01 Alternate R: RIVER; ss02 Alternate 1: 1111; ss03 Alternate B: BABY; ss04 Alternate P: PEPPER; ss05 Slim I: I, II; ss06 Slashed zero: 2000; ss07 Closed four: 44; ss08 Alternate ampersand: R&D; ss09 Alternate K: KAYAK; ss10 Narrow capitals: JOLLY FLUX). Alternate shapes are shown in colour.">
+  <img src="documentation/specimens/stylistic-sets-light.png" width="800" alt="Stylistic sets ss01 to ss10, one per row: the set's name, the default and the alternate shape, then a sample word with and without the set (ss01 Alternate R: RIVER; ss02 Alternate 1: 1111; ss03 Alternate B: BABY; ss04 Alternate P: PEPPER; ss05 Slim I: I, II; ss06 Slashed zero: 2000; ss07 Closed four: 44; ss08 Alternate ampersand: R&D; ss09 Alternate K: KAYAK; ss10 Narrow capitals: JOCELYN). Alternate shapes are shown in colour.">
 </picture>
 <!-- /auto -->
 
