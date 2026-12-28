@@ -364,6 +364,75 @@ def make_contextual(font):
     save("contextual", c.images(), alt)
 
 
+DLIG_WORDS = {"Th": "The", "ks": "Books"}      # shown inside a word; the abbreviations stand alone
+
+
+def dlig_texts(font):
+    """What to type for every ligature in the font's dlig feature, read from the font (default capitals only)."""
+    gsub = font.tt["GSUB"].table
+    # lowest code point first: T, not the Cyrillic Т that shares its glyph
+    rev = {n: chr(cp) for cp, n in sorted(font.cmap.items(), reverse=True)}
+    todo = [i for r in gsub.FeatureList.FeatureRecord if r.FeatureTag == "dlig" for i in r.Feature.LookupListIndex]
+    seen, out = set(), set()
+    while todo:
+        i = todo.pop()
+        if i in seen:
+            continue
+        seen.add(i)
+        for st in gsub.LookupList.Lookup[i].SubTable:
+            st = getattr(st, "ExtSubTable", st)
+            if hasattr(st, "ligatures"):
+                for first, ligs in st.ligatures.items():
+                    for lig in ligs:
+                        names = [first] + lig.Component
+                        if all(n in rev for n in names):
+                            out.add("".join(rev[n] for n in names))
+            # a contextual rule points at the ligature lookup it applies
+            rules = [st] if hasattr(st, "SubstLookupRecord") else []
+            for sets in ("ChainSubRuleSet", "ChainSubClassSet"):
+                for rs in getattr(st, sets, None) or []:
+                    rules += (getattr(rs, "ChainSubRule", None) or getattr(rs, "ChainSubClassRule", None) or []) if rs else []
+            for r in rules:
+                todo += [rec.LookupListIndex for rec in r.SubstLookupRecord or []]
+    return sorted(out, key=lambda t: (t.endswith("."), t))
+
+
+def make_dlig(font):
+    size = 96
+    cell = 12
+    c = Canvas(font)
+    texts = dlig_texts(font)
+    letters = [DLIG_WORDS.get(t, t) for t in texts if not t.endswith(".")]
+    abbrs = [t for t in texts if t.endswith(".")]
+    if not letters or not abbrs:
+        raise SystemExit("dlig: nothing to show")
+    lig = lambda i, run: "accent" if "_" in font.order[run[i][0]] else "ink"
+    colw = (WIDTH - 2 * MARGIN) // 2 // cell * cell
+    arrow, on = 27 * cell, 35 * cell
+    c.y += px(640, LABEL)
+    for k in range(2):
+        x = MARGIN + k * colw
+        c.label(x, c.y, "dlig off (default)"); c.label(x + on, c.y, "dlig on", "accent")
+    c.y += 4 * cell
+    for items in (letters, abbrs):
+        half = (len(items) + 1) // 2
+        for i, w in enumerate(items):
+            require(font, w, {"dlig": True}, {}, "dlig")
+            x = MARGIN + (i // half) * colw
+            base = c.y + (i % half) * 9 * cell + px(640, size)
+            if c.width(w, size) > arrow - cell or c.width(w, size, {"dlig": True}) > colw - on:
+                raise SystemExit(f"dlig: {w!r} is too wide for its column")
+            c.text(x, base, w, size)
+            c.text(x + arrow, base, "→", size, role="muted")
+            c.text(x + on, base, w, size, {"dlig": True}, roles=lig)
+        c.y += half * 9 * cell
+    c.y -= 4 * cell
+    alt = ("Discretionary ligatures: " + ", ".join(letters) + " and the abbreviations " + " ".join(abbrs) + " set with dlig off "
+           "and then on. With dlig on, Th and ks join into one shape, and each abbreviation keeps its full-size capital and raises "
+           "its last letter small over a bar or a dot that stands in for the period; the ligatures are shown in colour.")
+    save("discretionary-ligatures", c.images(), alt)
+
+
 FIGURES = ["1,111.11", "20,190.01", "71.41", "8,111.10", "4,215.90", "11.00"]
 
 
@@ -976,6 +1045,7 @@ def main():
     changed = make_changes(font, prev, delta)
     pairs = make_kerning(font)
     make_contextual(font)
+    make_dlig(font)
     make_figures(font)
     make_marks(font)
     sets = make_sets(font)

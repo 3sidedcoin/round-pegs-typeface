@@ -70,7 +70,18 @@ The African letters do the same: ɔ meets T as o does, Ƴ is spaced like Y, and 
 
 **Contextual spacing** (on by default through `calt`): an I with a letter on both sides takes the slim 1-cell I (PIXEL, BIG, MILLION) while a standalone I and the I at the start or end of a word (I, INK, IN, IT'S) keep their bars; in LL, LLL and LLY every L except the last becomes a 3-cell short L, one cell from the next L; every O in a run of two or more Os (OO, BOOK, MOON) takes the narrow O; the L in LV, LT and LY also sits flush against its neighbour, a period or comma tucks in after F, J, P, T, V, Y and 7 (Y. Y, V. V, P. P, and the rest under Kerning), and the T's bar tucks over the S in ST, through `kern`. These rules apply to capitals only: next to lowercase, I keeps its bars, which tells it apart from l, and ll stays as drawn. Turn the `calt` rules off with `font-feature-settings: "calt" 0;`.
 
-**Ligatures:** ff, fi, fl, ffi, ffl, fb, fh, fk and tt join into single shapes by default (`liga`), each narrower than the letters side by side, and keep the f's kerning. Th and ks (the k's foot running into the s) are optional through `dlig` (discretionary ligatures), and so are 17 abbreviations: Pvt. Ltd. Co. St. Str. Rd. Est. Estd. Std. Regd. Recd. Ld. Bd. Pd. Mr. Mrs. Dr. Typed with their period, they keep the capitals full size and raise the last letter small over a bar (d r s) or a dot (t o) that stands in for the period. They form only at the start of a word, so Best. or MoSt. stay as letters. In CSS: `font-variant-ligatures: discretionary-ligatures;`, or `font-feature-settings: "liga" 0;` to turn the f ligatures off.
+**Ligatures:** ff, fi, fl, ffi, ffl, fb, fh, fk and tt join into single shapes by default (`liga`), each narrower than the letters side by side, and keep the f's kerning. To turn them off in CSS: `font-feature-settings: "liga" 0;`.
+
+### Discretionary ligatures
+
+<!-- auto:pic-discretionary-ligatures -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/discretionary-ligatures-dark.png">
+  <img src="documentation/specimens/discretionary-ligatures-light.png" width="800" alt="Discretionary ligatures: The, Books and the abbreviations Bd. Co. Dr. Est. Estd. Ld. Ltd. Mr. Mrs. Pd. Pvt. Rd. Recd. Regd. St. Std. Str. set with dlig off and then on. With dlig on, Th and ks join into one shape, and each abbreviation keeps its full-size capital and raises its last letter small over a bar or a dot that stands in for the period; the ligatures are shown in colour.">
+</picture>
+<!-- /auto -->
+
+**Discretionary ligatures** (`dlig`) are off until you ask for them. Th joins into one shape, and so does ks (the k's foot running into the s). So do 17 abbreviations: Pvt. Ltd. Co. St. Str. Rd. Est. Estd. Std. Regd. Recd. Ld. Bd. Pd. Mr. Mrs. Dr. Typed with their period, they keep the capitals full size and raise the last letter small over a bar (d r s) or a dot (t o) that stands in for the period. They form only at the start of a word, so Best. or MoSt. stay as letters. In CSS: `font-variant-ligatures: discretionary-ligatures;`.
 
 ### Tabular and proportional figures
 
