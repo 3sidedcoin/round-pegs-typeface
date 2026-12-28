@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.103
+- **Ogonek and cedilla on any letter.** The combining ogonek (U+0328) and cedilla (U+0327) now carry the same tail as the drawn letters: a step out to the right of the letter's last foot, as in Ą ą į ų, and to the left of its first foot, as in Ç Ş Ņ. Before, they sat straight under or beside the letter with a small spur, most visibly on Lithuanian į̀ į́ į̃
+- On letters with a descender (g j y) the tail hangs from the descender
+- ǫ loses the hairline that stuck out left of its bowl
+- All other glyphs, and all spacing and kerning, are unchanged
+- 907 glyphs, 770 characters
+
 ## 3.102
 - **Vertical line below** (U+0329), the mark some Yoruba writing uses in place of the dot below (e̩ o̩ s̩ for ẹ ọ ṣ): a 2-cell tick that hangs where the dot below sits, so it attaches to any letter, and tone marks still stack above (é̩ ò̩)
 - Existing glyphs, spacing and kerning are unchanged
