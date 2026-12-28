@@ -4,7 +4,7 @@
 - Cap height is 5 cells (640 units). Letter frames are 20 units high; baseline at the bottom.
 - Taller frames: 28 high = baseline at y=24; 32 high = baseline y=28; 36, 40, 44 high = baseline y=32.
 - Convex corners: radius 1 unit. Concave fillets and four-pointed stars where cells join only diagonally (radius = half cell).
-- Accent marks are one canonical shape each, anchored to the base letter's frame centre (ogonek: right edge), and always land on half-cell offsets.
+- Accent marks are one canonical shape each, anchored to the base letter's frame centre (ogonek: the right end of the letter's lowest row, half a cell out; cedilla: the left end, half a cell out), and always land on half-cell offsets.
 - Ľ takes a slanted wedge beside the stem (`caron.alt`: two cells joined diagonally, top right to lower left, 1 cell clear of the stem) instead of the caron above, as Slovak expects. It is drawn to differ from the straight apostrophe. Ľ is left out of the L kerning class, because at gap 0 the wedge would touch T, V and Y. The prime ′ and double prime ″ use the same wedge, so they differ from the straight quotes ' and ".
 - The ring (since 2.007) is the degree sign: 3 cells wide with an open centre, 1 cell above the letter. The solid square it replaced was the heaviest mark in the font.
 - Extended Latin (since 2.007): see [Extended Latin](#extended-latin).
