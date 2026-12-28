@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.102
+- **Vertical line below** (U+0329), the mark some Yoruba writing uses in place of the dot below (e̩ o̩ s̩ for ẹ ọ ṣ): a 2-cell tick that hangs where the dot below sits, so it attaches to any letter, and tone marks still stack above (é̩ ò̩)
+- Existing glyphs, spacing and kerning are unchanged
+- 907 glyphs, 770 characters; fully supported languages go from 705 to 706
+
 ## 3.101
 - **New G.** The bottom-left corner is now rounded, like C and O, which sets G further apart from 6 and C
 - Ğ Ĝ Ġ Ģ Ǧ Ǵ Ḡ Ǥ follow the new G

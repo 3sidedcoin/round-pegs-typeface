@@ -1,11 +1,11 @@
 # Round Pegs
 
-**Version <!-- auto:version -->3.101<!-- /auto --> · <!-- auto:languages -->705<!-- /auto --> languages · <!-- auto:chars -->769<!-- /auto --> characters · <!-- auto:glyphs -->906<!-- /auto --> glyphs**
+**Version <!-- auto:version -->3.102<!-- /auto --> · <!-- auto:languages -->706<!-- /auto --> languages · <!-- auto:chars -->770<!-- /auto --> characters · <!-- auto:glyphs -->907<!-- /auto --> glyphs**
 
 <!-- auto:pic-header -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/header-dark.png">
-  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 3.101: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, the Russian alphabet in capitals and lowercase, the African Latin letters, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
+  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 3.102: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, the Russian alphabet in capitals and lowercase, the African Latin letters, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
 </picture>
 <!-- /auto -->
 
@@ -34,11 +34,11 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-changes -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/changes-dark.png">
-  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 3.100 to 3.101: each redrawn glyph before and after (G; Ǥ; Ĝ; Ğ; Ġ; Ģ; Ǧ; Ǵ; Ḡ), drawn on a baseline with the new drawing in colour.">
+  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 3.101 to 3.102: the new glyphs (̩), drawn on a baseline with the new drawing in colour.">
 </picture>
 <!-- /auto -->
 
-<!-- auto:new-count -->0<!-- /auto --> new and <!-- auto:redrawn-count -->9<!-- /auto --> redrawn glyphs since <!-- auto:since -->3.100<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
+<!-- auto:new-count -->1<!-- /auto --> new and <!-- auto:redrawn-count -->0<!-- /auto --> redrawn glyphs since <!-- auto:since -->3.101<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Features
 
@@ -94,7 +94,7 @@ The African letters do the same: ɔ meets T as o does, Ƴ is spaced like Y, and 
 </picture>
 <!-- /auto -->
 
-Combining accents attach to any letter through OpenType `mark`, and a second accent stacks on a dot above through `mkmk`, as Lithuanian needs. The dot below and line below attach to any letter too, and a tone mark stacks above a letter with a dot below, as in Yoruba ẹ́ ọ̀. On lowercase, i and j drop their dot under an accent above (`ccmp`), also past an ogonek (Lithuanian į̀ į́ į̃) and in Dutch íj́. The stress accent sits on every Russian letter the same way (мо́ре, язы́к), and tone marks on every African one (ɛ́ ɔ̀ ə̂); ɨ drops its dot under them, like i. ď, ľ, ť and Ľ carry a slanted wedge beside the stem instead of a caron above, as Czech and Slovak expect; the prime ′ and double prime ″ use the same wedge, so 5′ 11″ is told apart from 5' 11".
+Combining accents attach to any letter through OpenType `mark`, and a second accent stacks on a dot above through `mkmk`, as Lithuanian needs. The dot below, line below and vertical line below (the Yoruba e̩ o̩ s̩, an alternative to ẹ ọ ṣ) attach to any letter too, and a tone mark stacks above a letter with a dot below, as in Yoruba ẹ́ ọ̀. On lowercase, i and j drop their dot under an accent above (`ccmp`), also past an ogonek (Lithuanian į̀ į́ į̃) and in Dutch íj́. The stress accent sits on every Russian letter the same way (мо́ре, язы́к), and tone marks on every African one (ɛ́ ɔ̀ ə̂); ɨ drops its dot under them, like i. ď, ľ, ť and Ľ carry a slanted wedge beside the stem instead of a caron above, as Czech and Slovak expect; the prime ′ and double prime ″ use the same wedge, so 5′ 11″ is told apart from 5' 11".
 
 Stacked accents (Lithuanian Ė́, Ū́ and similar) rise to 1.25 em above the baseline, above the 1.0 em ascender; very tight line-heights may clip them. The ring on Å and Ů rises to 1.125 em, and the dot under ỵ falls to 0.5 em below the baseline. A few tall glyphs (∑ ∏ ∫ ℓ ↕ and the fractions) run 1 cell below the baseline to 6 above, so use a line-height of at least 1.4.
 
@@ -125,15 +125,15 @@ Latin, African and Russian letters, Latin and Gujarati digits and the arrows sha
 <!-- auto:pic-languages -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/languages-dark.png">
-  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 705 languages fully supported, and 21 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 3.101.">
+  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 706 languages fully supported, and 21 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 3.102.">
 </picture>
 <!-- /auto -->
 
-<!-- auto:languages -->705<!-- /auto --> languages fully supported, plus <!-- auto:languages-more -->21<!-- /auto --> more with all main letters, checked with shaperglot.
+<!-- auto:languages -->706<!-- /auto --> languages fully supported, plus <!-- auto:languages-more -->21<!-- /auto --> more with all main letters, checked with shaperglot.
 
 Latin Core, Latin Kernel and Google Fonts' priority African set in full, and 97 of the 110 characters in Google Fonts' optional Latin Plus set.
 
-- **Latin:** the Google Fonts Latin Core and Latin Kernel sets in full, and all of Windows-1252. Accented capitals and lowercase are composed from consistent marks, with combining marks positioned through OpenType `mark`. Fully supports <!-- auto:languages -->705<!-- /auto --> languages (shaperglot), including Finnish, Norwegian, Northern Sami, Irish and Lithuanian (with tone-mark stacking).
+- **Latin:** the Google Fonts Latin Core and Latin Kernel sets in full, and all of Windows-1252. Accented capitals and lowercase are composed from consistent marks, with combining marks positioned through OpenType `mark`. Fully supports <!-- auto:languages -->706<!-- /auto --> languages (shaperglot), including Finnish, Norwegian, Northern Sami, Irish and Lithuanian (with tone-mark stacking).
 - **Letters:** capitals and lowercase a–z with ı and ȷ, ẞ Æ Œ Ø Ł Ħ Þ Ð Ŋ Ŧ Ǥ Ʒ Ǯ and the rest of the European Latin range, plus the letters with a dot above, a dot below or a line below (Ṁ Ṡ Ḍ Ḥ Ṇ Ṛ Ṣ Ṭ Ḏ Ṯ and more) used in Igbo and Yoruba, in traditional Irish and in the romanisation of Sanskrit and Gujarati. Every lowercase letter has its own shape, including ß æ œ ø ð þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ ſ.
 - **African letters:** Ɓ Ɔ Ɗ Ǝ Ə Ɛ Ɩ Ɨ Ƙ Ɲ Ʋ Ƴ Ʉ and the saltillo Ꞌ, in capitals and lowercase, for Hausa, Fulah, Bambara, Twi, Lingala, Ewondo and many more; Ə also completes Azerbaijani.
 - **Russian:** all 33 letters in capitals and lowercase, with their own drawings where they differ from Latin, the stress accent of dictionaries and textbooks, and kerning. The palochka Ӏ adds Chechen, Ingush, Avar, Kabardian and Adyghe.
@@ -147,7 +147,7 @@ Latin Core, Latin Kernel and Google Fonts' priority African set in full, and 97 
 <!-- auto:pic-charset -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/charset-dark.png">
-  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 3.101: every glyph with ink, 903 in all, grouped as letters (80), accented letters (341), african letters (25), russian (46), figures (39), gujarati digits (10), punctuation (52), currency (25), maths (35), arrows (12), symbols (38), accents and marks (31), alternates (169). Glyphs added since 3.100 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 0 new, 9 redrawn.">
+  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 3.102: every glyph with ink, 904 in all, grouped as letters (80), accented letters (341), african letters (25), russian (46), figures (39), gujarati digits (10), punctuation (52), currency (25), maths (35), arrows (12), symbols (38), accents and marks (32), alternates (169). Glyphs added since 3.101 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 1 new, 0 redrawn.">
 </picture>
 <!-- /auto -->
 
