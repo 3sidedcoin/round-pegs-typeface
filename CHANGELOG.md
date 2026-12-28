@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.101
+- **New G.** The bottom-left corner is now rounded, like C and O, which sets G further apart from 6 and C
+- Ğ Ĝ Ġ Ģ Ǧ Ǵ Ḡ Ǥ follow the new G
+- Spacing and kerning are unchanged
+- 906 glyphs, 769 characters
+
 ## 3.100
 - **African letters.** 14 more pairs, in capitals and lowercase: Ɓ Ɔ Ɗ Ǝ Ə Ɛ Ɩ Ɨ Ƙ Ɲ Ʋ Ƴ Ʉ, 25 new drawings, with ǝ sharing the shape of ə, and the saltillo Ꞌ ꞌ sharing the straight apostrophe's. They cover Hausa, Fulah, Bambara, Twi, Lingala and many other African languages, and complete Azerbaijani
 - **Palochka** Ӏ ӏ, the slim I, for Chechen, Ingush, Avar, Kabardian, Adyghe and other languages of the Caucasus

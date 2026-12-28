@@ -1,11 +1,11 @@
 # Round Pegs
 
-**Version <!-- auto:version -->3.100<!-- /auto --> · <!-- auto:languages -->705<!-- /auto --> languages · <!-- auto:chars -->769<!-- /auto --> characters · <!-- auto:glyphs -->906<!-- /auto --> glyphs**
+**Version <!-- auto:version -->3.101<!-- /auto --> · <!-- auto:languages -->705<!-- /auto --> languages · <!-- auto:chars -->769<!-- /auto --> characters · <!-- auto:glyphs -->906<!-- /auto --> glyphs**
 
 <!-- auto:pic-header -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/header-dark.png">
-  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 3.100: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, the Russian alphabet in capitals and lowercase, the African Latin letters, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
+  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 3.101: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, the Russian alphabet in capitals and lowercase, the African Latin letters, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
 </picture>
 <!-- /auto -->
 
@@ -34,11 +34,11 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-changes -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/changes-dark.png">
-  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 3.000 to 3.100, drawn in colour: 26 new glyphs (Ɓ Ɔ Ɗ Ǝ Ə Ɛ Ɩ Ɨ Ƙ ƙ Ɲ Ʋ Ƴ ƴ Ʉ ɓ ɔ ɗ ǝ ə ɛ ɨ ɩ ɲ ʉ ʋ ɨ (dotless)).">
+  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 3.100 to 3.101: each redrawn glyph before and after (G; Ǥ; Ĝ; Ğ; Ġ; Ģ; Ǧ; Ǵ; Ḡ), drawn on a baseline with the new drawing in colour.">
 </picture>
 <!-- /auto -->
 
-<!-- auto:new-count -->26<!-- /auto --> new and <!-- auto:redrawn-count -->0<!-- /auto --> redrawn glyphs since <!-- auto:since -->3.000<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
+<!-- auto:new-count -->0<!-- /auto --> new and <!-- auto:redrawn-count -->9<!-- /auto --> redrawn glyphs since <!-- auto:since -->3.100<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Features
 
@@ -125,7 +125,7 @@ Latin, African and Russian letters, Latin and Gujarati digits and the arrows sha
 <!-- auto:pic-languages -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/languages-dark.png">
-  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 705 languages fully supported, and 21 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 3.100.">
+  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 705 languages fully supported, and 21 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 3.101.">
 </picture>
 <!-- /auto -->
 
@@ -147,7 +147,7 @@ Latin Core, Latin Kernel and Google Fonts' priority African set in full, and 97 
 <!-- auto:pic-charset -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/charset-dark.png">
-  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 3.100: every glyph with ink, 903 in all, grouped as letters (80), accented letters (341), african letters (25), russian (46), figures (39), gujarati digits (10), punctuation (52), currency (25), maths (35), arrows (12), symbols (38), accents and marks (31), alternates (169). Glyphs added since 3.000 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 26 new, 0 redrawn.">
+  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 3.101: every glyph with ink, 903 in all, grouped as letters (80), accented letters (341), african letters (25), russian (46), figures (39), gujarati digits (10), punctuation (52), currency (25), maths (35), arrows (12), symbols (38), accents and marks (31), alternates (169). Glyphs added since 3.100 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 0 new, 9 redrawn.">
 </picture>
 <!-- /auto -->
 
