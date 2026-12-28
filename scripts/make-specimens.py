@@ -367,12 +367,12 @@ def make_contextual(font):
 DLIG_WORDS = {"Th": "The", "ks": "Books"}      # shown inside a word; the abbreviations stand alone
 
 
-def dlig_texts(font):
-    """What to type for every ligature in the font's dlig feature, read from the font (default capitals only)."""
+def liga_texts(font, tag):
+    """What to type for every ligature in one of the font's features, read from the font (default capitals only)."""
     gsub = font.tt["GSUB"].table
     # lowest code point first: T, not the Cyrillic Т that shares its glyph
     rev = {n: chr(cp) for cp, n in sorted(font.cmap.items(), reverse=True)}
-    todo = [i for r in gsub.FeatureList.FeatureRecord if r.FeatureTag == "dlig" for i in r.Feature.LookupListIndex]
+    todo = [i for r in gsub.FeatureList.FeatureRecord if r.FeatureTag == tag for i in r.Feature.LookupListIndex]
     seen, out = set(), set()
     while todo:
         i = todo.pop()
@@ -397,36 +397,62 @@ def dlig_texts(font):
     return sorted(out, key=lambda t: (t.endswith("."), t))
 
 
-def make_dlig(font):
-    size = 96
-    cell = 12
+def ligature_grid(font, c, tag, groups, off_label, on_label, size, arrow, on):
+    """Two columns of words with a ligature feature off and then on; the ligatures are in the accent colour.
+    arrow and on are where the arrow and the second word start, in cells."""
+    cell = size // 8
+    lig = lambda i, run: "accent" if "_" in font.order[run[i][0]] else "ink"
+    colw = (WIDTH - 2 * MARGIN) // 2 // cell * cell
+    arrow, on = arrow * cell, on * cell
+    c.y += px(640, LABEL)
+    for k in range(2):
+        x = MARGIN + k * colw
+        c.label(x, c.y, off_label); c.label(x + on, c.y, on_label, "accent")
+    c.y += 4 * cell
+    for items in groups:
+        half = (len(items) + 1) // 2
+        for i, w in enumerate(items):
+            require(font, w, {tag: True}, {tag: False}, tag)
+            x = MARGIN + (i // half) * colw
+            base = c.y + (i % half) * 9 * cell + px(640, size)
+            if c.width(w, size, {tag: False}) > arrow - cell or c.width(w, size, {tag: True}) > colw - on:
+                raise SystemExit(f"{tag}: {w!r} is too wide for its column")
+            c.text(x, base, w, size, {tag: False})
+            c.text(x + arrow, base, "→", size, role="muted")
+            c.text(x + on, base, w, size, {tag: True}, roles=lig)
+        c.y += half * 9 * cell
+    c.y -= 4 * cell
+
+
+LIGA_WORDS = {"ff": "Coffee", "fi": "Profile", "fl": "Reflex", "ffi": "Office", "ffl": "Raffle", "fb": "Halfback",
+              "fh": "Halfhour", "fk": "Kafka", "tt": "Kitty"}
+
+
+def make_liga(font):
     c = Canvas(font)
-    texts = dlig_texts(font)
+    texts = sorted(liga_texts(font, "liga"), key=lambda t: list(LIGA_WORDS).index(t) if t in LIGA_WORDS else -1)
+    missing = [t for t in texts if t not in LIGA_WORDS]
+    if missing:
+        raise SystemExit(f"liga: add a sample word to LIGA_WORDS for {missing}")
+    words = [LIGA_WORDS[t] for t in texts]
+    for t, w in zip(texts, words):
+        want = "_".join(t)
+        if want not in [font.order[g[0]] for g in font.shape(w)]:
+            raise SystemExit(f"liga: {w!r} does not form the {t} ligature")
+    ligature_grid(font, c, "liga", (words,), "liga off", "liga on (default)", 64, 38, 46)
+    alt = ("Default ligatures: " + ", ".join(words) + " set with liga off and then on, for " + " ".join(texts) + ". With liga on, "
+           "each group joins into one shape that is narrower than the letters side by side; the ligatures are shown in colour.")
+    save("ligatures", c.images(), alt)
+
+
+def make_dlig(font):
+    c = Canvas(font)
+    texts = liga_texts(font, "dlig")
     letters = [DLIG_WORDS.get(t, t) for t in texts if not t.endswith(".")]
     abbrs = [t for t in texts if t.endswith(".")]
     if not letters or not abbrs:
         raise SystemExit("dlig: nothing to show")
-    lig = lambda i, run: "accent" if "_" in font.order[run[i][0]] else "ink"
-    colw = (WIDTH - 2 * MARGIN) // 2 // cell * cell
-    arrow, on = 27 * cell, 35 * cell
-    c.y += px(640, LABEL)
-    for k in range(2):
-        x = MARGIN + k * colw
-        c.label(x, c.y, "dlig off (default)"); c.label(x + on, c.y, "dlig on", "accent")
-    c.y += 4 * cell
-    for items in (letters, abbrs):
-        half = (len(items) + 1) // 2
-        for i, w in enumerate(items):
-            require(font, w, {"dlig": True}, {}, "dlig")
-            x = MARGIN + (i // half) * colw
-            base = c.y + (i % half) * 9 * cell + px(640, size)
-            if c.width(w, size) > arrow - cell or c.width(w, size, {"dlig": True}) > colw - on:
-                raise SystemExit(f"dlig: {w!r} is too wide for its column")
-            c.text(x, base, w, size)
-            c.text(x + arrow, base, "→", size, role="muted")
-            c.text(x + on, base, w, size, {"dlig": True}, roles=lig)
-        c.y += half * 9 * cell
-    c.y -= 4 * cell
+    ligature_grid(font, c, "dlig", (letters, abbrs), "dlig off (default)", "dlig on", 96, 27, 35)
     alt = ("Discretionary ligatures: " + ", ".join(letters) + " and the abbreviations " + " ".join(abbrs) + " set with dlig off "
            "and then on. With dlig on, Th and ks join into one shape, and each abbreviation keeps its full-size capital and raises "
            "its last letter small over a bar or a dot that stands in for the period; the ligatures are shown in colour.")
@@ -468,6 +494,47 @@ def make_figures(font):
            "proportional figures (pnum). In the tabular column every digit sits in its own band; with pnum the narrower 1 "
            "(in colour) closes up and the columns drift.")
     save("figures", c.images(), alt)
+
+
+# feature, how it is labelled, sample; only the part in [brackets] takes the feature
+SMALL_FIGURES = [("frac", "frac", "[3/16]"), ("frac", "frac", "2 [5/8]"), ("sups", "sups", "E=mc[2]"), ("sups", "sups", "Ca[2+]"),
+                 ("subs", "subs, sinf", "H[2]O"), ("subs", "subs, sinf", "C[6]H[12]O[6]"),
+                 ("numr", "numr", "[0123456789]"), ("dnom", "dnom", "[0123456789]")]
+
+
+def make_small_figures(font):
+    size = 64
+    cell = 8
+    c = Canvas(font)
+    xs = [MARGIN, MARGIN + 36 * cell, MARGIN + 96 * cell, MARGIN + 112 * cell]
+    c.y += px(640, LABEL)
+    for x, t in zip((xs[0], xs[1], xs[3]), ("feature", "typed", "with the feature")):
+        c.label(x, c.y, t, "accent" if x == xs[3] else "muted")
+    c.y += 2 * cell
+    shown = []
+    for tag, name, sample in SMALL_FIGURES:
+        word, spans = "", []
+        for part in re.split(r"(\[[^\]]*\])", sample):
+            if part.startswith("["):
+                spans.append((len(word), len(word) + len(part) - 2, True))
+                part = part[1:-1]
+            word += part
+        on = {tag: spans}
+        require(font, word, on, {}, tag)
+        inside = lambda i, run: "accent" if any(a <= run[i][1] < b for a, b, _ in spans) else "ink"
+        top = c.y
+        c.rect(MARGIN, top, WIDTH - 2 * MARGIN, 2, "muted", 0.25)
+        base = top + 5 * cell + px(640, size)     # room for the raised figures
+        c.label(xs[0], base - (px(640, size) - px(640, LABEL)) // 2, name, "ink")
+        c.text(xs[1], base, word, size)
+        c.text(xs[2], base, "→", size, role="muted")
+        c.text(xs[3], base, word, size, on, roles=inside)
+        c.y = top + 14 * cell
+        shown.append(f"{word} ({name})")
+    alt = ("Fractions, superiors and inferiors, as typed and then with the feature on: " + "; ".join(shown) + ". frac builds a "
+           "stacked fraction, sups raises small figures, subs and sinf lower them, and numr and dnom give the numerator and "
+           "denominator figures on their own. The changed characters are shown in colour.")
+    save("small-figures", c.images(), alt)
 
 
 MARKS = "\u0301\u0300\u0302\u0303\u0308\u030A\u030C\u0306\u0304\u0307\u030B\u0327\u0323\u0331\u0328\u0326"
@@ -878,6 +945,74 @@ def make_languages(font, full, more, sgv):
 
 # --- animation
 
+def save_gif(name, frames, duration, alt):
+    """frames: theme -> list of images. duration: milliseconds, one number or one per frame."""
+    for t, fr in frames.items():
+        # one shared exact palette across frames
+        arr = np.stack([np.asarray(f) for f in fr])
+        flat = (arr[..., 0].astype(np.uint32) << 16) | (arr[..., 1].astype(np.uint32) << 8) | arr[..., 2]
+        cols, idx = np.unique(flat, return_inverse=True)
+        if len(cols) > 256:
+            raise SystemExit(f"{name}: more than 256 colours")
+        pal = []
+        for col in cols:
+            pal += [int(col >> 16) & 255, int(col >> 8) & 255, int(col) & 255]
+        idx = idx.reshape(flat.shape).astype(np.uint8)
+        ims = []
+        for k in range(len(fr)):
+            p = Image.fromarray(idx[k], "P"); p.putpalette(pal); ims.append(p)
+        path = os.path.join(OUT, f"{name}-{t}.gif")
+        ims[0].save(path, save_all=True, append_images=ims[1:], duration=duration, loop=0, optimize=False, disposal=1)
+        SAVED[os.path.basename(path)] = os.path.getsize(path)
+    SAVED.setdefault("_alt", {})[name] = (alt, frames["light"][0].size)
+
+
+# made-up shop signs; every abbreviation in them has a ligature
+SIGNS = [("Mehta & Co. Pvt. Ltd.", "Estd. 1984"),
+         ("Dr. & Mrs. Rao", "12 Hill Rd."),
+         ("Mr. Bun, Baker", "St. John Str."),
+         ("Std. Paper Bd. Co.", "Regd.  Est. 1971")]
+
+
+def make_signs(font):
+    size = 128
+    cell = 16
+    abbrs = sorted((t for t in liga_texts(font, "dlig") if t.endswith(".")), key=len, reverse=True)
+    find = re.compile(r"(?<!\S)(?:" + "|".join(map(re.escape, abbrs)) + ")")
+    lig = lambda i, run: "accent" if "_" in font.order[run[i][0]] else "ink"
+    frames, times = {t: [] for t in THEMES}, []
+    for sign in SIGNS:
+        spots = [(k, m.start(), m.end()) for k, line in enumerate(sign) for m in find.finditer(line)]
+        # as typed, then the ligatures form one after another, then a pause on the finished sign
+        for n in range(len(spots) + 1):
+            c = Canvas(font)
+            c.label(MARGIN, c.y + px(640, LABEL), "as typed" if n == 0 else "with dlig", "muted" if n == 0 else "accent")
+            c.y += px(640, LABEL) + 3 * cell
+            x, y, w, h = MARGIN, c.y, (WIDTH - 2 * MARGIN) // cell * cell, 25 * cell
+            c.rect(x + cell, y, w - 2 * cell, cell, "ink"); c.rect(x + cell, y + h - cell, w - 2 * cell, cell, "ink")
+            c.rect(x, y + cell, cell, h - 2 * cell, "ink"); c.rect(x + w - cell, y + cell, cell, h - 2 * cell, "ink")
+            for k, line in enumerate(sign):
+                done = [(a, b, True) for kk, a, b in spots[:n] if kk == k]
+                on = {"dlig": done} if done else {}
+                got = sum("_" in font.order[g[0]] for g in font.shape(line, on))
+                if got != len(done):
+                    raise SystemExit(f"signs: {line!r} forms {got} ligatures, expected {len(done)}")
+                if c.width(line, size, on) > w - 8 * cell:
+                    raise SystemExit(f"signs: {line!r} is too wide for the sign")
+                c.text(x + 4 * cell, y + (5 + 10 * k) * cell + px(640, size), line, size, on, roles=lig)
+            c.y = y + h
+            for a in c.layers.values():      # corner greys in 32 steps, so the colours fit a GIF palette exactly
+                np.round(a * 32, out=a); a /= 32
+            for t, img in c.images().items():
+                frames[t].append(img)
+            times.append(1100 if n == 0 else 1900 if n == len(spots) else 450)
+    alt = ("Animation of four made-up shop signs, " + "; ".join(" ".join(re.sub(" +", " ", l) for l in s) for s in SIGNS) + ". Each appears as "
+           "typed, then its abbreviations turn into ligatures one after another: the capital stays full size and the last letter "
+           "is raised over a bar or a dot that was the period. The ligatures are in colour.")
+    save_gif("signs", frames, times, alt)
+
+
+
 def make_demo(font):
     size = 64
     line = "PIXEL BALLOON, LYNX VOLT. 2011"
@@ -916,24 +1051,7 @@ def make_demo(font):
     alt = ("Animation cycling one line, PIXEL BALLOON, LYNX VOLT. 2011, through four states: kerning and contextual "
            "alternates off, kerning on, contextual alternates on (the default), and all " + str(len(sets_all)) + " stylistic sets on. "
            "Letters that changed from the previous state are in colour.")
-    for t, fr in frames.items():
-        # one shared exact palette across frames
-        arr = np.stack([np.asarray(f) for f in fr])
-        flat = (arr[..., 0].astype(np.uint32) << 16) | (arr[..., 1].astype(np.uint32) << 8) | arr[..., 2]
-        cols, idx = np.unique(flat, return_inverse=True)
-        if len(cols) > 256:
-            raise SystemExit("demo: more than 256 colours")
-        pal = []
-        for col in cols:
-            pal += [int(col >> 16) & 255, int(col >> 8) & 255, int(col) & 255]
-        idx = idx.reshape(flat.shape).astype(np.uint8)
-        ims = []
-        for k in range(len(fr)):
-            p = Image.fromarray(idx[k], "P"); p.putpalette(pal); ims.append(p)
-        path = os.path.join(OUT, f"demo-{t}.gif")
-        ims[0].save(path, save_all=True, append_images=ims[1:], duration=1400, loop=0, optimize=False, disposal=1)
-        SAVED[os.path.basename(path)] = os.path.getsize(path)
-    SAVED["_alt"]["demo"] = (alt, frames["light"][0].size)
+    save_gif("demo", frames, 1400, alt)
 
 
 # --------------------------------------------------------------------------- delta and README
@@ -1047,14 +1165,17 @@ def main():
     changed = make_changes(font, prev, delta)
     pairs = make_kerning(font)
     make_contextual(font)
+    make_liga(font)
     make_dlig(font)
     make_figures(font)
+    make_small_figures(font)
     make_marks(font)
     sets = make_sets(font)
     make_in_use(font)
     groups = make_charset(font, delta)
     make_languages(font, full, more, sgv)
     make_demo(font)
+    make_signs(font)
 
     values = {
         "version": font.version, "glyphs": str(stats["glyphs"]), "chars": str(stats["chars"]),
@@ -1066,7 +1187,7 @@ def main():
     # a release with no glyph changes (2.006 only renumbered the sets) keeps the last "What's new" picture and counts
     keep = set() if "changes" in SAVED["_alt"] else {"pic-changes", "since", "new-count", "redrawn-count"}
     for name in SAVED["_alt"]:
-        values[f"pic-{name}"] = "\n" + picture(name, ext="gif" if name == "demo" else "png") + "\n"
+        values[f"pic-{name}"] = "\n" + picture(name, ext="gif" if name in ("demo", "signs") else "png") + "\n"
     update_readme(values, keep)
 
     total = 0

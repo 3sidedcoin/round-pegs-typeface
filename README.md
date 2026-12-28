@@ -70,9 +70,25 @@ The African letters do the same: ɔ meets T as o does, Ƴ is spaced like Y, and 
 
 **Contextual spacing** (on by default through `calt`): an I with a letter on both sides takes the slim 1-cell I (PIXEL, BIG, MILLION) while a standalone I and the I at the start or end of a word (I, INK, IN, IT'S) keep their bars; in LL, LLL and LLY every L except the last becomes a 3-cell short L, one cell from the next L; every O in a run of two or more Os (OO, BOOK, MOON) takes the narrow O; the L in LV, LT and LY also sits flush against its neighbour, a period or comma tucks in after F, J, P, T, V, Y and 7 (Y. Y, V. V, P. P, and the rest under Kerning), and the T's bar tucks over the S in ST, through `kern`. These rules apply to capitals only: next to lowercase, I keeps its bars, which tells it apart from l, and ll stays as drawn. Turn the `calt` rules off with `font-feature-settings: "calt" 0;`.
 
-**Ligatures:** ff, fi, fl, ffi, ffl, fb, fh, fk and tt join into single shapes by default (`liga`), each narrower than the letters side by side, and keep the f's kerning. To turn them off in CSS: `font-feature-settings: "liga" 0;`.
+### Ligatures
+
+<!-- auto:pic-ligatures -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/ligatures-dark.png">
+  <img src="documentation/specimens/ligatures-light.png" width="800" alt="Default ligatures: Coffee, Profile, Reflex, Office, Raffle, Halfback, Halfhour, Kafka, Kitty set with liga off and then on, for ff fi fl ffi ffl fb fh fk tt. With liga on, each group joins into one shape that is narrower than the letters side by side; the ligatures are shown in colour.">
+</picture>
+<!-- /auto -->
+
+ff, fi, fl, ffi, ffl, fb, fh, fk and tt join into single shapes by default (`liga`), each narrower than the letters side by side, and keep the f's kerning. To turn them off in CSS: `font-feature-settings: "liga" 0;`.
 
 ### Discretionary ligatures
+
+<!-- auto:pic-signs -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/signs-dark.gif">
+  <img src="documentation/specimens/signs-light.gif" width="800" alt="Animation of four made-up shop signs, Mehta & Co. Pvt. Ltd. Estd. 1984; Dr. & Mrs. Rao 12 Hill Rd.; Mr. Bun, Baker St. John Str.; Std. Paper Bd. Co. Regd. Est. 1971. Each appears as typed, then its abbreviations turn into ligatures one after another: the capital stays full size and the last letter is raised over a bar or a dot that was the period. The ligatures are in colour.">
+</picture>
+<!-- /auto -->
 
 <!-- auto:pic-discretionary-ligatures -->
 <picture>
@@ -94,7 +110,16 @@ The African letters do the same: ɔ meets T as o does, Ƴ is spaced like Y, and 
 
 **Proportional figures** (`pnum`): figures are tabular by default, so columns of numbers line up. `pnum` gives the 1 a 4-cell advance instead of 5, so runs like 11 and 2019 close up; it combines with the `ss02` alternate 1. `tnum` turns it back off.
 
-**Superiors, inferiors and fractions:** `sups` turns figures, + − = ( ) and n into the small raised forms (Ca²⁺, x⁽ⁿ⁺¹⁾), `subs` and `sinf` into the lowered ones (H₂O, x₍ₙ₋₁₎), and `numr` and `dnom` into numerators and denominators. `frac` builds a stacked fraction from any figures around a slash, so 3/16 sets as one fraction.
+### Fractions, superiors and inferiors
+
+<!-- auto:pic-small-figures -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/small-figures-dark.png">
+  <img src="documentation/specimens/small-figures-light.png" width="800" alt="Fractions, superiors and inferiors, as typed and then with the feature on: 3/16 (frac); 2 5/8 (frac); E=mc2 (sups); Ca2+ (sups); H2O (subs, sinf); C6H12O6 (subs, sinf); 0123456789 (numr); 0123456789 (dnom). frac builds a stacked fraction, sups raises small figures, subs and sinf lower them, and numr and dnom give the numerator and denominator figures on their own. The changed characters are shown in colour.">
+</picture>
+<!-- /auto -->
+
+`sups` turns figures, + − = ( ) and n into the small raised forms (Ca²⁺, x⁽ⁿ⁺¹⁾), `subs` and `sinf` into the lowered ones (H₂O, x₍ₙ₋₁₎), and `numr` and `dnom` into numerators and denominators. `frac` builds a stacked fraction from any figures around a slash, so 3/16 sets as one fraction.
 
 ### Accents and stacked marks
 
