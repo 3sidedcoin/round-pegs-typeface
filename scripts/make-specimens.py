@@ -367,12 +367,12 @@ def make_contextual(font):
 DLIG_WORDS = {"Th": "The", "ks": "Books"}      # shown inside a word; the abbreviations stand alone
 
 
-def dlig_texts(font):
-    """What to type for every ligature in the font's dlig feature, read from the font (default capitals only)."""
+def liga_texts(font, tag):
+    """What to type for every ligature in one of the font's features, read from the font (default capitals only)."""
     gsub = font.tt["GSUB"].table
     # lowest code point first: T, not the Cyrillic Т that shares its glyph
     rev = {n: chr(cp) for cp, n in sorted(font.cmap.items(), reverse=True)}
-    todo = [i for r in gsub.FeatureList.FeatureRecord if r.FeatureTag == "dlig" for i in r.Feature.LookupListIndex]
+    todo = [i for r in gsub.FeatureList.FeatureRecord if r.FeatureTag == tag for i in r.Feature.LookupListIndex]
     seen, out = set(), set()
     while todo:
         i = todo.pop()
@@ -397,36 +397,62 @@ def dlig_texts(font):
     return sorted(out, key=lambda t: (t.endswith("."), t))
 
 
-def make_dlig(font):
-    size = 96
-    cell = 12
+def ligature_grid(font, c, tag, groups, off_label, on_label, size, arrow, on):
+    """Two columns of words with a ligature feature off and then on; the ligatures are in the accent colour.
+    arrow and on are where the arrow and the second word start, in cells."""
+    cell = size // 8
+    lig = lambda i, run: "accent" if "_" in font.order[run[i][0]] else "ink"
+    colw = (WIDTH - 2 * MARGIN) // 2 // cell * cell
+    arrow, on = arrow * cell, on * cell
+    c.y += px(640, LABEL)
+    for k in range(2):
+        x = MARGIN + k * colw
+        c.label(x, c.y, off_label); c.label(x + on, c.y, on_label, "accent")
+    c.y += 4 * cell
+    for items in groups:
+        half = (len(items) + 1) // 2
+        for i, w in enumerate(items):
+            require(font, w, {tag: True}, {tag: False}, tag)
+            x = MARGIN + (i // half) * colw
+            base = c.y + (i % half) * 9 * cell + px(640, size)
+            if c.width(w, size, {tag: False}) > arrow - cell or c.width(w, size, {tag: True}) > colw - on:
+                raise SystemExit(f"{tag}: {w!r} is too wide for its column")
+            c.text(x, base, w, size, {tag: False})
+            c.text(x + arrow, base, "→", size, role="muted")
+            c.text(x + on, base, w, size, {tag: True}, roles=lig)
+        c.y += half * 9 * cell
+    c.y -= 4 * cell
+
+
+LIGA_WORDS = {"ff": "Coffee", "fi": "Profile", "fl": "Reflex", "ffi": "Office", "ffl": "Raffle", "fb": "Halfback",
+              "fh": "Halfhour", "fk": "Kafka", "tt": "Kitty"}
+
+
+def make_liga(font):
     c = Canvas(font)
-    texts = dlig_texts(font)
+    texts = sorted(liga_texts(font, "liga"), key=lambda t: list(LIGA_WORDS).index(t) if t in LIGA_WORDS else -1)
+    missing = [t for t in texts if t not in LIGA_WORDS]
+    if missing:
+        raise SystemExit(f"liga: add a sample word to LIGA_WORDS for {missing}")
+    words = [LIGA_WORDS[t] for t in texts]
+    for t, w in zip(texts, words):
+        want = "_".join(t)
+        if want not in [font.order[g[0]] for g in font.shape(w)]:
+            raise SystemExit(f"liga: {w!r} does not form the {t} ligature")
+    ligature_grid(font, c, "liga", (words,), "liga off", "liga on (default)", 64, 38, 46)
+    alt = ("Default ligatures: " + ", ".join(words) + " set with liga off and then on, for " + " ".join(texts) + ". With liga on, "
+           "each group joins into one shape that is narrower than the letters side by side; the ligatures are shown in colour.")
+    save("ligatures", c.images(), alt)
+
+
+def make_dlig(font):
+    c = Canvas(font)
+    texts = liga_texts(font, "dlig")
     letters = [DLIG_WORDS.get(t, t) for t in texts if not t.endswith(".")]
     abbrs = [t for t in texts if t.endswith(".")]
     if not letters or not abbrs:
         raise SystemExit("dlig: nothing to show")
-    lig = lambda i, run: "accent" if "_" in font.order[run[i][0]] else "ink"
-    colw = (WIDTH - 2 * MARGIN) // 2 // cell * cell
-    arrow, on = 27 * cell, 35 * cell
-    c.y += px(640, LABEL)
-    for k in range(2):
-        x = MARGIN + k * colw
-        c.label(x, c.y, "dlig off (default)"); c.label(x + on, c.y, "dlig on", "accent")
-    c.y += 4 * cell
-    for items in (letters, abbrs):
-        half = (len(items) + 1) // 2
-        for i, w in enumerate(items):
-            require(font, w, {"dlig": True}, {}, "dlig")
-            x = MARGIN + (i // half) * colw
-            base = c.y + (i % half) * 9 * cell + px(640, size)
-            if c.width(w, size) > arrow - cell or c.width(w, size, {"dlig": True}) > colw - on:
-                raise SystemExit(f"dlig: {w!r} is too wide for its column")
-            c.text(x, base, w, size)
-            c.text(x + arrow, base, "→", size, role="muted")
-            c.text(x + on, base, w, size, {"dlig": True}, roles=lig)
-        c.y += half * 9 * cell
-    c.y -= 4 * cell
+    ligature_grid(font, c, "dlig", (letters, abbrs), "dlig off (default)", "dlig on", 96, 27, 35)
     alt = ("Discretionary ligatures: " + ", ".join(letters) + " and the abbreviations " + " ".join(abbrs) + " set with dlig off "
            "and then on. With dlig on, Th and ks join into one shape, and each abbreviation keeps its full-size capital and raises "
            "its last letter small over a bar or a dot that stands in for the period; the ligatures are shown in colour.")
@@ -468,6 +494,47 @@ def make_figures(font):
            "proportional figures (pnum). In the tabular column every digit sits in its own band; with pnum the narrower 1 "
            "(in colour) closes up and the columns drift.")
     save("figures", c.images(), alt)
+
+
+# feature, how it is labelled, sample; only the part in [brackets] takes the feature
+SMALL_FIGURES = [("frac", "frac", "[3/16]"), ("frac", "frac", "2 [5/8]"), ("sups", "sups", "E=mc[2]"), ("sups", "sups", "Ca[2+]"),
+                 ("subs", "subs, sinf", "H[2]O"), ("subs", "subs, sinf", "C[6]H[12]O[6]"),
+                 ("numr", "numr", "[0123456789]"), ("dnom", "dnom", "[0123456789]")]
+
+
+def make_small_figures(font):
+    size = 64
+    cell = 8
+    c = Canvas(font)
+    xs = [MARGIN, MARGIN + 36 * cell, MARGIN + 96 * cell, MARGIN + 112 * cell]
+    c.y += px(640, LABEL)
+    for x, t in zip((xs[0], xs[1], xs[3]), ("feature", "typed", "with the feature")):
+        c.label(x, c.y, t, "accent" if x == xs[3] else "muted")
+    c.y += 2 * cell
+    shown = []
+    for tag, name, sample in SMALL_FIGURES:
+        word, spans = "", []
+        for part in re.split(r"(\[[^\]]*\])", sample):
+            if part.startswith("["):
+                spans.append((len(word), len(word) + len(part) - 2, True))
+                part = part[1:-1]
+            word += part
+        on = {tag: spans}
+        require(font, word, on, {}, tag)
+        inside = lambda i, run: "accent" if any(a <= run[i][1] < b for a, b, _ in spans) else "ink"
+        top = c.y
+        c.rect(MARGIN, top, WIDTH - 2 * MARGIN, 2, "muted", 0.25)
+        base = top + 5 * cell + px(640, size)     # room for the raised figures
+        c.label(xs[0], base - (px(640, size) - px(640, LABEL)) // 2, name, "ink")
+        c.text(xs[1], base, word, size)
+        c.text(xs[2], base, "→", size, role="muted")
+        c.text(xs[3], base, word, size, on, roles=inside)
+        c.y = top + 14 * cell
+        shown.append(f"{word} ({name})")
+    alt = ("Fractions, superiors and inferiors, as typed and then with the feature on: " + "; ".join(shown) + ". frac builds a "
+           "stacked fraction, sups raises small figures, subs and sinf lower them, and numr and dnom give the numerator and "
+           "denominator figures on their own. The changed characters are shown in colour.")
+    save("small-figures", c.images(), alt)
 
 
 MARKS = "\u0301\u0300\u0302\u0303\u0308\u030A\u030C\u0306\u0304\u0307\u030B\u0327\u0323\u0331\u0328\u0326"
@@ -1047,8 +1114,10 @@ def main():
     changed = make_changes(font, prev, delta)
     pairs = make_kerning(font)
     make_contextual(font)
+    make_liga(font)
     make_dlig(font)
     make_figures(font)
+    make_small_figures(font)
     make_marks(font)
     sets = make_sets(font)
     make_in_use(font)
