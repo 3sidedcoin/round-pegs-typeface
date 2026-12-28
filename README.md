@@ -83,6 +83,13 @@ ff, fi, fl, ffi, ffl, fb, fh, fk and tt join into single shapes by default (`lig
 
 ### Discretionary ligatures
 
+<!-- auto:pic-signs -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/signs-dark.gif">
+  <img src="documentation/specimens/signs-light.gif" width="800" alt="Animation of four made-up shop signs, Mehta & Co. Pvt. Ltd. Estd. 1984; Dr. & Mrs. Rao 12 Hill Rd.; Mr. Bun, Baker St. John Str.; Std. Paper Bd. Co. Regd. Est. 1971. Each appears as typed, then its abbreviations turn into ligatures one after another: the capital stays full size and the last letter is raised over a bar or a dot that was the period. The ligatures are in colour.">
+</picture>
+<!-- /auto -->
+
 <!-- auto:pic-discretionary-ligatures -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/discretionary-ligatures-dark.png">

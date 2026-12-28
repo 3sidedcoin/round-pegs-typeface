@@ -945,6 +945,74 @@ def make_languages(font, full, more, sgv):
 
 # --- animation
 
+def save_gif(name, frames, duration, alt):
+    """frames: theme -> list of images. duration: milliseconds, one number or one per frame."""
+    for t, fr in frames.items():
+        # one shared exact palette across frames
+        arr = np.stack([np.asarray(f) for f in fr])
+        flat = (arr[..., 0].astype(np.uint32) << 16) | (arr[..., 1].astype(np.uint32) << 8) | arr[..., 2]
+        cols, idx = np.unique(flat, return_inverse=True)
+        if len(cols) > 256:
+            raise SystemExit(f"{name}: more than 256 colours")
+        pal = []
+        for col in cols:
+            pal += [int(col >> 16) & 255, int(col >> 8) & 255, int(col) & 255]
+        idx = idx.reshape(flat.shape).astype(np.uint8)
+        ims = []
+        for k in range(len(fr)):
+            p = Image.fromarray(idx[k], "P"); p.putpalette(pal); ims.append(p)
+        path = os.path.join(OUT, f"{name}-{t}.gif")
+        ims[0].save(path, save_all=True, append_images=ims[1:], duration=duration, loop=0, optimize=False, disposal=1)
+        SAVED[os.path.basename(path)] = os.path.getsize(path)
+    SAVED.setdefault("_alt", {})[name] = (alt, frames["light"][0].size)
+
+
+# made-up shop signs; every abbreviation in them has a ligature
+SIGNS = [("Mehta & Co. Pvt. Ltd.", "Estd. 1984"),
+         ("Dr. & Mrs. Rao", "12 Hill Rd."),
+         ("Mr. Bun, Baker", "St. John Str."),
+         ("Std. Paper Bd. Co.", "Regd.  Est. 1971")]
+
+
+def make_signs(font):
+    size = 128
+    cell = 16
+    abbrs = sorted((t for t in liga_texts(font, "dlig") if t.endswith(".")), key=len, reverse=True)
+    find = re.compile(r"(?<!\S)(?:" + "|".join(map(re.escape, abbrs)) + ")")
+    lig = lambda i, run: "accent" if "_" in font.order[run[i][0]] else "ink"
+    frames, times = {t: [] for t in THEMES}, []
+    for sign in SIGNS:
+        spots = [(k, m.start(), m.end()) for k, line in enumerate(sign) for m in find.finditer(line)]
+        # as typed, then the ligatures form one after another, then a pause on the finished sign
+        for n in range(len(spots) + 1):
+            c = Canvas(font)
+            c.label(MARGIN, c.y + px(640, LABEL), "as typed" if n == 0 else "with dlig", "muted" if n == 0 else "accent")
+            c.y += px(640, LABEL) + 3 * cell
+            x, y, w, h = MARGIN, c.y, (WIDTH - 2 * MARGIN) // cell * cell, 25 * cell
+            c.rect(x + cell, y, w - 2 * cell, cell, "ink"); c.rect(x + cell, y + h - cell, w - 2 * cell, cell, "ink")
+            c.rect(x, y + cell, cell, h - 2 * cell, "ink"); c.rect(x + w - cell, y + cell, cell, h - 2 * cell, "ink")
+            for k, line in enumerate(sign):
+                done = [(a, b, True) for kk, a, b in spots[:n] if kk == k]
+                on = {"dlig": done} if done else {}
+                got = sum("_" in font.order[g[0]] for g in font.shape(line, on))
+                if got != len(done):
+                    raise SystemExit(f"signs: {line!r} forms {got} ligatures, expected {len(done)}")
+                if c.width(line, size, on) > w - 8 * cell:
+                    raise SystemExit(f"signs: {line!r} is too wide for the sign")
+                c.text(x + 4 * cell, y + (5 + 10 * k) * cell + px(640, size), line, size, on, roles=lig)
+            c.y = y + h
+            for a in c.layers.values():      # corner greys in 32 steps, so the colours fit a GIF palette exactly
+                np.round(a * 32, out=a); a /= 32
+            for t, img in c.images().items():
+                frames[t].append(img)
+            times.append(1100 if n == 0 else 1900 if n == len(spots) else 450)
+    alt = ("Animation of four made-up shop signs, " + "; ".join(" ".join(re.sub(" +", " ", l) for l in s) for s in SIGNS) + ". Each appears as "
+           "typed, then its abbreviations turn into ligatures one after another: the capital stays full size and the last letter "
+           "is raised over a bar or a dot that was the period. The ligatures are in colour.")
+    save_gif("signs", frames, times, alt)
+
+
+
 def make_demo(font):
     size = 64
     line = "PIXEL BALLOON, LYNX VOLT. 2011"
@@ -983,24 +1051,7 @@ def make_demo(font):
     alt = ("Animation cycling one line, PIXEL BALLOON, LYNX VOLT. 2011, through four states: kerning and contextual "
            "alternates off, kerning on, contextual alternates on (the default), and all " + str(len(sets_all)) + " stylistic sets on. "
            "Letters that changed from the previous state are in colour.")
-    for t, fr in frames.items():
-        # one shared exact palette across frames
-        arr = np.stack([np.asarray(f) for f in fr])
-        flat = (arr[..., 0].astype(np.uint32) << 16) | (arr[..., 1].astype(np.uint32) << 8) | arr[..., 2]
-        cols, idx = np.unique(flat, return_inverse=True)
-        if len(cols) > 256:
-            raise SystemExit("demo: more than 256 colours")
-        pal = []
-        for col in cols:
-            pal += [int(col >> 16) & 255, int(col >> 8) & 255, int(col) & 255]
-        idx = idx.reshape(flat.shape).astype(np.uint8)
-        ims = []
-        for k in range(len(fr)):
-            p = Image.fromarray(idx[k], "P"); p.putpalette(pal); ims.append(p)
-        path = os.path.join(OUT, f"demo-{t}.gif")
-        ims[0].save(path, save_all=True, append_images=ims[1:], duration=1400, loop=0, optimize=False, disposal=1)
-        SAVED[os.path.basename(path)] = os.path.getsize(path)
-    SAVED["_alt"]["demo"] = (alt, frames["light"][0].size)
+    save_gif("demo", frames, 1400, alt)
 
 
 # --------------------------------------------------------------------------- delta and README
@@ -1124,6 +1175,7 @@ def main():
     groups = make_charset(font, delta)
     make_languages(font, full, more, sgv)
     make_demo(font)
+    make_signs(font)
 
     values = {
         "version": font.version, "glyphs": str(stats["glyphs"]), "chars": str(stats["chars"]),
@@ -1135,7 +1187,7 @@ def main():
     # a release with no glyph changes (2.006 only renumbered the sets) keeps the last "What's new" picture and counts
     keep = set() if "changes" in SAVED["_alt"] else {"pic-changes", "since", "new-count", "redrawn-count"}
     for name in SAVED["_alt"]:
-        values[f"pic-{name}"] = "\n" + picture(name, ext="gif" if name == "demo" else "png") + "\n"
+        values[f"pic-{name}"] = "\n" + picture(name, ext="gif" if name in ("demo", "signs") else "png") + "\n"
     update_readme(values, keep)
 
     total = 0
