@@ -11,45 +11,67 @@
       <string>hyphen</string>
       <string>period</string>
       <string>zero</string>
+      <string>zero.ss10</string>
       <string>one</string>
+      <string>one.ss10</string>
       <string>two</string>
+      <string>two.ss10</string>
       <string>three</string>
+      <string>three.ss10</string>
       <string>four</string>
+      <string>four.ss10</string>
       <string>five</string>
+      <string>five.ss10</string>
       <string>six</string>
+      <string>six.ss10</string>
       <string>seven</string>
+      <string>seven.ss10</string>
       <string>eight</string>
+      <string>eight.ss10</string>
       <string>nine</string>
+      <string>nine.ss10</string>
       <string>colon</string>
       <string>semicolon</string>
       <string>question</string>
       <string>A</string>
+      <string>A.ss10</string>
       <string>B</string>
+      <string>B.ss10</string>
       <string>C</string>
       <string>D</string>
+      <string>D.ss10</string>
       <string>E</string>
       <string>F</string>
       <string>G</string>
+      <string>G.ss10</string>
       <string>H</string>
+      <string>H.ss10</string>
       <string>I</string>
       <string>J</string>
       <string>K</string>
+      <string>K.ss10</string>
       <string>K.ss09</string>
       <string>L</string>
       <string>M</string>
       <string>N</string>
       <string>O</string>
       <string>P</string>
+      <string>P.ss10</string>
       <string>Q</string>
+      <string>Q.ss10</string>
       <string>R</string>
+      <string>R.ss10</string>
       <string>S</string>
+      <string>S.ss10</string>
       <string>T</string>
       <string>U</string>
       <string>V</string>
+      <string>V.ss10</string>
       <string>W</string>
       <string>X</string>
       <string>Y</string>
       <string>Z</string>
+      <string>Z.ss10</string>
       <string>a</string>
       <string>b</string>
       <string>c</string>
@@ -68,13 +90,19 @@
       <string>T_h</string>
       <string>k_s</string>
       <string>P_v_t_period</string>
+      <string>P_v_t_period.ss10</string>
       <string>L_d_period</string>
       <string>L_d_period.ss10</string>
       <string>B_d_period</string>
+      <string>B_d_period.ss10</string>
       <string>S_t_d_period</string>
+      <string>S_t_d_period.ss10</string>
       <string>S_t_r_period</string>
+      <string>S_t_r_period.ss10</string>
       <string>P_d_period</string>
+      <string>P_d_period.ss10</string>
       <string>R_d_period</string>
+      <string>R_d_period.ss10</string>
       <string>R_e_c_d_period</string>
       <string>R_e_c_d_period.ss10</string>
       <string>R_e_g_d_period</string>
@@ -82,13 +110,17 @@
       <string>E_s_t_period</string>
       <string>E_s_t_period.ss10</string>
       <string>S_t_period</string>
+      <string>S_t_period.ss10</string>
       <string>L_t_d_period</string>
+      <string>L_t_d_period.ss10</string>
       <string>E_s_t_d_period</string>
       <string>E_s_t_d_period.ss10</string>
       <string>C_o_period</string>
       <string>M_r_s_period</string>
+      <string>M_r_s_period.ss10</string>
       <string>M_r_period</string>
       <string>D_r_period</string>
+      <string>D_r_period.ss10</string>
       <string>C_o_period.ss10</string>
       <string>g</string>
       <string>h</string>
@@ -234,10 +266,14 @@
       <string>u2026</string>
       <string>one.pnum</string>
       <string>R.ss01</string>
+      <string>R.ss01.ss10</string>
       <string>one.ss02</string>
+      <string>one.ss02.ss10</string>
       <string>one.ss02.pnum</string>
       <string>B.ss03</string>
+      <string>B.ss03.ss10</string>
       <string>P.ss04</string>
+      <string>P.ss04.ss10</string>
       <string>I.ss05</string>
       <string>Y.ss10</string>
       <string>X.ss10</string>
@@ -445,11 +481,17 @@
       <string>uni2109</string>
       <string>nbspace</string>
       <string>Agrave</string>
+      <string>Agrave.ss10</string>
       <string>Aacute</string>
+      <string>Aacute.ss10</string>
       <string>Acircumflex</string>
+      <string>Acircumflex.ss10</string>
       <string>Atilde</string>
+      <string>Atilde.ss10</string>
       <string>Adieresis</string>
+      <string>Adieresis.ss10</string>
       <string>Aring</string>
+      <string>Aring.ss10</string>
       <string>Ccedilla</string>
       <string>Egrave</string>
       <string>Eacute</string>
@@ -471,23 +513,32 @@
       <string>Udieresis</string>
       <string>Yacute</string>
       <string>Amacron</string>
+      <string>Amacron.ss10</string>
       <string>Abreve</string>
+      <string>Abreve.ss10</string>
       <string>Aogonek</string>
+      <string>Aogonek.ss10</string>
       <string>Cacute</string>
       <string>Ccircumflex</string>
       <string>Cdotaccent</string>
       <string>Ccaron</string>
       <string>Dcaron</string>
+      <string>Dcaron.ss10</string>
       <string>Emacron</string>
       <string>Ebreve</string>
       <string>Edotaccent</string>
       <string>Eogonek</string>
       <string>Ecaron</string>
       <string>Gcircumflex</string>
+      <string>Gcircumflex.ss10</string>
       <string>Gbreve</string>
+      <string>Gbreve.ss10</string>
       <string>Gdotaccent</string>
+      <string>Gdotaccent.ss10</string>
       <string>uni0122</string>
+      <string>uni0122.ss10</string>
       <string>Hcircumflex</string>
+      <string>Hcircumflex.ss10</string>
       <string>Itilde</string>
       <string>Imacron</string>
       <string>Ibreve</string>
@@ -495,6 +546,7 @@
       <string>Idotaccent</string>
       <string>Jcircumflex</string>
       <string>uni0136</string>
+      <string>uni0136.ss10</string>
       <string>uni0136.ss09</string>
       <string>Lacute</string>
       <string>uni013B</string>
@@ -506,12 +558,19 @@
       <string>Obreve</string>
       <string>Ohungarumlaut</string>
       <string>Racute</string>
+      <string>Racute.ss10</string>
       <string>uni0156</string>
+      <string>uni0156.ss10</string>
       <string>Rcaron</string>
+      <string>Rcaron.ss10</string>
       <string>Sacute</string>
+      <string>Sacute.ss10</string>
       <string>Scircumflex</string>
+      <string>Scircumflex.ss10</string>
       <string>Scedilla</string>
+      <string>Scedilla.ss10</string>
       <string>Scaron</string>
+      <string>Scaron.ss10</string>
       <string>uni0162</string>
       <string>Tcaron</string>
       <string>Utilde</string>
@@ -524,24 +583,34 @@
       <string>Ycircumflex</string>
       <string>Ydieresis</string>
       <string>Zacute</string>
+      <string>Zacute.ss10</string>
       <string>Zdotaccent</string>
+      <string>Zdotaccent.ss10</string>
       <string>Zcaron</string>
+      <string>Zcaron.ss10</string>
       <string>uni01CD</string>
+      <string>uni01CD.ss10</string>
       <string>uni01CF</string>
       <string>uni01D1</string>
       <string>uni01D3</string>
       <string>Gcaron</string>
+      <string>Gcaron.ss10</string>
       <string>uni01E8</string>
+      <string>uni01E8.ss10</string>
       <string>uni01E8.ss09</string>
       <string>uni01EA</string>
       <string>uni01EE</string>
       <string>uni01F4</string>
+      <string>uni01F4.ss10</string>
       <string>uni01F8</string>
       <string>Oslashacute</string>
       <string>uni0218</string>
+      <string>uni0218.ss10</string>
       <string>uni021A</string>
       <string>uni021E</string>
+      <string>uni021E.ss10</string>
       <string>uni0226</string>
+      <string>uni0226.ss10</string>
       <string>uni0228</string>
       <string>uni022E</string>
       <string>uni0232</string>
@@ -577,8 +646,11 @@
       <string>Obreve.ss10</string>
       <string>Ohungarumlaut.ss10</string>
       <string>Racute.ss01</string>
+      <string>Racute.ss01.ss10</string>
       <string>uni0156.ss01</string>
+      <string>uni0156.ss01.ss10</string>
       <string>Rcaron.ss01</string>
+      <string>Rcaron.ss01.ss10</string>
       <string>Utilde.ss10</string>
       <string>Umacron.ss10</string>
       <string>Ubreve.ss10</string>
@@ -679,22 +751,28 @@
       <string>uni013B.ss10</string>
       <string>Ldot.ss10</string>
       <string>uni1E02</string>
+      <string>uni1E02.ss10</string>
       <string>uni1E03</string>
       <string>uni1E0A</string>
+      <string>uni1E0A.ss10</string>
       <string>uni1E0B</string>
       <string>uni1E1E</string>
       <string>uni1E1F</string>
       <string>uni1E22</string>
+      <string>uni1E22.ss10</string>
       <string>uni1E23</string>
       <string>uni1E40</string>
       <string>uni1E41</string>
       <string>uni1E44</string>
       <string>uni1E45</string>
       <string>uni1E56</string>
+      <string>uni1E56.ss10</string>
       <string>uni1E57</string>
       <string>uni1E58</string>
+      <string>uni1E58.ss10</string>
       <string>uni1E59</string>
       <string>uni1E60</string>
+      <string>uni1E60.ss10</string>
       <string>uni1E61</string>
       <string>uni1E6A</string>
       <string>uni1E6B</string>
@@ -706,18 +784,23 @@
       <string>uni1E8F</string>
       <string>uni1E9B</string>
       <string>uni1EA0</string>
+      <string>uni1EA0.ss10</string>
       <string>uni1EA1</string>
       <string>uni1E04</string>
+      <string>uni1E04.ss10</string>
       <string>uni1E05</string>
       <string>uni1E0C</string>
+      <string>uni1E0C.ss10</string>
       <string>uni1E0D</string>
       <string>uni1EB8</string>
       <string>uni1EB9</string>
       <string>uni1E24</string>
+      <string>uni1E24.ss10</string>
       <string>uni1E25</string>
       <string>uni1ECA</string>
       <string>uni1ECB</string>
       <string>uni1E32</string>
+      <string>uni1E32.ss10</string>
       <string>uni1E33</string>
       <string>uni1E36</string>
       <string>uni1E37</string>
@@ -728,24 +811,30 @@
       <string>uni1ECC</string>
       <string>uni1ECD</string>
       <string>uni1E5A</string>
+      <string>uni1E5A.ss10</string>
       <string>uni1E5B</string>
       <string>uni1E62</string>
+      <string>uni1E62.ss10</string>
       <string>uni1E63</string>
       <string>uni1E6C</string>
       <string>uni1E6D</string>
       <string>uni1EE4</string>
       <string>uni1EE5</string>
       <string>uni1E7E</string>
+      <string>uni1E7E.ss10</string>
       <string>uni1E7F</string>
       <string>uni1E88</string>
       <string>uni1E89</string>
       <string>uni1EF4</string>
       <string>uni1EF5</string>
       <string>uni1E92</string>
+      <string>uni1E92.ss10</string>
       <string>uni1E93</string>
       <string>uni1EAC</string>
+      <string>uni1EAC.ss10</string>
       <string>uni1EAD</string>
       <string>uni1EB6</string>
+      <string>uni1EB6.ss10</string>
       <string>uni1EB7</string>
       <string>uni1EC6</string>
       <string>uni1EC7</string>
@@ -754,48 +843,62 @@
       <string>uni1ED8</string>
       <string>uni1ED9</string>
       <string>uni1E5C</string>
+      <string>uni1E5C.ss10</string>
       <string>uni1E5D</string>
       <string>uni1E68</string>
+      <string>uni1E68.ss10</string>
       <string>uni1E69</string>
       <string>uni1E06</string>
+      <string>uni1E06.ss10</string>
       <string>uni1E07</string>
       <string>uni1E0E</string>
+      <string>uni1E0E.ss10</string>
       <string>uni1E0F</string>
       <string>uni1E96</string>
       <string>uni1E34</string>
+      <string>uni1E34.ss10</string>
       <string>uni1E35</string>
       <string>uni1E3A</string>
       <string>uni1E3B</string>
       <string>uni1E48</string>
       <string>uni1E49</string>
       <string>uni1E5E</string>
+      <string>uni1E5E.ss10</string>
       <string>uni1E5F</string>
       <string>uni1E6E</string>
       <string>uni1E6F</string>
       <string>uni1E94</string>
+      <string>uni1E94.ss10</string>
       <string>uni1E95</string>
       <string>uni1E30</string>
+      <string>uni1E30.ss10</string>
       <string>uni1E31</string>
       <string>uni1E3E</string>
       <string>uni1E3F</string>
       <string>uni1E54</string>
+      <string>uni1E54.ss10</string>
       <string>uni1E55</string>
       <string>uni01FC</string>
       <string>uni01FD</string>
       <string>uni1E20</string>
+      <string>uni1E20.ss10</string>
       <string>uni1E21</string>
       <string>uni01E2</string>
       <string>uni01E3</string>
       <string>uni1E26</string>
+      <string>uni1E26.ss10</string>
       <string>uni1E27</string>
       <string>uni1E97</string>
       <string>uni1E8C</string>
       <string>uni1E8D</string>
       <string>uni1E10</string>
+      <string>uni1E10.ss10</string>
       <string>uni1E11</string>
       <string>uni1E28</string>
+      <string>uni1E28.ss10</string>
       <string>uni1E29</string>
       <string>uni1E7C</string>
+      <string>uni1E7C.ss10</string>
       <string>uni1E7D</string>
       <string>uni1EF8</string>
       <string>uni1EF9</string>
@@ -803,19 +906,30 @@
       <string>uni1E98</string>
       <string>uni1E99</string>
       <string>uni1E90</string>
+      <string>uni1E90.ss10</string>
       <string>uni1E91</string>
       <string>uni1E2A</string>
+      <string>uni1E2A.ss10</string>
       <string>uni1E2B</string>
       <string>uni1ECA.ss05</string>
       <string>uni1E58.ss01</string>
+      <string>uni1E58.ss01.ss10</string>
       <string>uni1E5A.ss01</string>
+      <string>uni1E5A.ss01.ss10</string>
       <string>uni1E5C.ss01</string>
+      <string>uni1E5C.ss01.ss10</string>
       <string>uni1E5E.ss01</string>
+      <string>uni1E5E.ss01.ss10</string>
       <string>uni1E02.ss03</string>
+      <string>uni1E02.ss03.ss10</string>
       <string>uni1E04.ss03</string>
+      <string>uni1E04.ss03.ss10</string>
       <string>uni1E06.ss03</string>
+      <string>uni1E06.ss03.ss10</string>
       <string>uni1E56.ss04</string>
+      <string>uni1E56.ss04.ss10</string>
       <string>uni1E54.ss04</string>
+      <string>uni1E54.ss04.ss10</string>
       <string>uni1E32.ss09</string>
       <string>uni1E34.ss09</string>
       <string>uni1E30.ss09</string>

@@ -10,6 +10,7 @@
 - Extended Latin (since 2.007): see [Extended Latin](#extended-latin).
 - Russian (since 3.0): see [Russian](#russian).
 - African letters (since 3.1): see [African letters](#african-letters).
+- The narrow set (complete since 3.2): see [Narrow set](#narrow-set).
 - Lowercase (since 2.000): see [Lowercase](#lowercase). Until 2.000 lowercase mapped to the capitals.
 
 ## Widths
@@ -38,7 +39,7 @@ Added in 2.000. The drawings are in `sources/svg/lowercase/` (one SVG per letter
 - ß æ œ ø ð þ ł đ ħ ŧ ŋ ĳ ŀ ʒ ǥ ſ have their own drawings (ǯ and ǿ are built from ʒ and ø); no lowercase letter uses a capital shape. ß has a descending stem, ǥ a 2-cell bar through the bowl, þ a full-height stem, đ a bar across the d's stem and ð a crossed ascender over a small bowl. ď ľ ť take the slanted wedge beside the ascender (`caron.alt`, as on Ľ), 1 cell clear of the stem, or of the crossbar on t; ď is 3 cells wider than d and ť 2 wider than t.
 - Spacing is the same grid: a 1-cell gap after every letter. The `calt` rules (slim I, short L, narrow O) stay capitals-only; next to lowercase, I keeps its bars, which tells it apart from l.
 - Kerning (gap 0 = the bodies meet, a 1-cell move):
-  - T, Y, F and P before x-height letters and d, and J and 7 before x-height letters: gap 0 (æ œ ø ŋ ʒ ǥ count as x-height letters; the tall extras ð đ ħ þ ł ŀ are not kerned), except y after P, which keeps the 1-cell gap, and the narrow Y (`ss10`), whose right arm reaches the x-height and would touch. Accented letters whose mark would touch the arm (ã ñ õ ÿ ĉ č ĕ ğ ŏ ő ř ũ ŭ ű ŷ ȳ ẽ) keep the 1-cell gap.
+  - T, Y, F and P before x-height letters and d, and J and 7 before x-height letters: gap 0 (æ œ ø ŋ ʒ ǥ count as x-height letters; the tall extras ð đ ħ þ ł ŀ are not kerned), except y after P, which keeps the 1-cell gap. The narrow Y (`ss10`) follows since 3.2, when its arms were shortened to stop above the x-height. Accented letters whose mark would touch the arm (ã ñ õ ÿ ĉ č ĕ ğ ŏ ő ř ũ ŭ ű ŷ ȳ ẽ) keep the 1-cell gap.
   - V and W keep the 1-cell gap; so do lv and ly, and L before lowercase.
   - f before any x-height letter moves in 1 cell (the letter tucks under the f's hook, 1 cell from the crossbar); ff meets at gap 0.
   - j after b d e o p r s u v w moves in 1 cell: its hook tucks under the letter and stays 1 cell clear (not after a letter with an ogonek).
@@ -84,3 +85,15 @@ Added in 3.1. The drawings are in `sources/svg/african/` (one SVG per glyph name
 - The tail of Ɲ and ɲ hangs 2 cells left of the letter, under the one before it.
 - Kerning follows the nearest existing letter (ɔ as o, Ƴ as Y, Ɩ as L, Ʋ as V, and so on), and a move that would make two letters touch is left out. x-height letters and a period or comma move 1 cell in under the hook of ɗ. Ɲ and ɲ after a letter or sign that goes below the baseline move away by 1 or 2 cells, until the tail is clear. ƳA and ʋe keep the 1-cell gap, as YA and ve do.
 - A letter with a tone mark has no code point of its own, so a contextual rule takes the move back where the mark would meet the neighbour (T before ɔ̃).
+
+## Narrow set
+
+`ss10`, begun with C E F J L N O U X Y and completed in 3.2. The drawings added then are in `sources/svg/narrow/` (baseline at y=20, Q at y=24) and go into the UFO with `sources/tools/add_narrow.py`; `add_narrow_kern.py` writes the kerning.
+
+- Letters and digits are 3 cells wide. N, O, Q and U are 4. At 3 the N has no room for its diagonal and reads as a small n, and O, Q and U lose their flat top and their accents would collide in common words (Estonian ÕÕ). M and W stay 5.
+- V and Y differ by the length of the arms: 4 rows on V, 2 on Y. K joins low, so it doesn't close up into an H.
+- The 0 is open: O is 4 cells wide, so nothing else is needed to tell them apart, and a bar at this width reads as an 8. The 1 has a flag and no foot, so it isn't heavier than the digits beside it; `ss02` gives the one with a foot.
+- The digits share a 4-cell advance.
+- Accents are the regular ones, centred. The breve and the tilde stay 4 cells wide and hang over by half a cell on each side: a 3-cell breve would be the caron, and a 3-cell tilde has no room for its wave. Two of them side by side open up by 1 cell.
+- Tails stay on their foot: the ogonek on the right one, the cedilla on the left.
+- Kerning is inherited from the regular letter, less any pair that would then sit closer than the regular pair does (ST, LV, V and a period).
