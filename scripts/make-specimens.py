@@ -609,7 +609,7 @@ def make_marks(font):
 
 
 SET_WORDS = {"ss01": "RIVER", "ss02": "1111", "ss03": "BABY", "ss04": "PEPPER", "ss05": "I, II", "ss06": "2000",
-             "ss07": "44", "ss08": "R&D", "ss09": "KAYAK", "ss10": "JOCELYN"}
+             "ss07": "44", "ss08": "R&D", "ss09": "KAYAK", "ss10": "HAND 24"}
 
 
 def stylistic_sets(font):

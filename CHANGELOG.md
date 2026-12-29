@@ -1,5 +1,17 @@
 # Changelog
 
+## 3.200
+- **Narrow capitals and digits** (`ss10`). The narrow set now covers the whole alphabet and the figures 0–9. New: A B D G H K P Q R S V Z and all ten digits, 3 cells wide, with Q at 4 like O and U. M and W stay 5 wide
+- **N and Y redrawn.** The narrow N goes from 4 cells to 3, and the narrow Y has shorter arms and a longer stem, which sets it apart from the new narrow V. Text already set with `ss10` will change
+- Accented forms of all the new letters. `ss01` R, `ss03` B, `ss04` P and `ss02` 1 have narrow versions too, used when the set is on together with `ss10`. With `ss10` on, `ss06`, `ss07` and `ss09` make no difference: there is one narrow 0, 4 and K
+- The narrow digits share one width, so columns line up, and `frac`, `sups`, `subs`, `sinf`, `numr` and `dnom` work from them
+- The abbreviation ligatures (`dlig`) follow the narrow capitals
+- Kerning for the narrow set. Two letters whose breve or tilde would meet (ẼẼ) open up by 1 cell
+- The letters Russian shares with Latin (А В К Н Р, and С Е О Х as before) follow `ss10` in Russian text
+- Regd. (`dlig`) takes the rounded G from 3.101
+- Without `ss10`, all other glyphs, spacing and kerning are unchanged
+- 1,021 glyphs, 770 characters
+
 ## 3.103
 - **Ogonek and cedilla on any letter.** The combining ogonek (U+0328) and cedilla (U+0327) now carry the same tail as the drawn letters: a step out to the right of the letter's last foot, as in Ą ą į ų, and to the left of its first foot, as in Ç Ş Ņ. Before, they sat straight under or beside the letter with a small spur, most visibly on Lithuanian į̀ į́ į̃
 - On letters with a descender (g j y) the tail hangs from the descender
