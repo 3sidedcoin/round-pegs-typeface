@@ -1,13 +1,13 @@
-"""Complete the narrow set, ss10 (3.2): A B D G H K N P Q R S V Y Z and the figures, with their accented
+"""Complete the narrow set, ss10 (3.2): A B D G H K P Q R S V Y Z and the figures, with their accented
 forms, the narrow alternates of R B P (ss01 ss03 ss04 with ss10) and the abbreviation ligatures.
 
     python3 -I sources/tools/add_narrow.py          (writes build-narrow.json with the list of new glyphs)
     fontmake -u sources/RoundPegs-Regular.ufo -o ttf --conversion-error 0.5 --output-dir build-out
     python3 -I sources/tools/add_narrow_kern.py build-out/RoundPegs-Regular.ttf 3.103.ttf
 
-Drawings are in sources/svg/narrow, 3 cells wide (Q 4).  It runs once, on a 3.103 UFO.  O and U stay 4 cells,
+Drawings are in sources/svg/narrow, 3 cells wide (Q 4).  It runs once, on a 3.103 UFO.  N, O and U stay 4 cells,
 M and W 5.  An accent keeps its distance from the letter and is centred on the narrow width; a tail (ogonek,
-cedilla) stays on the foot it hangs from.  N and Y replace the narrow forms from before 3.2.
+cedilla) stays on the foot it hangs from.  Y replaces the narrow form from before 3.2.
 """
 import json
 import re
@@ -53,7 +53,7 @@ def new(name, after):
 
 
 FIG = "zero one two three four five six seven eight nine".split()
-text = {n: svg(n) for n in "A B B.ss03 D H K P P.ss04 R R.ss01 S V Z Q G N Y".split()}
+text = {n: svg(n) for n in "A B B.ss03 D H K P P.ss04 R R.ss01 S V Z Q G Y".split()}
 width = {n: 4 if n == "Q" else 3 for n in text}
 for b, t in text.items():
     g = new(b + ".ss10", b)
@@ -225,7 +225,7 @@ def cls(m):
     t=m[2].split();ex=[newn[x] for x in t if x in newn and newn[x] not in t]
     return m[1]+' '.join(t+ex)+']'
 fea=re.sub(r'^(@(?:DL_PRE|LETTER) = \[)([^\]]*)\]',cls,fea,flags=re.M)
-# old N and Y kerning goes: every rebuilt glyph is kerned again in one lookup (kern.py)
+# old Y kerning goes: every rebuilt glyph is kerned again in one lookup (kern.py)
 out=[]
 for ln in fea.split('\n'):
     if re.match(r'\s*(enum )?pos (?!base|mark)|@K_',ln):

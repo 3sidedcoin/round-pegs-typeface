@@ -65,9 +65,7 @@ feature mark {
   pos base M <anchor 320 0> mark @TOP;
   pos base M <anchor 640 0> mark @RIGHT;
   pos base N <anchor 320 0> mark @TOP;
-  pos base N.ss10 <anchor 192 0> mark @TOP;
   pos base N <anchor 640 0> mark @RIGHT;
-  pos base N.ss10 <anchor 384 0> mark @RIGHT;
   pos base O <anchor 320 0> mark @TOP;
   pos base O <anchor 512 0> mark @RIGHT;
   pos base P <anchor 256 0> mark @TOP;
@@ -122,6 +120,8 @@ feature mark {
   pos base I.ss05 <anchor 128 0> mark @RIGHT;
   pos base X.ss10 <anchor 192 0> mark @TOP;
   pos base X.ss10 <anchor 384 0> mark @RIGHT;
+  pos base N.ss10 <anchor 256 0> mark @TOP;
+  pos base N.ss10 <anchor 512 0> mark @RIGHT;
   pos base O.ss10 <anchor 256 0> mark @TOP;
   pos base O.ss10 <anchor 384 0> mark @RIGHT;
   pos base U.ss10 <anchor 256 0> mark @TOP;
@@ -153,7 +153,6 @@ feature mark {
   pos base uni1E22.ss10 <anchor 192 256> mark @TOP;
   pos base uni1E40 <anchor 320 256> mark @TOP;
   pos base uni1E44 <anchor 320 256> mark @TOP;
-  pos base uni1E44.ss10 <anchor 192 256> mark @TOP;
   pos base uni1E56 <anchor 256 256> mark @TOP;
   pos base uni1E56.ss10 <anchor 192 256> mark @TOP;
   pos base uni1E58 <anchor 256 256> mark @TOP;
@@ -180,7 +179,6 @@ feature mark {
   pos base uni1E36 <anchor 256 0> mark @TOP;
   pos base uni1E42 <anchor 320 0> mark @TOP;
   pos base uni1E46 <anchor 320 0> mark @TOP;
-  pos base uni1E46.ss10 <anchor 192 0> mark @TOP;
   pos base uni1ECC <anchor 320 0> mark @TOP;
   pos base uni1E5A <anchor 256 0> mark @TOP;
   pos base uni1E5A.ss10 <anchor 192 0> mark @TOP;
@@ -214,7 +212,6 @@ feature mark {
   pos base uni1E34.ss10 <anchor 192 0> mark @TOP;
   pos base uni1E3A <anchor 256 0> mark @TOP;
   pos base uni1E48 <anchor 320 0> mark @TOP;
-  pos base uni1E48.ss10 <anchor 192 0> mark @TOP;
   pos base uni1E5E <anchor 256 0> mark @TOP;
   pos base uni1E5E.ss10 <anchor 192 0> mark @TOP;
   pos base uni1E6E <anchor 192 0> mark @TOP;
@@ -267,15 +264,18 @@ feature mark {
   pos base uni1E34.ss09 <anchor 256 0> mark @TOP;
   pos base uni1E30.ss09 <anchor 256 384> mark @TOP;
   pos base uni1E1E.ss10 <anchor 192 256> mark @TOP;
+  pos base uni1E44.ss10 <anchor 256 256> mark @TOP;
   pos base uni1E8A.ss10 <anchor 192 256> mark @TOP;
   pos base uni1EB8.ss10 <anchor 192 0> mark @TOP;
   pos base uni1E36.ss10 <anchor 192 0> mark @TOP;
+  pos base uni1E46.ss10 <anchor 256 0> mark @TOP;
   pos base uni1ECC.ss10 <anchor 256 0> mark @TOP;
   pos base uni1EE4.ss10 <anchor 256 0> mark @TOP;
   pos base uni1EC6.ss10 <anchor 192 384> mark @TOP;
   pos base uni1E38.ss10 <anchor 192 256> mark @TOP;
   pos base uni1ED8.ss10 <anchor 256 384> mark @TOP;
   pos base uni1E3A.ss10 <anchor 192 0> mark @TOP;
+  pos base uni1E48.ss10 <anchor 256 0> mark @TOP;
   pos base uni1E8C.ss10 <anchor 192 256> mark @TOP;
   pos base A <anchor 0 0> mark @LEFT;
   pos base A.ss10 <anchor 0 0> mark @LEFT;
@@ -303,7 +303,6 @@ feature mark {
   pos base L <anchor 128 0> mark @LEFT;
   pos base M <anchor 0 0> mark @LEFT;
   pos base N <anchor 0 0> mark @LEFT;
-  pos base N.ss10 <anchor 0 0> mark @LEFT;
   pos base O <anchor 128 0> mark @LEFT;
   pos base P <anchor 0 0> mark @LEFT;
   pos base P.ss10 <anchor 0 0> mark @LEFT;
@@ -331,6 +330,7 @@ feature mark {
   pos base P.ss04.ss10 <anchor 0 0> mark @LEFT;
   pos base I.ss05 <anchor 0 0> mark @LEFT;
   pos base X.ss10 <anchor 0 0> mark @LEFT;
+  pos base N.ss10 <anchor 0 0> mark @LEFT;
   pos base O.ss10 <anchor 128 0> mark @LEFT;
   pos base U.ss10 <anchor 128 0> mark @LEFT;
   pos base Aogonek <anchor 0 0> mark @LEFT;
@@ -351,7 +351,6 @@ feature mark {
   pos base uni1E22.ss10 <anchor 0 0> mark @LEFT;
   pos base uni1E40 <anchor 0 0> mark @LEFT;
   pos base uni1E44 <anchor 0 0> mark @LEFT;
-  pos base uni1E44.ss10 <anchor 0 0> mark @LEFT;
   pos base uni1E56 <anchor 0 0> mark @LEFT;
   pos base uni1E56.ss10 <anchor 0 0> mark @LEFT;
   pos base uni1E58 <anchor 0 0> mark @LEFT;
@@ -378,7 +377,6 @@ feature mark {
   pos base uni1E36 <anchor 128 0> mark @LEFT;
   pos base uni1E42 <anchor 0 0> mark @LEFT;
   pos base uni1E46 <anchor 0 0> mark @LEFT;
-  pos base uni1E46.ss10 <anchor 0 0> mark @LEFT;
   pos base uni1ECC <anchor 128 0> mark @LEFT;
   pos base uni1E5A <anchor 0 0> mark @LEFT;
   pos base uni1E5A.ss10 <anchor 0 0> mark @LEFT;
@@ -412,7 +410,6 @@ feature mark {
   pos base uni1E34.ss10 <anchor 0 0> mark @LEFT;
   pos base uni1E3A <anchor 128 0> mark @LEFT;
   pos base uni1E48 <anchor 0 0> mark @LEFT;
-  pos base uni1E48.ss10 <anchor 0 0> mark @LEFT;
   pos base uni1E5E <anchor 0 0> mark @LEFT;
   pos base uni1E5E.ss10 <anchor 0 0> mark @LEFT;
   pos base uni1E6E <anchor 128 0> mark @LEFT;
@@ -465,15 +462,18 @@ feature mark {
   pos base uni1E34.ss09 <anchor 0 0> mark @LEFT;
   pos base uni1E30.ss09 <anchor 0 0> mark @LEFT;
   pos base uni1E1E.ss10 <anchor 0 0> mark @LEFT;
+  pos base uni1E44.ss10 <anchor 0 0> mark @LEFT;
   pos base uni1E8A.ss10 <anchor 0 0> mark @LEFT;
   pos base uni1EB8.ss10 <anchor 128 0> mark @LEFT;
   pos base uni1E36.ss10 <anchor 128 0> mark @LEFT;
+  pos base uni1E46.ss10 <anchor 0 0> mark @LEFT;
   pos base uni1ECC.ss10 <anchor 128 0> mark @LEFT;
   pos base uni1EE4.ss10 <anchor 128 0> mark @LEFT;
   pos base uni1EC6.ss10 <anchor 128 0> mark @LEFT;
   pos base uni1E38.ss10 <anchor 128 0> mark @LEFT;
   pos base uni1ED8.ss10 <anchor 128 0> mark @LEFT;
   pos base uni1E3A.ss10 <anchor 128 0> mark @LEFT;
+  pos base uni1E48.ss10 <anchor 0 0> mark @LEFT;
   pos base uni1E8C.ss10 <anchor 0 0> mark @LEFT;
 } mark;
 
@@ -1579,13 +1579,9 @@ feature mark {
     pos base Lslash <anchor 256 0> mark @U_DOT;
     pos base M <anchor 320 0> mark @U_DOT;
     pos base N <anchor 320 0> mark @U_DOT;
-    pos base N.ss10 <anchor 192 0> mark @U_DOT;
     pos base Nacute <anchor 320 0> mark @U_DOT;
-    pos base Nacute.ss10 <anchor 192 0> mark @U_DOT;
     pos base Ncaron <anchor 320 0> mark @U_DOT;
-    pos base Ncaron.ss10 <anchor 192 0> mark @U_DOT;
     pos base Ntilde <anchor 320 0> mark @U_DOT;
-    pos base Ntilde.ss10 <anchor 192 0> mark @U_DOT;
     pos base O <anchor 320 0> mark @U_DOT;
     pos base OE <anchor 384 0> mark @U_DOT;
     pos base Oacute <anchor 320 0> mark @U_DOT;
@@ -1774,7 +1770,6 @@ feature mark {
     pos base uni01F4.ss10 <anchor 192 0> mark @U_DOT;
     pos base uni01F5 <anchor 320 -256> mark @U_DOT;
     pos base uni01F8 <anchor 320 0> mark @U_DOT;
-    pos base uni01F8.ss10 <anchor 192 0> mark @U_DOT;
     pos base uni01F9 <anchor 256 0> mark @U_DOT;
     pos base uni021E <anchor 256 0> mark @U_DOT;
     pos base uni021E.ss10 <anchor 192 0> mark @U_DOT;
@@ -1823,7 +1818,6 @@ feature mark {
     pos base uni1E40 <anchor 320 0> mark @U_DOT;
     pos base uni1E41 <anchor 320 0> mark @U_DOT;
     pos base uni1E44 <anchor 320 0> mark @U_DOT;
-    pos base uni1E44.ss10 <anchor 192 0> mark @U_DOT;
     pos base uni1E45 <anchor 256 0> mark @U_DOT;
     pos base uni1E56 <anchor 256 0> mark @U_DOT;
     pos base uni1E56.ss10 <anchor 192 0> mark @U_DOT;
@@ -1887,6 +1881,7 @@ feature mark {
     pos base uni1E54.ss04.ss10 <anchor 192 0> mark @U_DOT;
     pos base uni1E30.ss09 <anchor 256 0> mark @U_DOT;
     pos base uni1E1E.ss10 <anchor 192 0> mark @U_DOT;
+    pos base uni1E44.ss10 <anchor 256 0> mark @U_DOT;
     pos base uni1E8A.ss10 <anchor 192 0> mark @U_DOT;
     pos base uni1E8C.ss10 <anchor 192 0> mark @U_DOT;
     pos base uni25CC <anchor 320 0> mark @U_DOT;
@@ -1999,13 +1994,9 @@ feature mark {
     pos base Lslash <anchor 256 0> mark @U_LINE;
     pos base M <anchor 320 0> mark @U_LINE;
     pos base N <anchor 320 0> mark @U_LINE;
-    pos base N.ss10 <anchor 192 0> mark @U_LINE;
     pos base Nacute <anchor 320 0> mark @U_LINE;
-    pos base Nacute.ss10 <anchor 192 0> mark @U_LINE;
     pos base Ncaron <anchor 320 0> mark @U_LINE;
-    pos base Ncaron.ss10 <anchor 192 0> mark @U_LINE;
     pos base Ntilde <anchor 320 0> mark @U_LINE;
-    pos base Ntilde.ss10 <anchor 192 0> mark @U_LINE;
     pos base O <anchor 320 0> mark @U_LINE;
     pos base OE <anchor 384 0> mark @U_LINE;
     pos base Oacute <anchor 320 0> mark @U_LINE;
@@ -2194,7 +2185,6 @@ feature mark {
     pos base uni01F4.ss10 <anchor 192 0> mark @U_LINE;
     pos base uni01F5 <anchor 256 -256> mark @U_LINE;
     pos base uni01F8 <anchor 320 0> mark @U_LINE;
-    pos base uni01F8.ss10 <anchor 192 0> mark @U_LINE;
     pos base uni01F9 <anchor 256 0> mark @U_LINE;
     pos base uni021E <anchor 256 0> mark @U_LINE;
     pos base uni021E.ss10 <anchor 192 0> mark @U_LINE;
@@ -2243,7 +2233,6 @@ feature mark {
     pos base uni1E40 <anchor 320 0> mark @U_LINE;
     pos base uni1E41 <anchor 320 0> mark @U_LINE;
     pos base uni1E44 <anchor 320 0> mark @U_LINE;
-    pos base uni1E44.ss10 <anchor 192 0> mark @U_LINE;
     pos base uni1E45 <anchor 256 0> mark @U_LINE;
     pos base uni1E56 <anchor 256 0> mark @U_LINE;
     pos base uni1E56.ss10 <anchor 192 0> mark @U_LINE;
@@ -2307,6 +2296,7 @@ feature mark {
     pos base uni1E54.ss04.ss10 <anchor 192 0> mark @U_LINE;
     pos base uni1E30.ss09 <anchor 256 0> mark @U_LINE;
     pos base uni1E1E.ss10 <anchor 192 0> mark @U_LINE;
+    pos base uni1E44.ss10 <anchor 256 0> mark @U_LINE;
     pos base uni1E8A.ss10 <anchor 192 0> mark @U_LINE;
     pos base uni1E8C.ss10 <anchor 192 0> mark @U_LINE;
     pos base uni25CC <anchor 320 0> mark @U_LINE;
@@ -2467,8 +2457,8 @@ feature kern {
     lookupflag IgnoreMarks;
     enum pos [Aogonek Eogonek Iogonek Q aogonek backslash braceleft bracketleft bracketright eng g gbreve gcaron gcircumflex gdotaccent ij iogonek j parenleft q uni0123 uni01EF uni01F0 uni01F5 uni0233 uni0237 uni1E21 uni1E2A uni1E2B uni1E35 uni1E37 uni1E3B uni1E5F uni1E6D uni1E6E uni1E6F uni1E8F uni1E99 uni1ECB uni1EF5 y yacute ycircumflex ydieresis ygrave Eogonek.ss10 Iogonek.ss05 oneinferior.ss02 uni1E3A.ss10 uni1ECA.ss05] uni019D 256;
     enum pos [Aogonek Eogonek Iogonek Q aogonek backslash braceleft bracketleft bracketright eng g gbreve gcaron gcircumflex gdotaccent ij iogonek j parenleft q uni0123 uni01EF uni01F0 uni01F5 uni0233 uni0237 uni1E21 uni1E2A uni1E2B uni1E35 uni1E37 uni1E3B uni1E5F uni1E6D uni1E6E uni1E6F uni1E8F uni1E99 uni1ECB uni1EF5 y yacute ycircumflex ydieresis ygrave Eogonek.ss10 Iogonek.ss05 oneinferior.ss02 uni1E3A.ss10 uni1ECA.ss05] uni0272 256;
-    enum pos [Eng Ezh Uogonek braceright comma jcircumflex parenright semicolon uni0136 uni0137 uni013C uni0163 uni01EE uni021A uni021B uni1E06 uni1E07 uni1E0E uni1E0F uni1E33 uni1E34 uni1E39 uni1E3A uni1E48 uni1E49 uni1E5E uni1E6C uni1E7F uni1E94 uni1E95 uni1E96 uni1ECA uni1EF9 uogonek Uogonek.ss10 uni0136.ss09 uni013B.ss10 uni1E06.ss03 uni1E34.ss09 uni1E36.ss10 uni1E38.ss10  uni1E5E.ss01 uni1EB8.ss10 uni1EC6.ss10  uni01B4] uni019D 128;
-    enum pos [Eng Ezh Uogonek braceright comma jcircumflex parenright semicolon uni0136 uni0137 uni013C uni0163 uni01EE uni021A uni021B uni1E06 uni1E07 uni1E0E uni1E0F uni1E33 uni1E34 uni1E39 uni1E3A uni1E48 uni1E49 uni1E5E uni1E6C uni1E7F uni1E94 uni1E95 uni1E96 uni1ECA uni1EF9 uogonek Uogonek.ss10 uni0136.ss09 uni013B.ss10 uni1E06.ss03 uni1E34.ss09 uni1E36.ss10 uni1E38.ss10  uni1E5E.ss01 uni1EB8.ss10 uni1EC6.ss10  uni01B4] uni0272 128;
+    enum pos [Eng Ezh Uogonek braceright comma jcircumflex parenright semicolon uni0136 uni0137 uni013C uni0163 uni01EE uni021A uni021B uni1E06 uni1E07 uni1E0E uni1E0F uni1E33 uni1E34 uni1E39 uni1E3A uni1E48 uni1E49 uni1E5E uni1E6C uni1E7F uni1E94 uni1E95 uni1E96 uni1ECA uni1EF9 uogonek Uogonek.ss10 uni0136.ss09 uni013B.ss10 uni1E06.ss03 uni1E34.ss09 uni1E36.ss10 uni1E38.ss10 uni1E48.ss10 uni1E5E.ss01 uni1EB8.ss10 uni1EC6.ss10  uni01B4] uni019D 128;
+    enum pos [Eng Ezh Uogonek braceright comma jcircumflex parenright semicolon uni0136 uni0137 uni013C uni0163 uni01EE uni021A uni021B uni1E06 uni1E07 uni1E0E uni1E0F uni1E33 uni1E34 uni1E39 uni1E3A uni1E48 uni1E49 uni1E5E uni1E6C uni1E7F uni1E94 uni1E95 uni1E96 uni1ECA uni1EF9 uogonek Uogonek.ss10 uni0136.ss09 uni013B.ss10 uni1E06.ss03 uni1E34.ss09 uni1E36.ss10 uni1E38.ss10 uni1E48.ss10 uni1E5E.ss01 uni1EB8.ss10 uni1EC6.ss10  uni01B4] uni0272 128;
   } afr_tail;
   # takes back the move where a mark on the second letter would touch
   lookup afr_marked {
@@ -2508,7 +2498,7 @@ feature kern {
     enum pos [seven.ss10] [a aacute abreve acircumflex adieresis ae agrave amacron aogonek aring c cacute ccedilla cdotaccent e eacute ecaron ecircumflex edieresis edotaccent egrave emacron eng eogonek g gcaron gcircumflex gdotaccent m n nacute ncaron o oacute ocircumflex odieresis oe ograve omacron oslash oslashacute p period q r racute s sacute scaron scedilla scircumflex semicolon u uacute ucircumflex udieresis ugrave umacron uni0123 uni0146 uni0157 uni01CE uni01D2 uni01D4 uni01E3 uni01E5 uni01EB uni01EF uni01F5 uni01F9 uni01FD uni0219 uni0227 uni0229 uni022F uni0259 uni0272 uni0292 uni1E21 uni1E3F uni1E41 uni1E43 uni1E45 uni1E47 uni1E49 uni1E55 uni1E57 uni1E59 uni1E5B uni1E5F uni1E61 uni1E63 uni1E69 uni1E7F uni1E87 uni1E89 uni1E8B uni1E91 uni1E93 uni1E95 uni1E98 uni1EA1 uni1EAD uni1EB7 uni1EB9 uni1EC7 uni1ECD uni1ED9 uni1EE5 uni1EF5 uogonek uring v w wacute wcircumflex wdieresis wgrave x y yacute ygrave z zacute zcaron zdotaccent] -128;
     enum pos [P.ss10] [comma] -256;
     enum pos [P.ss10] [a aacute abreve acircumflex adieresis ae agrave amacron aogonek aring c cacute ccedilla cdotaccent d dcaron e eacute ecaron ecircumflex edieresis edotaccent egrave emacron eng eogonek g gcaron gcircumflex gdotaccent m n nacute ncaron o oacute ocircumflex odieresis oe ograve omacron oslash oslashacute p period q r racute s sacute scaron scedilla scircumflex semicolon u uacute ucircumflex udieresis ugrave umacron uni0123 uni0146 uni0157 uni01CE uni01D2 uni01D4 uni01E3 uni01E5 uni01EB uni01EF uni01F5 uni01F9 uni01FD uni0219 uni0227 uni0229 uni022F uni0259 uni0272 uni0292 uni0434 uni043B uni0444 uni1E0B uni1E0D uni1E0F uni1E11 uni1E21 uni1E3F uni1E41 uni1E43 uni1E45 uni1E47 uni1E49 uni1E55 uni1E57 uni1E59 uni1E5B uni1E5F uni1E61 uni1E63 uni1E69 uni1E7F uni1E87 uni1E89 uni1E8B uni1E91 uni1E93 uni1E95 uni1E98 uni1EA1 uni1EAD uni1EB7 uni1EB9 uni1EC7 uni1ECD uni1ED9 uni1EE5 uogonek uring v w wacute wcircumflex wdieresis wgrave x z zacute zcaron zdotaccent] -128;
-    enum pos [Q.ss10 uni1E06.ss10 uni1E0E.ss10 uni1E34.ss10 uni1E5E.ss10 uni1E94.ss10 uni1E5E.ss01.ss10 uni1E06.ss03.ss10 uni1E48.ss10] [uni019D uni0272] 256;
+    enum pos [Q.ss10 uni1E06.ss10 uni1E0E.ss10 uni1E34.ss10 uni1E5E.ss10 uni1E94.ss10 uni1E5E.ss01.ss10 uni1E06.ss03.ss10] [uni019D uni0272] 256;
     enum pos [V.ss10] [comma semicolon] -128;
     enum pos [a c r s u v w x y z uni01B4 uni0254 uni0259 uni025B uni0272 uni0289 uni028B] [Y.ss10 Yacute.ss10 Ycircumflex.ss10 Ydieresis.ss10 Ygrave.ss10 uni0232.ss10 uni1E8E.ss10 uni1EF4.ss10 uni1EF8.ss10] -64;
     enum pos [e g m n o p q ae oe eng uni01E5 oslash] [V.ss10 uni1E7C.ss10 uni1E7E.ss10] -128;
@@ -2521,20 +2511,20 @@ feature kern {
     enum pos [P.ss04.ss10] [comma] -256;
     enum pos [P.ss04.ss10] [a aacute abreve acircumflex adieresis ae agrave amacron aogonek aring c cacute ccedilla cdotaccent d dcaron e eacute ecaron ecircumflex edieresis edotaccent egrave emacron eng eogonek g gcaron gcircumflex gdotaccent m n nacute ncaron o oacute ocircumflex odieresis oe ograve omacron oslash oslashacute p period q r racute s sacute scaron scedilla scircumflex semicolon u uacute ucircumflex udieresis ugrave umacron uni0123 uni0146 uni0157 uni01CE uni01D2 uni01D4 uni01E3 uni01E5 uni01EB uni01EF uni01F5 uni01F9 uni01FD uni0219 uni0227 uni0229 uni022F uni0259 uni0272 uni0292 uni1E0B uni1E0D uni1E0F uni1E11 uni1E21 uni1E3F uni1E41 uni1E43 uni1E45 uni1E47 uni1E49 uni1E55 uni1E57 uni1E59 uni1E5B uni1E5F uni1E61 uni1E63 uni1E69 uni1E7F uni1E87 uni1E89 uni1E8B uni1E91 uni1E93 uni1E95 uni1E98 uni1EA1 uni1EAD uni1EB7 uni1EB9 uni1EC7 uni1ECD uni1ED9 uni1EE5 uogonek uring v w wacute wcircumflex wdieresis wgrave x z zacute zcaron zdotaccent] -128;
     enum pos [Y.ss10] [a aacute abreve acircumflex adieresis ae agrave amacron aogonek aring c cacute ccedilla cdotaccent comma d dcaron e eacute ecaron ecircumflex edieresis edotaccent egrave emacron eng eogonek g gcaron gcircumflex gdotaccent m n nacute ncaron o oacute ocircumflex odieresis oe ograve omacron oslash oslashacute p period q r racute s sacute scaron scircumflex semicolon u uacute ucircumflex udieresis ugrave umacron uni0123 uni01CE uni01D2 uni01D4 uni01E3 uni01E5 uni01EB uni01EF uni01F5 uni01F9 uni01FD uni0219 uni0227 uni022F uni0259 uni0272 uni0292 uni1E0B uni1E0D uni1E0F uni1E11 uni1E21 uni1E3F uni1E41 uni1E43 uni1E45 uni1E47 uni1E49 uni1E55 uni1E57 uni1E59 uni1E5B uni1E5F uni1E61 uni1E63 uni1E69 uni1E7F uni1E87 uni1E89 uni1E8B uni1E91 uni1E93 uni1E95 uni1EA1 uni1EAD uni1EB7 uni1EB9 uni1EC7 uni1ECD uni1ED9 uni1EE5 uni1EF5 uogonek v w wacute wcircumflex wdieresis wgrave x y yacute ygrave z zacute zcaron zdotaccent] -128;
-    enum pos [Agrave.ss10 Aacute.ss10 Racute.ss10 Sacute.ss10 Zacute.ss10 uni01F4.ss10 Nacute.ss10 Racute.ss01.ss10 uni01F8.ss10 uni1E30.ss10] [Ibreve.ss05 Itilde.ss05] 128;
+    enum pos [Agrave.ss10 Aacute.ss10 Racute.ss10 Sacute.ss10 Zacute.ss10 uni01F4.ss10 Racute.ss01.ss10 uni1E30.ss10] [Ibreve.ss05 Itilde.ss05] 128;
     enum pos [Acircumflex.ss10 Adieresis.ss10 Aring.ss10 Amacron.ss10 Dcaron.ss10 Gcircumflex.ss10 Hcircumflex.ss10 Rcaron.ss10 Scircumflex.ss10 Scaron.ss10 uni01CD.ss10 Gcaron.ss10 uni01E8.ss10 uni021E.ss10 Rcaron.ss01.ss10 uni1E20.ss10 uni1E26.ss10] [Icircumflex.ss05 Idieresis.ss05 Imacron.ss05 uni01CF.ss05] 128;
-    enum pos [Atilde.ss10 Abreve.ss10 Gbreve.ss10 Ntilde.ss10 Ebreve.ss10 uni1EBC.ss10] [Abreve.ss10 Atilde.ss10 Ebreve.ss10 Gbreve.ss10 Iacute.ss05 Ibreve Icircumflex.ss05 Idieresis.ss05 Igrave.ss05 Imacron.ss05 Itilde Itilde.ss05 Ntilde.ss10 uni01CF.ss05 uni1E7C.ss10 uni1EB6.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
+    enum pos [Atilde.ss10 Abreve.ss10 Gbreve.ss10 Ebreve.ss10 uni1EBC.ss10] [Abreve.ss10 Atilde.ss10 Ebreve.ss10 Gbreve.ss10 Iacute.ss05 Ibreve Icircumflex.ss05 Idieresis.ss05 Igrave.ss05 Imacron.ss05 Itilde Itilde.ss05 uni01CF.ss05 uni1E7C.ss10 uni1EB6.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
     enum pos [Aogonek.ss10] [uni1E10 uni1E10.ss10 uni1E28 uni1E28.ss10 uni1E29] 64;
     enum pos [Aogonek.ss10] [uni1E2A.ss10] 128;
     enum pos [Aogonek.ss10] [uni019D uni0272] 256;
-    enum pos [uni0122.ss10 uni0136.ss10 uni0218.ss10 uni1EA0.ss10 uni1E04.ss10 uni1E0C.ss10 uni1E24.ss10 uni1E32.ss10 uni1E5A.ss10 uni1E62.ss10 uni1E92.ss10 uni1E68.ss10 uni1E5A.ss01.ss10 uni1E04.ss03.ss10 uni1E46.ss10] [uni019D uni0272] 128;
-    enum pos [Itilde Ibreve Igrave.ss05 Iacute.ss05] [Abreve.ss10 Atilde.ss10 Ebreve.ss10 Gbreve.ss10 Ntilde.ss10 uni1E7C.ss10 uni1EB6.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
+    enum pos [uni0122.ss10 uni0136.ss10 uni0218.ss10 uni1EA0.ss10 uni1E04.ss10 uni1E0C.ss10 uni1E24.ss10 uni1E32.ss10 uni1E5A.ss10 uni1E62.ss10 uni1E92.ss10 uni1E68.ss10 uni1E5A.ss01.ss10 uni1E04.ss03.ss10] [uni019D uni0272] 128;
+    enum pos [Itilde Ibreve Igrave.ss05 Iacute.ss05] [Abreve.ss10 Atilde.ss10 Ebreve.ss10 Gbreve.ss10 uni1E7C.ss10 uni1EB6.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
     enum pos [Lacute] [Y.ss10 Yacute.ss10 Ycircumflex.ss10 Ydieresis.ss10 Ygrave.ss10 uni0232.ss10 uni1E8E.ss10 uni1EF4.ss10] -128;
-    enum pos [Zcaron.ss10 Ncaron.ss10 uni1E90.ss10] [Ibreve.ss05 Icircumflex.ss05 Idieresis.ss05 Imacron.ss05 Itilde.ss05 uni01CF.ss05] 128;
-    enum pos [Icircumflex.ss05 Idieresis.ss05 Imacron.ss05 uni01CF.ss05] [Abreve.ss10 Acircumflex.ss10 Adieresis.ss10 Amacron.ss10 Aring.ss10 Atilde.ss10 Dcaron.ss10 Ebreve.ss10 Gbreve.ss10 Gcaron.ss10 Gcircumflex.ss10 Hcircumflex.ss10 Ncaron.ss10 Ntilde.ss10 Rcaron.ss01.ss10 Rcaron.ss10 Scaron.ss10 Scircumflex.ss10 Ycircumflex.ss10 Ydieresis.ss10 Zcaron.ss10 uni01CD.ss10 uni01E8.ss10 uni021E.ss10 uni0232.ss10 uni1E20.ss10 uni1E26.ss10 uni1E5C.ss01.ss10 uni1E5C.ss10 uni1E7C.ss10 uni1E90.ss10 uni1EAC.ss10 uni1EB6.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
+    enum pos [Zcaron.ss10 uni1E90.ss10] [Ibreve.ss05 Icircumflex.ss05 Idieresis.ss05 Imacron.ss05 Itilde.ss05 uni01CF.ss05] 128;
+    enum pos [Icircumflex.ss05 Idieresis.ss05 Imacron.ss05 uni01CF.ss05] [Abreve.ss10 Acircumflex.ss10 Adieresis.ss10 Amacron.ss10 Aring.ss10 Atilde.ss10 Dcaron.ss10 Ebreve.ss10 Gbreve.ss10 Gcaron.ss10 Gcircumflex.ss10 Hcircumflex.ss10 Rcaron.ss01.ss10 Rcaron.ss10 Scaron.ss10 Scircumflex.ss10 Ycircumflex.ss10 Ydieresis.ss10 Zcaron.ss10 uni01CD.ss10 uni01E8.ss10 uni021E.ss10 uni0232.ss10 uni1E20.ss10 uni1E26.ss10 uni1E5C.ss01.ss10 uni1E5C.ss10 uni1E7C.ss10 uni1E90.ss10 uni1EAC.ss10 uni1EB6.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
     enum pos [Yacute.ss10] [a aacute acircumflex adieresis ae agrave amacron aogonek aring c cacute ccedilla cdotaccent comma d dcaron e eacute ecaron ecircumflex edieresis edotaccent egrave emacron eng eogonek g gcaron gcircumflex gdotaccent m n nacute ncaron o oacute ocircumflex odieresis oe ograve omacron oslash oslashacute p period q r racute s sacute scaron scircumflex semicolon u uacute ucircumflex udieresis ugrave umacron uni0123 uni01CE uni01D2 uni01D4 uni01E3 uni01E5 uni01EB uni01EF uni01F5 uni01F9 uni01FD uni0219 uni0227 uni022F uni0259 uni0272 uni0292 uni1E0B uni1E0D uni1E0F uni1E11 uni1E21 uni1E3F uni1E41 uni1E43 uni1E45 uni1E47 uni1E49 uni1E55 uni1E57 uni1E59 uni1E5B uni1E5F uni1E61 uni1E63 uni1E69 uni1E7F uni1E87 uni1E89 uni1E8B uni1E91 uni1E93 uni1E95 uni1EA1 uni1EAD uni1EB9 uni1EC7 uni1ECD uni1ED9 uni1EE5 uni1EF5 uogonek v w wacute wcircumflex wdieresis wgrave x y yacute ygrave z zacute zcaron zdotaccent] -128;
     enum pos [Yacute.ss10] [Ibreve.ss05 Itilde.ss05] 128;
-    enum pos [Itilde.ss05 Ibreve.ss05] [Aacute.ss10 Agrave.ss10 Atilde.ss10 Nacute.ss10 Ncaron.ss10 Ntilde.ss10 Racute.ss01.ss10 Racute.ss10 Sacute.ss10 Yacute.ss10 Ycircumflex.ss10 Ydieresis.ss10 Ygrave.ss10 Zacute.ss10 Zcaron.ss10 uni01F4.ss10 uni01F8.ss10 uni0232.ss10 uni1E30.ss10 uni1E54.ss04.ss10 uni1E54.ss10 uni1E7C.ss10 uni1E90.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
+    enum pos [Itilde.ss05 Ibreve.ss05] [Aacute.ss10 Agrave.ss10 Atilde.ss10 Racute.ss01.ss10 Racute.ss10 Sacute.ss10 Yacute.ss10 Ycircumflex.ss10 Ydieresis.ss10 Ygrave.ss10 Zacute.ss10 Zcaron.ss10 uni01F4.ss10 uni0232.ss10 uni1E30.ss10 uni1E54.ss04.ss10 uni1E54.ss10 uni1E7C.ss10 uni1E90.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
     enum pos [Iogonek.ss05] [uni1E2A.ss10] 128;
     enum pos [Ycircumflex.ss10 Ydieresis.ss10 uni0232.ss10] [a aacute acircumflex adieresis ae agrave amacron aogonek c cacute ccedilla cdotaccent comma d dcaron e eacute ecaron ecircumflex edieresis edotaccent egrave emacron eng eogonek g gcaron gcircumflex gdotaccent m n nacute ncaron o oacute ocircumflex odieresis oe ograve omacron oslash oslashacute p period q r racute s sacute scaron scircumflex semicolon u uacute ucircumflex udieresis ugrave umacron uni0123 uni01D2 uni01D4 uni01E3 uni01E5 uni01EB uni01EF uni01F5 uni01F9 uni01FD uni0219 uni0227 uni022F uni0259 uni0272 uni0292 uni1E0B uni1E0D uni1E0F uni1E11 uni1E21 uni1E3F uni1E41 uni1E43 uni1E45 uni1E47 uni1E49 uni1E55 uni1E57 uni1E59 uni1E5B uni1E5F uni1E61 uni1E63 uni1E69 uni1E7F uni1E87 uni1E89 uni1E8B uni1E91 uni1E93 uni1E95 uni1EA1 uni1EAD uni1EB9 uni1EC7 uni1ECD uni1ED9 uni1EE5 uni1EF5 uogonek v w wacute wcircumflex wdieresis wgrave x y yacute ygrave z zacute zcaron zdotaccent] -128;
     enum pos [Ycircumflex.ss10 Ydieresis.ss10 uni0232.ss10] [Ibreve.ss05 Icircumflex.ss05 Idieresis.ss05 Imacron.ss05 Itilde.ss05 uni01CF.ss05] 128;
@@ -2550,13 +2540,13 @@ feature kern {
     enum pos [uni1E7E.ss10] [comma semicolon] -128;
     enum pos [uni1E7E.ss10] [uni019D uni0272] 128;
     enum pos [uni1EAC.ss10 uni1E5C.ss10 uni1E5C.ss01.ss10] [Icircumflex.ss05 Idieresis.ss05 Imacron.ss05 uni019D uni01CF.ss05 uni0272] 128;
-    enum pos [uni1EB6.ss10] [Abreve.ss10 Atilde.ss10 Ebreve.ss10 Gbreve.ss10 Iacute.ss05 Ibreve Icircumflex.ss05 Idieresis.ss05 Igrave.ss05 Imacron.ss05 Itilde Itilde.ss05 Ntilde.ss10 uni019D uni01CF.ss05 uni0272 uni1E7C.ss10 uni1EB6.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
+    enum pos [uni1EB6.ss10] [Abreve.ss10 Atilde.ss10 Ebreve.ss10 Gbreve.ss10 Iacute.ss05 Ibreve Icircumflex.ss05 Idieresis.ss05 Igrave.ss05 Imacron.ss05 Itilde Itilde.ss05 uni019D uni01CF.ss05 uni0272 uni1E7C.ss10 uni1EB6.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
     enum pos [uni1E38] [Y.ss10 Yacute.ss10 uni1E8E.ss10 uni1EF4.ss10] -128;
     enum pos [uni1E54.ss10 uni1E54.ss04.ss10] [comma] -256;
     enum pos [uni1E54.ss10 uni1E54.ss04.ss10] [a aacute acircumflex adieresis ae agrave amacron aogonek aring c cacute ccedilla cdotaccent d dcaron e eacute ecaron ecircumflex edieresis edotaccent egrave emacron eng eogonek g gcaron gcircumflex gdotaccent m n nacute ncaron o oacute ocircumflex odieresis oe ograve omacron oslash oslashacute p period q r racute s sacute scaron scedilla scircumflex semicolon u uacute ucircumflex udieresis ugrave umacron uni0123 uni0146 uni0157 uni01CE uni01D2 uni01D4 uni01E3 uni01E5 uni01EB uni01EF uni01F5 uni01F9 uni01FD uni0219 uni0227 uni0229 uni022F uni0259 uni0272 uni1E0B uni1E0D uni1E0F uni1E11 uni1E21 uni1E3F uni1E41 uni1E43 uni1E45 uni1E47 uni1E49 uni1E55 uni1E57 uni1E59 uni1E5B uni1E5F uni1E61 uni1E63 uni1E69 uni1E7F uni1E87 uni1E89 uni1E8B uni1E91 uni1E93 uni1E95 uni1E98 uni1EA1 uni1EAD uni1EB9 uni1EC7 uni1ECD uni1ED9 uni1EE5 uogonek uring v w wcircumflex x z zacute zcaron zdotaccent] -128;
     enum pos [uni1E54.ss10 uni1E54.ss04.ss10] [Ibreve.ss05 Itilde.ss05] 128;
     enum pos [uni1E7C.ss10] [comma semicolon] -128;
-    enum pos [uni1E7C.ss10] [Abreve.ss10 Atilde.ss10 Ebreve.ss10 Gbreve.ss10 Iacute.ss05 Ibreve Icircumflex.ss05 Idieresis.ss05 Igrave.ss05 Imacron.ss05 Itilde Itilde.ss05 Ntilde.ss10 uni01CF.ss05 uni1E7C.ss10 uni1EB6.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
+    enum pos [uni1E7C.ss10] [Abreve.ss10 Atilde.ss10 Ebreve.ss10 Gbreve.ss10 Iacute.ss05 Ibreve Icircumflex.ss05 Idieresis.ss05 Igrave.ss05 Imacron.ss05 Itilde Itilde.ss05 uni01CF.ss05 uni1E7C.ss10 uni1EB6.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
     enum pos [uni1E7D] [Y.ss10 Yacute.ss10 Ycircumflex.ss10 Ydieresis.ss10 uni0232.ss10 uni1E8E.ss10 uni1EF4.ss10] -64;
     enum pos [uni1E2A.ss10] [Scedilla Scedilla.ss10 scedilla uni0145 uni0145.ss10 uni0146 uni0156 uni0156.ss01 uni0156.ss01.ss10 uni0156.ss10 uni0157 uni0229 uni1E10 uni1E10.ss10 uni1E28 uni1E28.ss10 uni1E29 uni1E2A.ss10] 128;
     enum pos [uni1E2A.ss10] [uni019D uni0272] 256;
@@ -2565,6 +2555,6 @@ feature kern {
     enum pos [uni1EF4.ss10] [uni019D uni0272] 128;
     enum pos [uni1E38.ss10] [Y.ss10 uni1E8E.ss10 uni1EF4.ss10] -128;
     enum pos [uni1EF8.ss10] [a aacute acircumflex adieresis ae amacron aogonek c cacute ccedilla cdotaccent comma d dcaron e eacute ecaron ecircumflex edieresis edotaccent egrave emacron eng eogonek g gcaron gcircumflex gdotaccent m n nacute ncaron o oacute ocircumflex odieresis oe ograve omacron oslash oslashacute p period q r racute s sacute scaron scircumflex semicolon u uacute ucircumflex udieresis ugrave umacron uni0123 uni01D2 uni01D4 uni01E3 uni01E5 uni01EB uni01EF uni01F5 uni01F9 uni01FD uni0219 uni0227 uni022F uni0259 uni0272 uni1E0B uni1E0D uni1E0F uni1E11 uni1E21 uni1E3F uni1E41 uni1E43 uni1E45 uni1E47 uni1E49 uni1E55 uni1E57 uni1E59 uni1E5B uni1E5F uni1E61 uni1E63 uni1E69 uni1E7F uni1E87 uni1E89 uni1E8B uni1E91 uni1E93 uni1E95 uni1EA1 uni1EAD uni1EB9 uni1EC7 uni1ECD uni1ED9 uni1EE5 uni1EF5 uogonek v w wcircumflex x y yacute z zacute zcaron zdotaccent] -128;
-    enum pos [uni1EF8.ss10] [Abreve.ss10 Atilde.ss10 Ebreve.ss10 Gbreve.ss10 Iacute.ss05 Ibreve Icircumflex.ss05 Idieresis.ss05 Igrave.ss05 Imacron.ss05 Itilde Itilde.ss05 Ntilde.ss10 uni01CF.ss05 uni1E7C.ss10 uni1EB6.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
+    enum pos [uni1EF8.ss10] [Abreve.ss10 Atilde.ss10 Ebreve.ss10 Gbreve.ss10 Iacute.ss05 Ibreve Icircumflex.ss05 Idieresis.ss05 Igrave.ss05 Imacron.ss05 Itilde Itilde.ss05 uni01CF.ss05 uni1E7C.ss10 uni1EB6.ss10 uni1EBC.ss10 uni1EF8.ss10] 128;
   } ss10_kern;
 } kern;

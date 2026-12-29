@@ -1,8 +1,8 @@
 # Changelog
 
 ## 3.200
-- **Narrow capitals and digits** (`ss10`). The narrow set now covers the whole alphabet and the figures 0–9. New: A B D G H K P Q R S V Z and all ten digits, 3 cells wide, with Q at 4 like O and U. M and W stay 5 wide
-- **N and Y redrawn.** The narrow N goes from 4 cells to 3, and the narrow Y has shorter arms and a longer stem, which sets it apart from the new narrow V. Text already set with `ss10` will change
+- **Narrow capitals and digits** (`ss10`). The narrow set now covers the whole alphabet and the figures 0–9. New: A B D G H K P Q R S V Z and all ten digits, 3 cells wide, with Q at 4 like N, O and U. M and W stay 5 wide
+- **Y redrawn.** The narrow Y has shorter arms and a longer stem, which sets it apart from the new narrow V. Text already set with `ss10` will change where it has a Y
 - Accented forms of all the new letters. `ss01` R, `ss03` B, `ss04` P and `ss02` 1 have narrow versions too, used when the set is on together with `ss10`. With `ss10` on, `ss06`, `ss07` and `ss09` make no difference: there is one narrow 0, 4 and K
 - The narrow digits share one width, so columns line up, and `frac`, `sups`, `subs`, `sinf`, `numr` and `dnom` work from them
 - The abbreviation ligatures (`dlig`) follow the narrow capitals

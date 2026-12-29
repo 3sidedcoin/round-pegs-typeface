@@ -90,7 +90,7 @@ Added in 3.1. The drawings are in `sources/svg/african/` (one SVG per glyph name
 
 `ss10`, begun with C E F J L N O U X Y and completed in 3.2. The drawings added then are in `sources/svg/narrow/` (baseline at y=20, Q at y=24) and go into the UFO with `sources/tools/add_narrow.py`; `add_narrow_kern.py` writes the kerning.
 
-- Letters and digits are 3 cells wide. O, Q and U are 4, because at 3 they lose their flat top and their accents would collide in common words (Estonian ÕÕ). M and W stay 5.
+- Letters and digits are 3 cells wide. N, O, Q and U are 4. At 3 the N has no room for its diagonal and reads as a small n, and O, Q and U lose their flat top and their accents would collide in common words (Estonian ÕÕ). M and W stay 5.
 - V and Y differ by the length of the arms: 4 rows on V, 2 on Y. K joins low, so it doesn't close up into an H.
 - The 0 is open: O is 4 cells wide, so nothing else is needed to tell them apart, and a bar at this width reads as an 8. The 1 has a flag and no foot, so it isn't heavier than the digits beside it; `ss02` gives the one with a foot.
 - The digits share a 4-cell advance.
