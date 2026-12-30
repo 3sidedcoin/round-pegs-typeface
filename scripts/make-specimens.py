@@ -364,7 +364,7 @@ def make_contextual(font):
     save("contextual", c.images(), alt)
 
 
-DLIG_WORDS = {"Th": "The", "ks": "Books"}      # shown inside a word; the abbreviations stand alone
+DLIG_WORDS = {"Th": "The", "ks": "Books", "st": "First", "ct": "Fact"}      # shown inside a word; the abbreviations stand alone
 
 
 def liga_texts(font, tag):
@@ -454,7 +454,7 @@ def make_dlig(font):
         raise SystemExit("dlig: nothing to show")
     ligature_grid(font, c, "dlig", (letters, abbrs), "dlig off (default)", "dlig on", 96, 27, 35)
     alt = ("Discretionary ligatures: " + ", ".join(letters) + " and the abbreviations " + " ".join(abbrs) + " set with dlig off "
-           "and then on. With dlig on, Th and ks join into one shape, and each abbreviation keeps its full-size capital and raises "
+           "and then on. With dlig on, Th, ks, st and ct join into one shape, and each abbreviation keeps its full-size capital and raises "
            "its last letter small over a bar or a dot that stands in for the period; the ligatures are shown in colour.")
     save("discretionary-ligatures", c.images(), alt)
 

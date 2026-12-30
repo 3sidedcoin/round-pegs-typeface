@@ -45,6 +45,7 @@ Added in 2.000. The drawings are in `sources/svg/lowercase/` (one SVG per letter
   - j after b d e o p r s u v w moves in 1 cell: its hook tucks under the letter and stays 1 cell clear (not after a letter with an ogonek).
   - Not kerned: letters before t (the crossbar crowds a round letter's shoulder), and l before lowercase (its diagonal foot would meet the next letter's corner).
   - rs moves in 1 cell (the s sits under the r's arm); ro ra re rd stay at the normal gap, because closer looks cramped.
+  - st and ct (`dlig`): the arm of the s or c runs 1 cell right and the bar of the t 1 cell left, and they meet as a step, because the arm sits one row below the bar. Each is as wide as the plain pair and is kerned like the s or c on its left; nothing follows a t closer. In stt the tt ligature wins.
   - r before a period moves in 2 cells, so the period tucks under the arm; the comma moves in 2 cells too and meets the arm.
   - ď ľ ť before a plain x-height letter move in 1 cell, so the letter tucks under the wedge; a period or comma after them moves in 2 cells. Letters with a mark above, and tall letters, keep the normal gap.
   - A period or comma before f moves in 1 cell, as before 4. After f, both move in 2 cells, as after r: the period tucks under the hook.

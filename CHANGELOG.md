@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.201
+- **st and ct** join as discretionary ligatures (`dlig`), off by default like Th and ks. The arm of the s or c steps up into the bar of the t
+- Each is as wide as the two letters side by side, so switching them on doesn't reflow text
+- Existing glyphs, spacing and kerning are unchanged
+- 1,023 glyphs, 770 characters
+
 ## 3.200
 - **Narrow capitals and digits** (`ss10`). The narrow set now covers the whole alphabet and the figures 0–9. New: A B D G H K P Q R S V Z and all ten digits, 3 cells wide, with Q at 4 like N, O and U. M and W stay 5 wide
 - **Y redrawn.** The narrow Y has shorter arms and a longer stem, which sets it apart from the new narrow V. Text already set with `ss10` will change where it has a Y

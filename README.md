@@ -1,11 +1,11 @@
 # Round Pegs
 
-**Version <!-- auto:version -->3.200<!-- /auto --> · <!-- auto:languages -->706<!-- /auto --> languages · <!-- auto:chars -->770<!-- /auto --> characters · <!-- auto:glyphs -->1021<!-- /auto --> glyphs**
+**Version <!-- auto:version -->3.201<!-- /auto --> · <!-- auto:languages -->706<!-- /auto --> languages · <!-- auto:chars -->770<!-- /auto --> characters · <!-- auto:glyphs -->1023<!-- /auto --> glyphs**
 
 <!-- auto:pic-header -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/header-dark.png">
-  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 3.200: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, the Russian alphabet in capitals and lowercase, the African Latin letters, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
+  <img src="documentation/specimens/header-light.png" width="800" alt="Round Pegs 3.201: the name set large in the font's rounded pixel capitals, then the alphabet, the lowercase, the Russian alphabet in capitals and lowercase, the African Latin letters, Latin and Gujarati digits, arrows and a line of accented letters and symbols.">
 </picture>
 <!-- /auto -->
 
@@ -34,11 +34,11 @@ The animation above runs one line through kerning off and on, contextual alterna
 <!-- auto:pic-changes -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/changes-dark.png">
-  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 3.103 to 3.200, drawn in colour: 114 new glyphs (0 (ss10) 1 (ss10) 2 (ss10) 3 (ss10) 4 (ss10) 5 (ss10) 6 (ss10) 7 (ss10) 8 (ss10) 9 (ss10) A А (ss10) B В (ss10) D (ss10) G (ss10) H Н (ss10) K К (ss10) P Р (ss10) Q (ss10) R (ss10) S (ss10) V (ss10) Z (ss10) P_v_t_period (ss10) B_d_period (ss10) S_t_d_period (ss10) S_t_r_period (ss10) P_d_period (ss10) R_d_period (ss10) S_t_period (ss10) L_t_d_period (ss10) M_r_s_period (ss10) D_r_period (ss10) R (ss01, ss10) 1 (ss02, ss10) B В (ss03, ss10) P Р (ss04, ss10) À (ss10) Á (ss10) Â (ss10) Ã (ss10) Ä (ss10) Å (ss10) Ā (ss10) Ă (ss10) Ą (ss10) Ď (ss10) Ĝ (ss10) Ğ (ss10) Ġ (ss10) Ģ (ss10) Ĥ (ss10) Ķ (ss10) Ŕ (ss10) Ŗ (ss10) Ř (ss10) Ś (ss10) Ŝ (ss10) Ş (ss10) Š (ss10) Ź (ss10) Ż (ss10) Ž (ss10) Ǎ (ss10) Ǧ (ss10) Ǩ (ss10) Ǵ (ss10) Ș (ss10) Ȟ (ss10) Ȧ (ss10) Ŕ (ss01, ss10) Ŗ (ss01, ss10) Ř (ss01, ss10) Ḃ (ss10) Ḋ (ss10) Ḣ (ss10) Ṗ (ss10) Ṙ (ss10) Ṡ (ss10) Ạ (ss10) Ḅ (ss10) Ḍ (ss10) Ḥ (ss10) Ḳ (ss10) Ṛ (ss10) Ṣ (ss10) Ṿ (ss10) Ẓ (ss10) Ậ (ss10) Ặ (ss10) Ṝ (ss10) Ṩ (ss10) Ḇ (ss10) Ḏ (ss10) Ḵ (ss10) Ṟ (ss10) Ẕ (ss10) Ḱ (ss10) Ṕ (ss10) Ḡ (ss10) Ḧ (ss10) Ḑ (ss10) Ḩ (ss10) Ṽ (ss10) Ẑ (ss10) Ḫ (ss10) Ṙ (ss01, ss10) Ṛ (ss01, ss10) Ṝ (ss01, ss10) Ṟ (ss01, ss10) Ḃ (ss03, ss10) Ḅ (ss03, ss10) Ḇ (ss03, ss10) Ṗ (ss04, ss10) Ṕ (ss04, ss10)) and 14 redrawn (R_e_c_d_period (ss10) R_e_g_d_period R_e_g_d_period (ss10) E_s_t_period (ss10) E_s_t_d_period (ss10) Y (ss10) Ý (ss10) Ŷ (ss10) Ÿ (ss10) Ȳ (ss10) Ỳ (ss10) Ẏ (ss10) Ỵ (ss10) Ỹ (ss10)).">
+  <img src="documentation/specimens/changes-light.png" width="800" alt="What changed from 3.200 to 3.201: the new glyphs (c_t; s_t), drawn on a baseline with the new drawing in colour.">
 </picture>
 <!-- /auto -->
 
-<!-- auto:new-count -->114<!-- /auto --> new and <!-- auto:redrawn-count -->14<!-- /auto --> redrawn glyphs since <!-- auto:since -->3.103<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
+<!-- auto:new-count -->2<!-- /auto --> new and <!-- auto:redrawn-count -->0<!-- /auto --> redrawn glyphs since <!-- auto:since -->3.200<!-- /auto -->, the previous release, with new drawings in colour. The details are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Features
 
@@ -93,11 +93,11 @@ ff, fi, fl, ffi, ffl, fb, fh, fk and tt join into single shapes by default (`lig
 <!-- auto:pic-discretionary-ligatures -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/discretionary-ligatures-dark.png">
-  <img src="documentation/specimens/discretionary-ligatures-light.png" width="800" alt="Discretionary ligatures: The, Books and the abbreviations Bd. Co. Dr. Est. Estd. Ld. Ltd. Mr. Mrs. Pd. Pvt. Rd. Recd. Regd. St. Std. Str. set with dlig off and then on. With dlig on, Th and ks join into one shape, and each abbreviation keeps its full-size capital and raises its last letter small over a bar or a dot that stands in for the period; the ligatures are shown in colour.">
+  <img src="documentation/specimens/discretionary-ligatures-light.png" width="800" alt="Discretionary ligatures: The, Fact, Books, First and the abbreviations Bd. Co. Dr. Est. Estd. Ld. Ltd. Mr. Mrs. Pd. Pvt. Rd. Recd. Regd. St. Std. Str. set with dlig off and then on. With dlig on, Th, ks, st and ct join into one shape, and each abbreviation keeps its full-size capital and raises its last letter small over a bar or a dot that stands in for the period; the ligatures are shown in colour.">
 </picture>
 <!-- /auto -->
 
-**Discretionary ligatures** (`dlig`) are off until you ask for them. Th joins into one shape, and so does ks (the k's foot running into the s). So do 17 abbreviations: Pvt. Ltd. Co. St. Str. Rd. Est. Estd. Std. Regd. Recd. Ld. Bd. Pd. Mr. Mrs. Dr. Typed with their period, they keep the capitals full size and raise the last letter small over a bar (d r s) or a dot (t o) that stands in for the period. They form only at the start of a word, so Best. or MoSt. stay as letters. In CSS: `font-variant-ligatures: discretionary-ligatures;`.
+**Discretionary ligatures** (`dlig`) are off until you ask for them. Th joins into one shape, and so do ks (the k's foot running into the s), st and ct (the arm of the s or c stepping up into the t's bar). So do 17 abbreviations: Pvt. Ltd. Co. St. Str. Rd. Est. Estd. Std. Regd. Recd. Ld. Bd. Pd. Mr. Mrs. Dr. Typed with their period, they keep the capitals full size and raise the last letter small over a bar (d r s) or a dot (t o) that stands in for the period. They form only at the start of a word, so Best. or MoSt. stay as letters. In CSS: `font-variant-ligatures: discretionary-ligatures;`.
 
 ### Tabular and proportional figures
 
@@ -161,7 +161,7 @@ Latin, African and Russian letters, Latin and Gujarati digits and the arrows sha
 <!-- auto:pic-languages -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/languages-dark.png">
-  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 706 languages fully supported, and 21 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 3.200.">
+  <img src="documentation/specimens/languages-light.png" width="800" alt="Language coverage: 706 languages fully supported, and 21 more with all their main letters, drawn as one square per language. Checked with shaperglot 1.2.2 on version 3.201.">
 </picture>
 <!-- /auto -->
 
@@ -183,7 +183,7 @@ Latin Core, Latin Kernel and Google Fonts' priority African set in full, and 97 
 <!-- auto:pic-charset -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="documentation/specimens/charset-dark.png">
-  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 3.200: every glyph with ink, 1018 in all, grouped as letters (80), accented letters (341), african letters (25), russian (46), figures (39), gujarati digits (10), punctuation (52), currency (25), maths (35), arrows (12), symbols (38), accents and marks (32), alternates (283). Glyphs added since 3.103 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 114 new, 14 redrawn.">
+  <img src="documentation/specimens/charset-light.png" width="800" alt="Character sheet of Round Pegs 3.201: every glyph with ink, 1020 in all, grouped as letters (80), accented letters (341), african letters (25), russian (46), figures (39), gujarati digits (10), punctuation (52), currency (25), maths (35), arrows (12), symbols (38), accents and marks (32), alternates (285). Glyphs added since 3.200 are in colour with a filled square, and glyphs redrawn since then are in colour with an outlined square: 2 new, 0 redrawn.">
 </picture>
 <!-- /auto -->
 
