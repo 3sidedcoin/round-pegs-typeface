@@ -626,6 +626,8 @@
     <string>burger.glif</string>
     <key>c</key>
     <string>c.glif</string>
+    <key>c_t</key>
+    <string>c_t.glif</string>
     <key>cacute</key>
     <string>cacute.glif</string>
     <key>caron</key>
@@ -1042,6 +1044,8 @@
     <string>rupee.glif</string>
     <key>s</key>
     <string>s.glif</string>
+    <key>s_t</key>
+    <string>s_t.glif</string>
     <key>sacute</key>
     <string>sacute.glif</string>
     <key>scaron</key>

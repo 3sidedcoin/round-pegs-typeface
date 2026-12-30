@@ -89,6 +89,8 @@
       <string>t_t</string>
       <string>T_h</string>
       <string>k_s</string>
+      <string>c_t</string>
+      <string>s_t</string>
       <string>P_v_t_period</string>
       <string>P_v_t_period.ss10</string>
       <string>L_d_period</string>
